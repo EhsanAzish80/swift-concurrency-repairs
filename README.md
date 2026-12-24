@@ -1,14 +1,14 @@
 # What Swift Concurrency Repairs Actually Guarantee
 
-Practitioner technical report by Ehsan Azish and Pavel Akhrameev. Version 1.1, 15 December 2026. Two completed local regression comparisons and a targeted source review of 29 production defect families. Not peer reviewed; classifications are provisional AI-assisted first-pass coding without independent human agreement scores.
+Practitioner technical report by Ehsan Azish and Pavel Akhrameev. Version 1.2 (in preparation), 24 December 2026. Two completed local regression comparisons and a targeted source review of 29 production defect families. Not peer reviewed; classifications are provisional AI-assisted first-pass coding without independent human agreement scores.
 
-[Read the report (PDF)](report/swift-concurrency-repairs-v1.1.pdf) | [Download the PDF](https://raw.githubusercontent.com/EhsanAzish80/swift-concurrency-repairs/v1.1/report/swift-concurrency-repairs-v1.1.pdf)
+[Read the report (PDF)](report/swift-concurrency-repairs-v1.2.pdf) | [Download the PDF](https://raw.githubusercontent.com/EhsanAzish80/swift-concurrency-repairs/v1.2/report/swift-concurrency-repairs-v1.2.pdf)
 
 [Read the v1.0 HTML edition on 3nsofts](https://3nsofts.com/insights/swift-concurrency-repair-guarantees). The page, PDF and artifact ZIP were verified to return HTTP 200 on 6 November 2026.
 
 [Archived v1.0 report and artifacts on Zenodo](https://doi.org/10.5281/zenodo.24005436) | [Swift Forums discussion](https://forums.swift.org/t/pitch-split-continuation/90096/15)
 
-v1.1 release files are finalized on the v1.1 branch; PR #1 remains unmerged and no v1.1 tag or archival publication is claimed. The [v1.0 PDF](report/swift-concurrency-repairs-v1.0.pdf) and `v1.0.0` tag are preserved. See [CHANGELOG.md](CHANGELOG.md), [MAINTAINERS.md](MAINTAINERS.md) and [CONTRIBUTING.md](CONTRIBUTING.md). The Zenodo v1.0 archive preserves the initial files, whose README and publication metadata predate the live-link correction; use the links above for current access. The report, original data and logs are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); original scripts and research fixtures are [MIT licensed](LICENSES/MIT.txt). See [LICENSE](LICENSE) for exact scopes and third-party exceptions.
+The released v1.1 report remains on main; v1.2 is in preparation and adds illustrative I04 outside the 29-family sample. No v1.2 tag or archival publication is claimed. The [v1.0 PDF](report/swift-concurrency-repairs-v1.0.pdf) and `v1.0.0` tag are preserved. See [CHANGELOG.md](CHANGELOG.md), [MAINTAINERS.md](MAINTAINERS.md) and [CONTRIBUTING.md](CONTRIBUTING.md). The Zenodo v1.0 archive preserves the initial files, whose README and publication metadata predate the live-link correction; use the links above for current access. The report, original data and logs are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); original scripts and research fixtures are [MIT licensed](LICENSES/MIT.txt). See [LICENSE](LICENSE) for exact scopes and third-party exceptions.
 
 ## Results and scope
 
@@ -24,7 +24,7 @@ The fixes passed bounded fixtures; no claim covers every schedule. The targeted 
 
 ## Contributor evidence dependency
 
-PR #2's reviewed head, [d7eea659](https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction), is now integrated into `v1.1`. PR #1 remains open against `main`. The release gate checks all 205 required artifact paths against their reviewed hashes; the combined manifest is regenerated after integration.
+PR #2's reviewed head, [d7eea659](https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction), is now integrated into `v1.1`. The released v1.1 PDFs are preserved; I04 is staged through PR #3 on v1.2. The release gate checks all 205 required artifact paths against their reviewed hashes; the combined manifest is regenerated after integration.
 
 Pavel confirmed his affiliation as Independent developer and ORCID https://orcid.org/0009-0008-2327-3323 in PR #2. See [the integration plan](Docs/v1.1-artifact-integration.md) and [Embrace attribution](THIRD_PARTY_LICENSES/embrace-attribution.md). Run final validation with `python3 tools/validate_artifacts.py` without the draft-only bypass.
 
@@ -37,7 +37,15 @@ Pavel confirmed his affiliation as Independent developer and ORCID https://orcid
 - `reproduction/log-provenance.json`: raw-log and sanitized-log hashes plus the exact redaction policy. Published log bytes have different hashes from raw local logs by design.
 - `THIRD_PARTY_LICENSES/`: notices for the upstream source/manifests. Upstream projects retain their respective licenses; no ownership of upstream code is claimed.
 
-Human roles are detailed in the report: Ehsan owns the method, ledger, source review and original reproductions; Pavel explicitly confirmed CRediT roles Investigation and Validation in PR #2; the earlier proposed broader roles are not treated as confirmed. AI assisted retrieval, first-pass coding, fixture construction and drafting. The 29-family labels remain single-author AI-assisted first-pass coding unless a blind second coding is completed; replay validation is not independent classification. No upstream maintainer endorsement is implied.
+Confirmed report-wide [CRediT](https://credit.niso.org/) contributions:
+
+Ehsan Azish — Conceptualization; Methodology; Data curation; Investigation; Writing – original draft; Writing – review & editing.
+
+Pavel Akhrameev — Investigation (TSan mutation experiments; illustrative cases I02, I03, I04); Validation (independent reruns of Nuke #916, Kingfisher #2526, NIO #3453); Writing – review & editing.
+
+Report-wide CRediT wording approved by Pavel Akhrameev on v1.2 PR #4.
+
+AI assisted retrieval, first-pass coding, fixture construction and drafting. The 29-family labels remain single-author AI-assisted first-pass coding; replay validation is not independent classification. No upstream maintainer endorsement is implied.
 
 ## Reproduction instructions (not run during publication)
 
