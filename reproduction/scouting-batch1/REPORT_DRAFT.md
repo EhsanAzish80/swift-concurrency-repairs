@@ -10,6 +10,8 @@ For promotion into `report/report-content.json` on `v1.2` after Pavel's review. 
 
 The three upstream tests added by the fix failed on the parent (ce2f5c89) in 5 of 5 runs each, always at the same expectations, and passed on the repair in 5 of 5. Runs were executed by hand on macOS 27.3 with Swift 6.4.4. Only the repair's test file was added to the parent; production source was unchanged. The test parks on the first access-token lookup, which on the parent sits after `joinRef` is written; moving it is part of the fix. The harness is deterministic (in-memory socket, test clock, explicit gate); this is not a production rate.
 
+Independently rerun by the second author on a second machine (macOS 26.6.2, Swift 6.4.2) with identical outcomes and failure lines.
+
 This is the I01 pattern in an independent project: actor isolation makes each step atomic, but an identity or ownership assumption taken before `await` has to be rechecked after it.
 
 ## I06. swift-service-lifecycle #177: a cancelled child must not take its sibling's outcome
@@ -17,6 +19,8 @@ This is the I01 pattern in an independent project: actor isolation makes each st
 `cancelOnGracefulShutdown` runs the caller's operation and a shutdown watcher as children of one throwing task group. On the parent (3a186eae), task cancellation makes the watcher throw `CancellationError` at once, and the group surfaces that error while the operation is still running. The repair (d7fe0e73) has the watcher return a reason instead of throwing and then waits for the operation's own outcome. [SL1]
 
 With the fix's own tests, the parent hung in 5 of 5 runs (killed at 120 s; the test needs about 0.5 s), and in the error test it threw something other than the operation's error in 5 of 5. Both tests passed 5 of 5 on the repair and on upstream main of 24 December 2026. Runs were executed by hand on macOS 27.3 with Swift 6.4.4; only the repair's test file was added to the parent. The hung runs produced no output before being killed, so the logs show that the test did not finish, not where it waited. The 500 ms uncancellable delay makes this a constructed ordering.
+
+Independently rerun by the second author on a second machine (macOS 26.6.2, Swift 6.4.2) with identical outcomes and failure lines.
 
 The obligation is completion ownership inside structured concurrency: cancellation decides when to stop waiting for shutdown, not whose result the caller receives.
 
