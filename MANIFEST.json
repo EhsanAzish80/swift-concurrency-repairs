@@ -141,8 +141,8 @@
   },
   {
     "file": "data/scouting-candidates.json",
-    "sha256": "738d6c1aa4acc35cab46758e0538a6d9263f8cb77d2018565fa0b60b720c923d",
-    "bytes": 46928
+    "sha256": "97f170bab526fc80f6e350b0287bfe44104babba89cf8ed74b04b0266a8d29bb",
+    "bytes": 47317
   },
   {
     "file": "data/supplemental-source-verification.json",
@@ -1026,13 +1026,13 @@
   },
   {
     "file": "reproduction/scouting-batch1/README.md",
-    "sha256": "fa0806a8e5cbc141c2edcf906a6237d5dea8d3885afc45390fb0831b0fc06f58",
-    "bytes": 3203
+    "sha256": "05fb1e519ebc628ab3be7e7140c95fdf175c56026555343074202f1f489550fa",
+    "bytes": 3294
   },
   {
     "file": "reproduction/scouting-batch1/REPORT_DRAFT.md",
-    "sha256": "f7a08c11405f9c6305055f9f021d09db9013d9dc3cf4c1e91f200e8fbfdcbfc4",
-    "bytes": 4214
+    "sha256": "62bdc946b405b713228588bab8f4f54ccb017b0a7933bf37841a39bbf8ba9a0b",
+    "bytes": 4590
   },
   {
     "file": "reproduction/scouting-batch1/runner-v1/README.md",
@@ -1076,8 +1076,8 @@
   },
   {
     "file": "reproduction/scouting-batch1/service-lifecycle-177/README.md",
-    "sha256": "81f8d906cca9d1931dbe052107c3047308ff80659f139d98f607ab1c3f4fbc60",
-    "bytes": 3343
+    "sha256": "8bc304eda30b7f6f1a7bad0190604c1617cde8a9da22552d6bf50ecedcaf9eca",
+    "bytes": 3209
   },
   {
     "file": "reproduction/scouting-batch1/service-lifecycle-177/first-run-no-tests/results.json",
@@ -1646,8 +1646,8 @@
   },
   {
     "file": "reproduction/scouting-batch1/supabase-1578/README.md",
-    "sha256": "00cdc8c2241e329619ca9e7828f71dfafa169ca342937beea91ff596cabe13ee",
-    "bytes": 3816
+    "sha256": "87f6ef3f4a672047f3dbc359ceda4301bd9b9416b265b61959f76bec5ffecee8",
+    "bytes": 3572
   },
   {
     "file": "reproduction/scouting-batch1/supabase-1578/logs/environment.txt",

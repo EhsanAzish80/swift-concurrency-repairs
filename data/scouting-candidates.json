@@ -141,8 +141,8 @@
       "build_preflight": "Swift 6.4 manifest; an in-memory transport and SignalingTestClock.",
       "suggested_future_filter_command": "swift test --filter RealtimeChannelSubscriptionTests",
       "command_executed": true,
-      "oracle": "Gate the first join, reset/reconnect and start a replacement, then release the stale attempt; assert replacement subscription and the intended typed error.",
-      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "oracle": "Two tests pause the initial access-token lookup to check replacement state and server-close handling. A third pauses the initial connection to check join count, reference and state.",
+      "oracle_evidence": "Upstream tests and paired hand runs are recorded in the replay artifacts, including the second author’s rerun under reruns/human-pavel/.",
       "parent_test_portability_and_limits": [
         "Backport Gate and harness hooks without changing their suspension points.",
         "The PR body uses an older ChannelStateManager name; the merged diff uses RealtimeChannel and RealtimeChannelSubscriptionTests."
@@ -165,7 +165,7 @@
         "upstream_main": "not run: test names absent on main f8dc2936",
         "parent_changes": "repair test file only; production source unchanged",
         "proposed_case_id": "I05",
-        "promotion": "pending second-author review on v1.2"
+        "promotion": "pending wording review on PR #5 before promotion to v1.2"
       }
     },
     {
@@ -413,20 +413,20 @@
       ],
       "theme": "c",
       "title": "TaskGroup shutdown loses result/error",
-      "mechanism": "A shutdown-watcher branch throws cancellation while the operation finishes later, causing a hang or hiding its error; distinguish shutdown reasons and await the operation outcome.",
+      "mechanism": "The parent source suggests the watcher can throw CancellationError before the operation finishes. The repair returns a shutdown reason and waits for the operation’s outcome.",
       "build_system": "SwiftPM",
       "build_evidence": "https://github.com/swift-server/swift-service-lifecycle/blob/d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7/Package.swift",
       "swift_tools_version": "// swift-tools-version:5.7",
       "expected_replay_cost": "low",
       "cost_is_estimate": true,
       "build_preflight": "Swift 5.7 manifest; focused ServiceLifecycleTests, no external service.",
-      "suggested_future_filter_command": "swift test --filter GracefulShutdownTests.testCancelOnGracefulShutdownSurvives",
+      "suggested_future_filter_command": "swift test --filter 'GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvives(Cancellation|ErrorThrown)$'",
       "command_executed": true,
       "oracle": "Cancel a group whose operation observes cancellation but finishes after an uncancellable delay; require completion and preservation of MyError.",
-      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "oracle_evidence": "Upstream tests and paired hand runs are recorded in the replay artifacts, including the second author’s rerun under reruns/human-pavel/.",
       "parent_test_portability_and_limits": [
-        "Intentional 500 ms delay; use an external timeout for any later replay because the faulty side may hang.",
-        "No execution of the selected parent is claimed."
+        "The operation includes a 500 ms uncancellable delay. The 120 s external timeouts produced no test output, so entry into the test body and the location of any wait are unknown.",
+        "The error assertion establishes a failed cast to MyError. The logs do not identify the caught error."
       ],
       "fix_author": "fabianfett",
       "fix_author_public_name": "Fabian Fett",
@@ -441,13 +441,13 @@
         "environment": "Mac13,1 (Apple M1 Max), macOS 27.3 (26C62), Xcode 27.3 (27C47), Apple Swift 6.4.4",
         "artifacts": "reproduction/scouting-batch1/service-lifecycle-177/",
         "runs_per_revision": 5,
-        "faulty_parent": "survives-cancellation hung 5/5 (killed at 120 s); survives-error failed 5/5 (thrown error not MyError, line 398)",
+        "faulty_parent": "All five survives-cancellation invocations timed out at 120 s without test output. All five survives-error runs failed the MyError check at line 398.",
         "repair": "both tests passed 5/5",
         "upstream_main": "41bfb861: both tests (renamed testCancelWhen...) passed 5/5",
         "parent_changes": "repair test file only; production source unchanged",
         "first_attempt": "filter used '.' separator; no test ran in 30 invocations; recorded as 'no test ran'; filter corrected and rerun",
         "proposed_case_id": "I06",
-        "promotion": "pending second-author review on v1.2"
+        "promotion": "pending wording review on PR #5 before promotion to v1.2"
       }
     },
     {
