@@ -16,18 +16,18 @@
   },
   {
     "file": "CHANGELOG.md",
-    "sha256": "eecb2d62b9b77e716210c8922e170bc4f59fd76e121ba223528a22285053a4c6",
-    "bytes": 3012
+    "sha256": "9765709a26d190f3c0eab93ac9e8bdea9bee5755a90eae04aaa06885c367ae58",
+    "bytes": 3444
   },
   {
     "file": "CITATION.cff",
-    "sha256": "091cce23b17c18ba29d4924decebc8834b08ad149cb87082bfa68f741b0fcde6",
-    "bytes": 692
+    "sha256": "812687195b988ececa7b52c9c4dcb6553b2cc038ffb3845ae7c55d3843effd52",
+    "bytes": 1181
   },
   {
     "file": "CONTRIBUTING.md",
-    "sha256": "1d5fe38ed7e751fa79d094488bac1ea8edb3145a7ed0ae041edc7475e7d8367b",
-    "bytes": 3479
+    "sha256": "3e4e79c1a060ac76a6ffbcfc1ea2f548a1dcfa1c3425da410469cb5f56219a09",
+    "bytes": 4113
   },
   {
     "file": "Docs/v1.1-artifact-integration.md",
@@ -51,13 +51,18 @@
   },
   {
     "file": "MAINTAINERS.md",
-    "sha256": "e19d96af515dbc5d3fcb11d07aa1af794829f10db43b3cf197a4c181b1dc2825",
-    "bytes": 703
+    "sha256": "711fde70dbd4356c0c82b227cfebeedd4a0b62419d9bbd5cd2ad5756b07fceb0",
+    "bytes": 1124
   },
   {
     "file": "README.md",
-    "sha256": "917d1ac499158816dff34240a858351fa88dc568c523600bff568ccbdb05e071",
-    "bytes": 7646
+    "sha256": "6b6167412740036d23c638a59bd072722d5789971a0ec16c21cc6f26c833f580",
+    "bytes": 7929
+  },
+  {
+    "file": "SCOUTING.md",
+    "sha256": "ecdd8f4d9bdde09c19d4e26b138f60baa4b24e2b8df1a6e4278da16ea23e7336",
+    "bytes": 12128
   },
   {
     "file": "THIRD_PARTY_LICENSES/embrace-LICENSE.txt",
@@ -120,14 +125,24 @@
     "bytes": 2300
   },
   {
+    "file": "data/i04-verification.json",
+    "sha256": "25d70dba8a8fb5ccbcb98cc209425b2ebb26adcbda51365653738c3f6c7e6421",
+    "bytes": 3056
+  },
+  {
     "file": "data/illustrative-cases.json",
-    "sha256": "be1310a2f612e48905e6aed66658a96838150035ae0ed9713a7a18affc7378fd",
-    "bytes": 4835
+    "sha256": "9d561a8dc77c5e9b23f875602ff6ad68e53a5ca9b1008e75b6dafa30136dee12",
+    "bytes": 7415
   },
   {
     "file": "data/reproduction-summary.json",
     "sha256": "628c5fd527f72f32119204302143d9d8ac048b78aedeb9e98c3b5038525039c6",
     "bytes": 5251
+  },
+  {
+    "file": "data/scouting-candidates.json",
+    "sha256": "97f170bab526fc80f6e350b0287bfe44104babba89cf8ed74b04b0266a8d29bb",
+    "bytes": 47317
   },
   {
     "file": "data/supplemental-source-verification.json",
@@ -141,8 +156,8 @@
   },
   {
     "file": "publication.json",
-    "sha256": "b264420565aa95ca87f925c0656e733c7e65cecbf8dd6229a914e2b171d12793",
-    "bytes": 1758
+    "sha256": "d17d36204dfde080333504e2edb495e25561d13d42898472fc72d4a2f6ba7ac5",
+    "bytes": 2300
   },
   {
     "file": "report/export_markdown.py",
@@ -156,13 +171,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "fd5bac371dab75678e9de91e4e1dde7aba08e7630de314ecec6df61be89f3ff1",
-    "bytes": 79626
+    "sha256": "71402549536757bc8d57f31906096fbe5491d46ce712c63a03f642bee7d1aac4",
+    "bytes": 84566
   },
   {
     "file": "report/report.md",
-    "sha256": "44e70c2cf5565ab003aad1258741bb885fc77c71950a97801fe35855661d266f",
-    "bytes": 51636
+    "sha256": "45c1a1aead87f864b4c6d85d7af445d4ad4914c3a154de904b5ce252f3c2f20c",
+    "bytes": 54673
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -173,6 +188,11 @@
     "file": "report/swift-concurrency-repairs-v1.1.pdf",
     "sha256": "83219b1fe20ae1bd513cd0b6379cb83ca5cc7d3425c8143551c7b840ce34164a",
     "bytes": 142056
+  },
+  {
+    "file": "report/swift-concurrency-repairs-v1.2.pdf",
+    "sha256": "d48defffd0833de56aa2485f3fa99347a65b7c90afa96f12b42282a10a0d3a8f",
+    "bytes": 145816
   },
   {
     "file": "reproduction/embrace-lifecycle/README.md",
@@ -450,6 +470,481 @@
     "bytes": 1562
   },
   {
+    "file": "reproduction/flutter-packages-13037/README.md",
+    "sha256": "3a62302ea220c634b1bd434a70bf70218fd38d6f7c0cac541ab6f562fbf61983",
+    "bytes": 3995
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/README.md",
+    "sha256": "02298d448c85168e7aecfdd4684e4459acfc8565178139d52f57acdfaaec3250",
+    "bytes": 1481
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/environment.txt",
+    "sha256": "3691b00dcfe1b90b493a9f037277acd9b35e85a86f3030e496c18f88335a2d83",
+    "bytes": 1305
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/hashes.json",
+    "sha256": "dc7ca3da101458a22bf8eb9cce209c26623b6a0ab318dd42b550ab3a6a0a4f54",
+    "bytes": 4322
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-1.log",
+    "sha256": "cf650a3e4fbae265ff0e5b2431fbaf80ea6f87efddb62e19c7a64eeb928a3e33",
+    "bytes": 820525
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-2.log",
+    "sha256": "5e0e1c9c2947ab52c071a887585de5348d4da58d3fd33cb2b7034744fc3fdd49",
+    "bytes": 18663
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-3.log",
+    "sha256": "dfa51edb9ffd49d964a1466f44080cdacbf44d94b3e18acf1992b6bfe530270e",
+    "bytes": 14604
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-4.log",
+    "sha256": "13d22dda0d63bbb7657e30ebb0d7e4ec61119e2d90ebeea6b2f935a6d60f978d",
+    "bytes": 14604
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-5.log",
+    "sha256": "55e13d4646c7163bf567024299c977ec35e6189a1960054eb014831182e9a5d1",
+    "bytes": 15021
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-1.log",
+    "sha256": "e7a1103ea6c8d867222e635740ea16b3524ecd33b44736bd1cc68b49edcae620",
+    "bytes": 815764
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-2.log",
+    "sha256": "2811fd2ad7703786bcc52245815d32ad2b10f7c83262a507205b8e8180d635e1",
+    "bytes": 18683
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-3.log",
+    "sha256": "e8b74f4ed22b3516c3a4873dac18baed83d0de1bda8304657cf3a9e75cac422c",
+    "bytes": 14652
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-4.log",
+    "sha256": "62274489b3091ffaccc85717906721bd83d6f178909adbcaf8789d8fb369fb97",
+    "bytes": 14233
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-5.log",
+    "sha256": "a59108ae1d61c72c5f92590956479de593a9d8ee48289011a7076c720a8e57c6",
+    "bytes": 14655
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-1.log",
+    "sha256": "759cf897021cfc99c3b1269acf9f44edfab8cfd0aef99cf5ed5237f2f424c57e",
+    "bytes": 485098
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-2.log",
+    "sha256": "6a9278807bd3ea942e82eec6e0ea0f180059502864d0ecc998b6cfe12d9597b5",
+    "bytes": 21264
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-3.log",
+    "sha256": "bea92b28ffc743c8b1f3ba4c3ff4a0b56eb5a96d8ecd342674a3d17e8fde6701",
+    "bytes": 17260
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-4.log",
+    "sha256": "a07aac164a133fabdcda9658782360f39e391393095350dae47cd0924e7fbb62",
+    "bytes": 17260
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-5.log",
+    "sha256": "eeaba61bc8ee3bc70052cf86e62e43cf2cda67d6814a3a61ebf126d7840785b2",
+    "bytes": 17260
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/setup-faulty.log",
+    "sha256": "45d195e93136e5589fb7f27b8c6b2bcb37eb61a0c018a492f8c0977149a5c345",
+    "bytes": 2809
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/setup-fixed.log",
+    "sha256": "f5657d9521387cf16a61ba4a4f387e0a31b402ac87791ce6ea42909a030bc2a0",
+    "bytes": 2811
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/setup-main.log",
+    "sha256": "1916619feb9a9d2cc0987acabc451a36b53b2d8f34e0d2aa7aaddc4c1685c5c4",
+    "bytes": 2702
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/summary.txt",
+    "sha256": "885838cf99250e50fdb24ce56a4df092fd715dc63d10ffd27d7941baba30432f",
+    "bytes": 593
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/README.md",
+    "sha256": "af975cd920989ee61877d5fb95123d4b09dce3fd4f75a14b3f3890214b291d0e",
+    "bytes": 1794
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/environment.txt",
+    "sha256": "aaa44279de2ab0db061b912cb1cf6affd834836a6457674a351a17631f419f60",
+    "bytes": 1305
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/hashes.json",
+    "sha256": "5a2f16c0ab7f72b4359a099f8ecbe5504b875dc4af42f0820c7d814fc6fd1f17",
+    "bytes": 4322
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-1.log",
+    "sha256": "67556ac56259610a14862c9ffc09072bb86242103f7e9e3034e9ec14897c712a",
+    "bytes": 820166
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-2.log",
+    "sha256": "bda664e46343d3524b727b51c075a0c9d585e516312fd9fd6ef4147e027b5f6e",
+    "bytes": 19089
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-3.log",
+    "sha256": "c87db721ef95c70d0969117ba55a04228207c6f70c682453b71dce89f8212911",
+    "bytes": 15031
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-4.log",
+    "sha256": "d6864ea1b16952b1c5950d20f65b10764bf92e736948af456a8f1f0be706f4b4",
+    "bytes": 14612
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-5.log",
+    "sha256": "cd5637a4791d2ede685aa908148a1f36b543d61160fc33751734af334ac3cbf4",
+    "bytes": 14612
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-1.log",
+    "sha256": "91ce2da56615f8a79ac6652548ec68a609b3545fdf6aa48ef00990c6055e0488",
+    "bytes": 816193
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-2.log",
+    "sha256": "d6c7946d5fa274f3a86220a84d8c96e71b5f9c4612197e4a5ba6ca6214d8145b",
+    "bytes": 18264
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-3.log",
+    "sha256": "c22915dc189c30b79ea3b303a12f82078683e2eb8a895d213d251a76766fe95a",
+    "bytes": 14233
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-4.log",
+    "sha256": "344287c4b1cecd4c5b86be8b23bb4a81b87c60f767f5cfa55716f0b41dfaf743",
+    "bytes": 14652
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-5.log",
+    "sha256": "927396de4a5e624e856ee4ff434e4380e93edc0971f4f2201c44e2320f1fde20",
+    "bytes": 14223
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-1.log",
+    "sha256": "7e86fa713c68aea96be7eb432d8f24f83557a766af7247a17f29d5abef02030f",
+    "bytes": 485076
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-2.log",
+    "sha256": "128d84a402508f7663ee5314122f70220c8de004a08b814930df39e1a8ddb0b7",
+    "bytes": 21251
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-3.log",
+    "sha256": "0f41c8c1c7c4e3efbcca2d4116a5db94fcbcae6cae6358fdaf1195f7b9634fc5",
+    "bytes": 17247
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-4.log",
+    "sha256": "d3af5b86bc90279da3b1dff543495887abd17633ff1ad52f631bb83db3b54272",
+    "bytes": 17664
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-5.log",
+    "sha256": "18694330d1dbd1404d639087b5abe195985b6cbc84466d961e29413a93f1b238",
+    "bytes": 17861
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/setup-faulty.log",
+    "sha256": "45d195e93136e5589fb7f27b8c6b2bcb37eb61a0c018a492f8c0977149a5c345",
+    "bytes": 2809
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/setup-fixed.log",
+    "sha256": "f5657d9521387cf16a61ba4a4f387e0a31b402ac87791ce6ea42909a030bc2a0",
+    "bytes": 2811
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/setup-main.log",
+    "sha256": "1916619feb9a9d2cc0987acabc451a36b53b2d8f34e0d2aa7aaddc4c1685c5c4",
+    "bytes": 2702
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/summary.txt",
+    "sha256": "ca1a057d7a62f7ce21cca154ceb8a93698b94dc34e8983e459bade42ab761f93",
+    "bytes": 593
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/results.json",
+    "sha256": "82134f9ba41c080f610c41c66012dba52189ad57e1cd26a38c31c3f3cf1c702c",
+    "bytes": 3688
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/results.json",
+    "sha256": "c694619dd5c127dde87fc795759b4222e51dbe64e09c9dee18e27c52ac814834",
+    "bytes": 3252
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/supplementary-main-runs.md",
+    "sha256": "581333a57aaf582f29a0b118224c372216ca64216c2f8c504509b7d0b5715f22",
+    "bytes": 3543
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/environment.txt",
+    "sha256": "4c1c6f192434e78bbe01607d26708e887f3a3d969fd53ff4bd343f82c284bf08",
+    "bytes": 929
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/hashes.json",
+    "sha256": "360e4c5e7a7fd2e3425e9c1ad2a2e7de0c6f040d73267d2b855f672c231ad859",
+    "bytes": 4322
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-1.log",
+    "sha256": "05f9cd5fcdf39907344576f761a33f2405a9783f61201ab96004811b188aa0c5",
+    "bytes": 820892
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-2.log",
+    "sha256": "819be55e840ff39e910d44299a2056fc8f112bbb6a24dbba72a1fa840f7bf416",
+    "bytes": 18974
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-3.log",
+    "sha256": "5b0ea64c973b727beb4872b62dc872ff8cf239cbe4045f3b2b95bf3f701f333f",
+    "bytes": 14919
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-4.log",
+    "sha256": "90a5c0a4b2690d04335d2eb1537bdd4289ba076b9e36b0a05f3fe9c629c63f9d",
+    "bytes": 15341
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-5.log",
+    "sha256": "e6c4faecff7412d2ef268a816d1782e2f43c8be2ca9e60ec0426b2c76811f18e",
+    "bytes": 15338
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-1.log",
+    "sha256": "353d845778793a18b5ab9cf24292bb48c9f2fa98610f787c0c363bef9d2867ff",
+    "bytes": 816361
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-2.log",
+    "sha256": "7d0deb2ee1ba38c7c1401cb8becfd5bb5ec68ee94e942c52cd0e3d34f2a6deda",
+    "bytes": 18653
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-3.log",
+    "sha256": "2c56fc1c38f5a8ee81a6818a1772e8e63134f429c5df438d481ec64e949481e0",
+    "bytes": 14409
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-4.log",
+    "sha256": "60cd3f5cb0dd1f1e8779e9109871d243eece989fc1bf9a260625d4106118d5c1",
+    "bytes": 14409
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-5.log",
+    "sha256": "513cf8901d4e5fcfbc22c617fc5e1e36746a5a237c902fd71bf375cc84fe63ed",
+    "bytes": 14622
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-1.log",
+    "sha256": "63547efcf6bd061b390b7944831bcb26747dc91e575f7b0c3bfcf43dc11d631e",
+    "bytes": 484864
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-2.log",
+    "sha256": "fee8b1c9a9e8143922427fedaec49bbe7cc240eacecca5fe3ad474cff097646d",
+    "bytes": 21440
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-3.log",
+    "sha256": "15a18ac359c556c5121f40439f706190c66a935a01ed1d0f8f6863a1da1d1fc6",
+    "bytes": 17439
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-4.log",
+    "sha256": "bf535e68d6840603e28ead3ac07caeb3738b82e7157d9e5f2f37fa8a1b2c87f4",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-5.log",
+    "sha256": "7c0fca00452770b526776635eaea9b00751dcf026ed6cb4c591149632b32d688",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/setup-faulty.log",
+    "sha256": "45d195e93136e5589fb7f27b8c6b2bcb37eb61a0c018a492f8c0977149a5c345",
+    "bytes": 2809
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/setup-fixed.log",
+    "sha256": "f5657d9521387cf16a61ba4a4f387e0a31b402ac87791ce6ea42909a030bc2a0",
+    "bytes": 2811
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/setup-main.log",
+    "sha256": "1916619feb9a9d2cc0987acabc451a36b53b2d8f34e0d2aa7aaddc4c1685c5c4",
+    "bytes": 2702
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/summary.txt",
+    "sha256": "951071948004a800e866c592691f8dbaac07caa0abbbac369bb38c12789f9b6f",
+    "bytes": 594
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/README.md",
+    "sha256": "cc265a7eda85926db4272a7df6719ab990ba29f85ff09cc5e6a2ac34a2baeab8",
+    "bytes": 1032
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/environment.txt",
+    "sha256": "33adcd0e31b726eb5d3e0433bfd4049872c794ced3389248ad1e5201ed8696c0",
+    "bytes": 927
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/hashes.json",
+    "sha256": "d6d4eebafd29daa91da027007fdced76105eae0037d86fbf752db4a6efb027c5",
+    "bytes": 4322
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-1.log",
+    "sha256": "6bfd3948a040d2c92c77a6dc278ddb0c5f10f11bb4a6e32ff83b9fc89b7761c1",
+    "bytes": 820466
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-2.log",
+    "sha256": "2d8db046d6963f725e7a45cc9bca3eba0e3f26c36f2a1fa6f1d8660479973d1d",
+    "bytes": 18968
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-3.log",
+    "sha256": "4bffdf23b4257813682f3c0a106213dd946fb0719ebae75f9bc8904a2a5a9d1a",
+    "bytes": 14910
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-4.log",
+    "sha256": "87ed1bbafdc5e9e8ee43b00959ba1b6d51d25b3eb7a4fdefe42719c53da8d5b4",
+    "bytes": 14910
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-5.log",
+    "sha256": "71e3c7cc591e922fb568c56426ef955c0469835532960efb27952fdb15aca70e",
+    "bytes": 14910
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-1.log",
+    "sha256": "043c540f3b85ed303ebb4ded6fff9339b9e836a54743072aff79a60fcab57406",
+    "bytes": 815955
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-2.log",
+    "sha256": "b9e7791052f5c39539af27dae3e22e5ec86d60c05704e2e0afcd384e7a075112",
+    "bytes": 18437
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-3.log",
+    "sha256": "54a98b876c28bdbf77aeec33aef29a2b4e3c619b26eae97047194a10e3dec43a",
+    "bytes": 14406
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-4.log",
+    "sha256": "7446eea758a4fa4b16d81b9d5ca76a0122c02b7bc0c46290e30347796ea3444d",
+    "bytes": 14406
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-5.log",
+    "sha256": "2c70d18d59fa2a98e74f5240d0d039632e6a500033cd5d672ee36f4490c4c6ab",
+    "bytes": 14406
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-1.log",
+    "sha256": "cb6af0956b4c83aae9e94a63f42e539ece927cc293a00ea2ed7222c1368e5b5a",
+    "bytes": 484861
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-2.log",
+    "sha256": "0df5f028d2a86134af2192449df91d8d3426a3da70970261b3d7e20a0bc9fbf6",
+    "bytes": 21440
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-3.log",
+    "sha256": "b01dcb8e25a134c26b6255c56a80e229d69e66d65f8dda2ad5643ff2efe3e6f1",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-4.log",
+    "sha256": "6bcc267154b0ae04ec46526d2e2936549e8badbd0948fe1e40e44aa7277b8b0d",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-5.log",
+    "sha256": "2cd3d8498a2b0fbfe141005d711189d4c08d7aa039ca8a430fe24b3cb795206f",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/setup-faulty.log",
+    "sha256": "45d195e93136e5589fb7f27b8c6b2bcb37eb61a0c018a492f8c0977149a5c345",
+    "bytes": 2809
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/setup-fixed.log",
+    "sha256": "f5657d9521387cf16a61ba4a4f387e0a31b402ac87791ce6ea42909a030bc2a0",
+    "bytes": 2811
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/setup-main.log",
+    "sha256": "1916619feb9a9d2cc0987acabc451a36b53b2d8f34e0d2aa7aaddc4c1685c5c4",
+    "bytes": 2702
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/summary.txt",
+    "sha256": "cd1334950bdb1b9e72630f25eef2d0cd0117ad0317ba58992f3d4e1bad4c236e",
+    "bytes": 591
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/results.json",
+    "sha256": "b30af667ce6eca78aa087da7b81568e88570cba0c7dbc68b82bd4b44b1efbde9",
+    "bytes": 3097
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/results.json",
+    "sha256": "4671bb9977ff75befc60714e299792de01d3b4b78ef877bbec1a4e883c0b5220",
+    "bytes": 3303
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/run.sh",
+    "sha256": "a8ff4a1ad9ae754df3d35803d23b3adb293913db66b772f08f83ccd96e431b0a",
+    "bytes": 2310
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/sanitize_logs.py",
+    "sha256": "b14a2d8de0d8d0942844d35acd2791269303fe468354b8f57f1849b8f14418a0",
+    "bytes": 1645
+  },
+  {
     "file": "reproduction/install_fixtures.py",
     "sha256": "39ceb0e2be26ca57497fe3a8f558ba5044879d89190d322d05a630bb97aea176",
     "bytes": 1518
@@ -528,6 +1023,996 @@
     "file": "reproduction/run_test.py",
     "sha256": "d2a33dc80d717c93733db6bca8fb441e750eb25daa0b907df0d987daf48371a0",
     "bytes": 1207
+  },
+  {
+    "file": "reproduction/scouting-batch1/README.md",
+    "sha256": "05fb1e519ebc628ab3be7e7140c95fdf175c56026555343074202f1f489550fa",
+    "bytes": 3294
+  },
+  {
+    "file": "reproduction/scouting-batch1/REPORT_DRAFT.md",
+    "sha256": "62bdc946b405b713228588bab8f4f54ccb017b0a7933bf37841a39bbf8ba9a0b",
+    "bytes": 4590
+  },
+  {
+    "file": "reproduction/scouting-batch1/runner-v1/README.md",
+    "sha256": "4f0cd7dea1dd77f2b48ce87f4b161ed433bccd538cbf56de2d13eedd1b3f885e",
+    "bytes": 3770
+  },
+  {
+    "file": "reproduction/scouting-batch1/runner-v1/cases.json",
+    "sha256": "956587beaf0233c3637abbe86114f5861ce58e4994328a7ca1a1381d96a1babf",
+    "bytes": 4985
+  },
+  {
+    "file": "reproduction/scouting-batch1/runner-v1/patches/supabase-1428-parent-listenerCount-observational.patch",
+    "sha256": "9ba35a0f6ef78faae52810ec172b37672f270bcefdc33d1308392c2fd594eddf",
+    "bytes": 715
+  },
+  {
+    "file": "reproduction/scouting-batch1/runner-v1/replay.py",
+    "sha256": "5d70436ea5bf5d53605853b6b7ee3b168799816ea7f093990f8b21c2dc5c265f",
+    "bytes": 14129
+  },
+  {
+    "file": "reproduction/scouting-batch1/runner/RUNNER.md",
+    "sha256": "4f0cd7dea1dd77f2b48ce87f4b161ed433bccd538cbf56de2d13eedd1b3f885e",
+    "bytes": 3770
+  },
+  {
+    "file": "reproduction/scouting-batch1/runner/cases.json",
+    "sha256": "2d4a7e3badd3a4a72c22674e8fe2e8bb432f0c8780139e7e5851d90a555e4f58",
+    "bytes": 5450
+  },
+  {
+    "file": "reproduction/scouting-batch1/runner/patches/supabase-1428-parent-listenerCount-observational.patch",
+    "sha256": "9ba35a0f6ef78faae52810ec172b37672f270bcefdc33d1308392c2fd594eddf",
+    "bytes": 715
+  },
+  {
+    "file": "reproduction/scouting-batch1/runner/replay.py",
+    "sha256": "495c386b2bd57b9b8b6602f1f0cf2a99e509b7975225c9a586415516d8cc3fbb",
+    "bytes": 14258
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/README.md",
+    "sha256": "8bc304eda30b7f6f1a7bad0190604c1617cde8a9da22552d6bf50ecedcaf9eca",
+    "bytes": 3209
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/first-run-no-tests/results.json",
+    "sha256": "003d456b20fce00ce2e15f83771fb6af9b936cd2077bb3bf861311234dc662f4",
+    "bytes": 12838
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/first-run-no-tests/summary.txt",
+    "sha256": "57c3cd5fac4a2b6f5c1333a5c603dc71ad3069638b47343cb7b23a8052b72d9d",
+    "bytes": 1915
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/environment.txt",
+    "sha256": "d799c624fb7f395b5c3c82d5a5d9c4eab5b5c836f6cf00033b7710caf8c45bcd",
+    "bytes": 416
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-build.log",
+    "sha256": "5f92a49595373d9490a214a5f74d3bfa39f8f5e3f05cb8e6ce0d148c87581a2a",
+    "bytes": 18268
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-cancellation-run1.log",
+    "sha256": "7783ae893afdbe6cbe20c42a17853a04433a8e031ef58bc7f2d107700891327c",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-cancellation-run2.log",
+    "sha256": "7783ae893afdbe6cbe20c42a17853a04433a8e031ef58bc7f2d107700891327c",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-cancellation-run3.log",
+    "sha256": "7783ae893afdbe6cbe20c42a17853a04433a8e031ef58bc7f2d107700891327c",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-cancellation-run4.log",
+    "sha256": "6c343bb5da84e0577901a05a38079878555f2b486839d07cdaa51a5f50546293",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-cancellation-run5.log",
+    "sha256": "6c343bb5da84e0577901a05a38079878555f2b486839d07cdaa51a5f50546293",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-error-run1.log",
+    "sha256": "f9e32605000a7cc524e6aa331d7156cf1da8952aa1c903163cfee076a761d5ac",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-error-run2.log",
+    "sha256": "6b5ef09a18bdcfaff620775fb6cf79195a0596e228fa739fb93cc64755b9a727",
+    "bytes": 1942
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-error-run3.log",
+    "sha256": "509964d06c84121299c66fc7d80ed259fee11c01d4f53c36c40e85e2011af2bc",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-error-run4.log",
+    "sha256": "82db2f0909da32515da9b697214bdbb4f538de7d085008a26925fc6bc378d8e3",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/faulty-survives-error-run5.log",
+    "sha256": "0e7cf29f3778677fcb3dcaaddac8ecbed0fe2b88ebb1e52cddbafceaf0e348d0",
+    "bytes": 1940
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/hashes.json",
+    "sha256": "eca5f10f8a041ebd5d315a207afb53f0237fac63dfcc8fbec67949c2f2a39e32",
+    "bytes": 7508
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-build.log",
+    "sha256": "76db06e09cd7ae4cb6803ef7d26e6abe8f7fca1466cfbf71f73f8366e59b263d",
+    "bytes": 3643
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-cancellation-run1.log",
+    "sha256": "90cd0950e71c9ab52526b26dd81ceed0873be0e1cf6684398d803d918b779c4a",
+    "bytes": 1478
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-cancellation-run2.log",
+    "sha256": "e3ae1bfa21ffa6b9a125238cce858f57c6832ddf97aee2458dc8df7d71fa3b3f",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-cancellation-run3.log",
+    "sha256": "bd8d99806d7caaa97220eb08938e19279c4f76c6f5fbe29e54c6c272af3d9273",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-cancellation-run4.log",
+    "sha256": "de416bbb7b8634245999a24d81a73332069652c86f4322a7a0f35bb6b5007f1e",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-cancellation-run5.log",
+    "sha256": "e34fb5a12b401d0901e5507bb1d0f61074939646fcf11f7fd1f7fb21d927e2e9",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-error-run1.log",
+    "sha256": "135cd5441ef99307a326d907f1d2984e086bf44fad8ccf782569304a9b4729fc",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-error-run2.log",
+    "sha256": "83b179cb77004c5090d9990cd1e66f4771c91c8ef7ce8f74185cbd8ecf113213",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-error-run3.log",
+    "sha256": "1eec06958a4ae897764cc2ce55624d9c43d7b7d95ec77e6c5d63f79fcd344b52",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-error-run4.log",
+    "sha256": "66c184ed5efaa22762b9faa6155c1f54a2437c30285085f58aa28af234eefdba",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/main-survives-error-run5.log",
+    "sha256": "4ee767e3ed201ca00f8ab5557222254c84794ef47d841d9f923f74fa037cdfb2",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-build.log",
+    "sha256": "b4eb9501c8d906c8cffb6cf86449a2bfc317d4410bbd0ab945f6a29fefb32f7c",
+    "bytes": 18257
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-cancellation-run1.log",
+    "sha256": "3bfd7f9769ae0b6c905ccecae069b73c7a99a13a6d13e9022da60ffdb9fdfb96",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-cancellation-run2.log",
+    "sha256": "584e66584f19c3aa592fa94655c6e308b96543c24f2417d69f0deaa0129fedfe",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-cancellation-run3.log",
+    "sha256": "d2313ac9a7a9cd2d12d8b0c0b89d4bcaf8c4088a299a5ddc9eae30d935146f61",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-cancellation-run4.log",
+    "sha256": "602093b1e263fabcbe2daea2df0968d7dd606796a2d817f86121e8ef04af1300",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-cancellation-run5.log",
+    "sha256": "fa98ba878ec55f0d9be94b774fd6a38114c16707985961886e908eda5b2cad05",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-error-run1.log",
+    "sha256": "519fe381254d1a5a12d29a26a6a85aed7253d25343643755057178421c096516",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-error-run2.log",
+    "sha256": "57cb4c667dc44904315fffcf6efe74cb308074ee28da3ad2d86aac9f2e75427e",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-error-run3.log",
+    "sha256": "95850a69f30587f348fdaedf686b95360d9359400434f718bd7d903d4b799782",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-error-run4.log",
+    "sha256": "77c19eaf3807457c6841f430ed3f30665e984e49338e58417b14fbbbc88dcac1",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/logs/repair-survives-error-run5.log",
+    "sha256": "0952bfd81c1312e9b749c275fcec86fb1d567a46f47dd02fc01b95307caf9158",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/README.md",
+    "sha256": "7ebdbe5cdc113beb026b52f5bb071ce5f36522969b7b09c5eb1e40a384261dad",
+    "bytes": 1631
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/environment.txt",
+    "sha256": "db1438996f464c48ac724b82ea59bc00cfd2ff6b7993d602a2a7257e53bd7d07",
+    "bytes": 423
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-build.log",
+    "sha256": "120fcada128212d4c503795e1e1dca240bca5429d76c1290ac5433ae6472e2ee",
+    "bytes": 18207
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run1.log",
+    "sha256": "8429248c9caa88d971ea1c2b827961a17bc991d7818d1130d95d874110dc08ea",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run2.log",
+    "sha256": "6c343bb5da84e0577901a05a38079878555f2b486839d07cdaa51a5f50546293",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run3.log",
+    "sha256": "6c343bb5da84e0577901a05a38079878555f2b486839d07cdaa51a5f50546293",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run4.log",
+    "sha256": "6c343bb5da84e0577901a05a38079878555f2b486839d07cdaa51a5f50546293",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run5.log",
+    "sha256": "8429248c9caa88d971ea1c2b827961a17bc991d7818d1130d95d874110dc08ea",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run1.log",
+    "sha256": "c688447bd1eb43b35bd14e45e357d50d2bf591430e65040d81874b72e78b3c8e",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run2.log",
+    "sha256": "72a877303750b2f73f98698e3f82c2ada7dd9089572a09375f1e84a900f8b9c9",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run3.log",
+    "sha256": "716f07ef7b74e9e37329215574d6cbec601b8f9cde7cc0335dcf892196fca238",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run4.log",
+    "sha256": "07412319dd939275a942fe7e7142243b9d84cbc9ad123880bfb5ee34a7d43551",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run5.log",
+    "sha256": "74dbc4ab9b6222dd4a81a05fe858d599e082a59132b58bad03147d25076f45d5",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/hashes.json",
+    "sha256": "0323745c3777ddec757e0d57ec54b6db0473fb539ad14ed2ca2271123e9686b6",
+    "bytes": 7508
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-build.log",
+    "sha256": "92a599e1f1eccffa34684b1a4de063b2f4073f9ed795498be52b5ab95e45dcbf",
+    "bytes": 3063
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run1.log",
+    "sha256": "fd9de8159a192b7552f2dcd9088379b8f1178f475619bb617dd42930a5720970",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run2.log",
+    "sha256": "390e8c8b07c7fe8025467df27b9eceb981abbe7b1fc5a259abca1cde82015b56",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run3.log",
+    "sha256": "90a5484f4582f8afad2c0f99ac07dae55f956ece1f32891443dd6e3eda9a70e2",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run4.log",
+    "sha256": "a0e17ca062832bad1ee72c1c042b834009d73d3011eb79e64fea763d8e47a561",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run5.log",
+    "sha256": "c4495bd3d2e452baad40a0f40cb5883f8dd940beb9a9dd8911cb9f16cc9fe34d",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run1.log",
+    "sha256": "67af8a982aa5b9a90ad2a10e571314f35f64f99c4d537143c37e213af25c30aa",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run2.log",
+    "sha256": "8208b3afe4d1c0f38d7aba703bc6a9971557dccc04701bdc6152a31beea2f32d",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run3.log",
+    "sha256": "aa0846729b240f7a3ede43adb7b4492d004cb97a6461068cf4f970876905ef76",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run4.log",
+    "sha256": "82575f1e2bec24d788dbcd2654f39051c7f2c77e7672a3f2c45f67e105c362b3",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run5.log",
+    "sha256": "8fa91ca8f51bc4e8d74f5a3888a250ffd84509fd0bc6fbcfde12810d9addedf1",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-build.log",
+    "sha256": "835ca0c3eea52d654b0cce7e9e729eb5e08249cc2df1bc313495d2192782f428",
+    "bytes": 18357
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run1.log",
+    "sha256": "941f3e387bd6bbc0eae2e30c87a9a9d83c01df6b93806937bedd9a4c76664241",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run2.log",
+    "sha256": "21aae60972fbd83c418e0e68d7d24d0ec7be85a760b08b9b5ebbbce0ca6015c2",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run3.log",
+    "sha256": "01782857593924bd1e428e59a8231796c5065866567311677a38bd41dc7cb4db",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run4.log",
+    "sha256": "d9492f337df8caa7a5d4e377634a0530fde73543f436e608d246126d71a81fb2",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run5.log",
+    "sha256": "081bbab66fd28f9952f798b684b3cc914b0e8bad84ac16f8c08faaa12c26c36a",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run1.log",
+    "sha256": "2ddf468658c79d910e30f0c653f492b5342628fecb7d52a9251b58702e6b5d12",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run2.log",
+    "sha256": "0347bfd6f81705fdef27b88a4e9e09b6de11a9e0258555742804368c0bba68a3",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run3.log",
+    "sha256": "96864b464768a41bcadd7c70d222c562ff12dbc5d018e758e0ffd8fd39a54c8e",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run4.log",
+    "sha256": "80bcd5d887918a25b7e3b12f256ad22d67df55940516f14a7a5b551e48fc6a3d",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run5.log",
+    "sha256": "937cc4db26602410bb0baf0f6770a42358c0317218bfe80092209ad87738c4c9",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/results.json",
+    "sha256": "b77f96af1486fa3510ada40314acf257206c86e366c01dbf8570686012fd3fe6",
+    "bytes": 15561
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/summary.txt",
+    "sha256": "d285bbe0bdd2927901e201f42c3ad4dbaa5a2ceba8379b79ff09e87e2ec93f44",
+    "bytes": 1785
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/results.json",
+    "sha256": "f041f735b58134b322008388b9d8bc3dae46f2b6f67b3876bc6c8289e62bf144",
+    "bytes": 15557
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/summary.txt",
+    "sha256": "5bb5ab4151028bc74e8330ba6ee76ed0a00c923c9780e8953de9a9f7560846fb",
+    "bytes": 1786
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/README.md",
+    "sha256": "8073d7ad4dbd8ac9544e172cfeb2367b74ba885ef9e8a76360174774bb3abf3b",
+    "bytes": 2206
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/environment.txt",
+    "sha256": "36b1939b60e04b9ce325d4de94948f5b439c2e2bf5524f28d369b3862c440f5a",
+    "bytes": 416
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/faulty-build.log",
+    "sha256": "5004b1f53c7b69d5b2a703e74a84cc1e8b7a912b672b200e46c9f1a9552f5755",
+    "bytes": 60021
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/faulty-removes-listener-when-cancelled-early-run1.log",
+    "sha256": "fb04160facf4edcc7e660cbc1fadb1ec3c6d7e9e717fcd2253993b25a3d13213",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/faulty-removes-listener-when-cancelled-early-run2.log",
+    "sha256": "c69f87c4ce8b92b09b26da84207f8629049cd9add3ed7d0c2ec105c21a1a61b6",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/faulty-removes-listener-when-cancelled-early-run3.log",
+    "sha256": "6432688ffa0d92f8e52efda198607fda791143c51daf6be441299aea5b834e1f",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/faulty-removes-listener-when-cancelled-early-run4.log",
+    "sha256": "030d9e68ec097ee36e308af2e8f096d0fbcc5cf28796d4a834692d8970198955",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/faulty-removes-listener-when-cancelled-early-run5.log",
+    "sha256": "5f34844ad6211d793e4a6419f7f61bf8cc96bdba088ad550f93f3880c7c59ba0",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/faulty-setup.log",
+    "sha256": "71db5a38aac39c263fdaa3d1cbf4dba76c53f86dc0adaf6d8029f6423e05d5de",
+    "bytes": 252
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/hashes.json",
+    "sha256": "205832aea65e481cb2f6b11ede7d8c9c225195894593617cf1b486a24bf61cdd",
+    "bytes": 3255
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/repair-build.log",
+    "sha256": "98ba3337556e4eaa18563103abfdaf151b4c87636a2eafcc890780ab4fb15b0a",
+    "bytes": 60418
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/repair-removes-listener-when-cancelled-early-run1.log",
+    "sha256": "9e5ffb89b45b3245f5cc906e9f9c8c3ddf85a7875340fef81438993049a98399",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/repair-removes-listener-when-cancelled-early-run2.log",
+    "sha256": "efea7395066abb39e8ee186ecd761d1eebdabec88ac5e191dad0eee3c42eee15",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/repair-removes-listener-when-cancelled-early-run3.log",
+    "sha256": "4989912389a32046b1ad48be61bebf9f606661f7eca48eb939efe7994b798421",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/repair-removes-listener-when-cancelled-early-run4.log",
+    "sha256": "a944ba009eecd4150463177061d03374efbc88a06eabf4cbaef6d1309f11284f",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/logs/repair-removes-listener-when-cancelled-early-run5.log",
+    "sha256": "993af7b988f3cfd2095857efd92cbf02415e7d2ae465e3635cda45999e02033a",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/README.md",
+    "sha256": "a5259703adc908bb1510f3b98f8f6906b4bd699794df14041dd92e7cd6a8f33c",
+    "bytes": 1513
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/environment.txt",
+    "sha256": "074ea25425581d0cd22b41a5dd0a769e174eb94c9e044fe549f0f4058d0b1179",
+    "bytes": 423
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-build.log",
+    "sha256": "ff4b154c8ae301c596ca273f90db0617e894b7f632be598ce43237c30ec72775",
+    "bytes": 59880
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run1.log",
+    "sha256": "bcbead420cdfb826cd80b428e1502d88827ad17d743294b7a82de5d672e19974",
+    "bytes": 1662
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run2.log",
+    "sha256": "35f21e098edeb5a4b0032fa3ddd4e6de012af957ef022587595671e1b5294177",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run3.log",
+    "sha256": "afb549b8c7f443a2acaf5e7ea603309503fd9a0b130ef79488054e752b325d1c",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run4.log",
+    "sha256": "f02fd334f7a4f172e2a5a7dd3fdba22a064e383bdfe68adfb00ead9508fd338e",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run5.log",
+    "sha256": "94bbd64189ab5faca6145e040b656b8eafab26a809641d448db23fae571a004a",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-setup.log",
+    "sha256": "0b171972ba58a85995e4ef4d446ed507f91066928caf31b47928e7f0373945d2",
+    "bytes": 229
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/hashes.json",
+    "sha256": "b9b9e539a3d0a707ea9c24c44409255e2e8dc72a3e15cd8c593f16ddce6620a0",
+    "bytes": 3255
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-build.log",
+    "sha256": "193e9cbb895624148e655a9610ff4f4c71731db38ddae434b6576333211b75dd",
+    "bytes": 59335
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run1.log",
+    "sha256": "7bc0f710dda0e04eab4e034371c668f09942164904d24e7c96c466796c087ae1",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run2.log",
+    "sha256": "f8d3588dbd8f2abe6338dba81918e8516299f025605cc0f5ac3fcc6f37cbb5af",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run3.log",
+    "sha256": "df2d415be4eef975c086b2c0e1f9933f75079cc2b0b8d127f2116ad5582777c9",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run4.log",
+    "sha256": "d4c68496e9121a00c770bc602d111e6a8970096173e5a30f22828a6b8a8e5a8b",
+    "bytes": 697
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run5.log",
+    "sha256": "1c22cd43a6eed9ba468492a2b3fcbe72e53dd5d3094233a5e56fb22289d81cec",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/results.json",
+    "sha256": "ed005cb7518c085aa09e292413d88d1a5cc59d1c72a6fa0bdccb0f9cf4819434",
+    "bytes": 8590
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/summary.txt",
+    "sha256": "84072a8559a33d8b80e7b3db4e583eedc4e8ccde080628341efec449627f481a",
+    "bytes": 791
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/results.json",
+    "sha256": "b4d126b09c1e57c1a9e535bfc41835ad730ab0a78509e5c589c480de0cf0d8e8",
+    "bytes": 8586
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/summary.txt",
+    "sha256": "3465f833c76abf060e144941df44aece8f7025daff25c6b3702f364ac525e1c9",
+    "bytes": 790
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/README.md",
+    "sha256": "87f6ef3f4a672047f3dbc359ceda4301bd9b9416b265b61959f76bec5ffecee8",
+    "bytes": 3572
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/environment.txt",
+    "sha256": "9f67a0dd264b1d029cb37d1f4b7e860ff0723daa24e587d20d5abb76cceff36c",
+    "bytes": 416
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-build.log",
+    "sha256": "c1fa4c1a3e56afd73ab7608fe9b12573b3ee19c86bee9edcd55edfa45843e9a4",
+    "bytes": 81282
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-cancelled-stale-never-joins-run1.log",
+    "sha256": "65f079f4947c890e10ba00078088bd454decd49f1292575e0b07a06e04914682",
+    "bytes": 1643
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-cancelled-stale-never-joins-run2.log",
+    "sha256": "95f7862c7bfac772904445406347f0351836dbd41b3bd39318b069b764b06b40",
+    "bytes": 1643
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-cancelled-stale-never-joins-run3.log",
+    "sha256": "0e3e057567018f2adf9c38d01f4466a3a87d9a18c1ce91c23671fe443de4eb62",
+    "bytes": 1643
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-cancelled-stale-never-joins-run4.log",
+    "sha256": "8751bde1676ac5bb447ffe13941dec68aa3ea4152eeac5774b2bddc6ad870231",
+    "bytes": 1643
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-cancelled-stale-never-joins-run5.log",
+    "sha256": "462af0359f519f38ea931f9432538202cc6cc45502955ce4ed64b8484068cf2d",
+    "bytes": 1643
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-server-close-typed-error-run1.log",
+    "sha256": "aa85560bee1d85e20b7ec55df42ec3c30ffa2672ecad46df2d530731fcd26a63",
+    "bytes": 1888
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-server-close-typed-error-run2.log",
+    "sha256": "465555c22407dbe5e04e8bc63a3f74ee673e4249414f1f62e9e7586ace1bad89",
+    "bytes": 1888
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-server-close-typed-error-run3.log",
+    "sha256": "117cb94ba6dbef309a5942241bcb778163697620df1a4e7a56794d412474861a",
+    "bytes": 1888
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-server-close-typed-error-run4.log",
+    "sha256": "91a00166cc31820e13a4349ff67f69539d82a767d4caa2abefd0b97dae9247ab",
+    "bytes": 1888
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-server-close-typed-error-run5.log",
+    "sha256": "17214f6c52fa697fef663ca45e880f6723c8ec640c576b89da4fd3326e08acb0",
+    "bytes": 1888
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-stale-failure-leaves-replacement-run1.log",
+    "sha256": "5b1b20219d8098bd886f929d3d8d5f18a81ec0450323b7c611710ac0d9b8876f",
+    "bytes": 1161
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-stale-failure-leaves-replacement-run2.log",
+    "sha256": "e8fe9d3e4cceeb5695585a6ec1e4d532ed695626133e7f4eacd98bf9b94269b1",
+    "bytes": 1160
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-stale-failure-leaves-replacement-run3.log",
+    "sha256": "89d5731851efda30b51c66b3fd467ec0e2f799a446c346a576f5b63eb91163a4",
+    "bytes": 1160
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-stale-failure-leaves-replacement-run4.log",
+    "sha256": "3b66fc5d8d742fe52326b493ba108f1cbf5915c7e07963352889b1aae0cbc040",
+    "bytes": 1159
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/faulty-stale-failure-leaves-replacement-run5.log",
+    "sha256": "f1022b5b5bb08fef976c54c4fe51b4c7938ac6e0a8298378a3cf634658fade96",
+    "bytes": 1160
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/hashes.json",
+    "sha256": "a4ac74b34407a796a2bc8240553e4cf987c7e7dea6265632402dfca460f2a06c",
+    "bytes": 7629
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-build.log",
+    "sha256": "4c5c86727bc764c6a6d1422fab68447306701b7db0604c63dcfcfed6e13ed525",
+    "bytes": 80677
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-cancelled-stale-never-joins-run1.log",
+    "sha256": "893f7db80b24e0e688d3cc93ff7b66dad8dc7c603fc8388e5de835325cc26b6d",
+    "bytes": 580
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-cancelled-stale-never-joins-run2.log",
+    "sha256": "52a7997c301c2f2f0d42b4670f61232da901f00cd55081936ab7bad413c45837",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-cancelled-stale-never-joins-run3.log",
+    "sha256": "4c47620ab97f017c716d545f4b57111ccccfa7bc15470bbee989d4927593cc23",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-cancelled-stale-never-joins-run4.log",
+    "sha256": "00b135005c5f2ed89be0d49d0143749f04134efe6933ce9f84fa0cef3488b1a5",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-cancelled-stale-never-joins-run5.log",
+    "sha256": "cfde2ea56c780ef7ac8cd0cdcda0c53fc2a60e7647646e864e580bde105d4cef",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-server-close-typed-error-run1.log",
+    "sha256": "eb8b51a59a5f3f0eedaa625550bee4a376434297a2b92914d2ea6540686b00e8",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-server-close-typed-error-run2.log",
+    "sha256": "2e936be4bdce8cfdab20fe3569e37b0bf5ebbd72c85d2dc279409c769f465ee1",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-server-close-typed-error-run3.log",
+    "sha256": "b815cb1ae878f1f8865dd1ebf7162a63142f398b644e8e96641dfe90bfc22f22",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-server-close-typed-error-run4.log",
+    "sha256": "00bb10f21286fe8a4d670a72ef33e00fc961261d0388b4b0d35ec6525d7fdfeb",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-server-close-typed-error-run5.log",
+    "sha256": "d92666bba448c7a51fe0c743b915147ac376f888c1e2f7767aceebe55543c394",
+    "bytes": 601
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-stale-failure-leaves-replacement-run1.log",
+    "sha256": "5fec590d4a38d9f7c01ba7abe9d7ed826e32bc7497de1d30ecda9ec2060bdbfe",
+    "bytes": 609
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-stale-failure-leaves-replacement-run2.log",
+    "sha256": "b3886501d24ebed3ff2cbeafbcad22d4a87714792f172dfc6178cf7f7adce23b",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-stale-failure-leaves-replacement-run3.log",
+    "sha256": "3479ec0c2f1ad5389f4376c0533df1614a22e8921d74110a0369e3b10e4f2ad4",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-stale-failure-leaves-replacement-run4.log",
+    "sha256": "1bd6dc3ba332b7ad439d3f1aa55e1af6f63f6702323ee68394eed435c2733ef2",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-stale-failure-leaves-replacement-run5.log",
+    "sha256": "a39c10e70ea070691ef5dbdaafbea79a92889b52434734f55849d8bbc881cb5e",
+    "bytes": 607
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/README.md",
+    "sha256": "e0375cabc81a48a9f7bfdd69e98cee1d5ec6a0d058e7d40219650840ac691990",
+    "bytes": 1686
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/environment.txt",
+    "sha256": "47b50824fc6ed12963c1b0670e233c5c2a3de01353e544ae7be27abf93736c56",
+    "bytes": 423
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-build.log",
+    "sha256": "808632591e1ed2af3764ea60b8b760055858ce7907e0b7676ea6ce9c5539b447",
+    "bytes": 80284
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run1.log",
+    "sha256": "5c2011bee564e2057632b2e7e3d9968e38ffd55ae7d9371208d60243174667aa",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run2.log",
+    "sha256": "342647de47dd66b55305d728002d089291e077bb6b9481f57b7afad4a1e7aac6",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run3.log",
+    "sha256": "7e595b6d0b6729785264bd0edef25d45c0938c7ba08c64d7b71edbfe856a9826",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run4.log",
+    "sha256": "effadba1658dfa3d1b30108b91a61e77deb2db9f4250df514e6a5219c7e2ca12",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run5.log",
+    "sha256": "40a9f5947744f75ef8110af2d877a299d49d43d784b10f8373a27d4abd678371",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run1.log",
+    "sha256": "7cca776f7d4ef6161bd7582b4fa5f41dc9829402a26beddc7d8f02e26634ef95",
+    "bytes": 1897
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run2.log",
+    "sha256": "8f0fc39408355bc82227853651084e516a86c560a316e3591a8ad8b021bbd9d5",
+    "bytes": 1898
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run3.log",
+    "sha256": "0ad69b8c0d45337f55fad17ff0616b33922e272ae5ca9400645f04dd5ba62ff6",
+    "bytes": 1898
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run4.log",
+    "sha256": "a78897d8184ced71065f012be23aee2c5e7c5f319f60966ece5ae2df0cfccfc5",
+    "bytes": 1898
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run5.log",
+    "sha256": "af4aee2934cbf6f2f5939141d8db770eb3f411196a3e722a43ccdbcd5b0f591f",
+    "bytes": 1897
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run1.log",
+    "sha256": "bcd1d12fd5ef19a02fcc5accdd74a2c1271f168a6c2701d9b29ebd36ed009a57",
+    "bytes": 1171
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run2.log",
+    "sha256": "d0847126686d97c7fef366783bc2aa62cd7c553edf0cbf3d4c80fbd75d7ab89e",
+    "bytes": 1170
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run3.log",
+    "sha256": "4342fdd03e9809d5f11908536c2558bd1623ac56c0936b59c7f149de0c0bf33a",
+    "bytes": 1169
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run4.log",
+    "sha256": "129e13f8566baa7dd88eb1eb8d793afa3075f6e441ab860aa41418b3c6820b01",
+    "bytes": 1170
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run5.log",
+    "sha256": "60591e56ba0ca86b909595c2306f3de9c085f77bd4d1ce726722a8f7d01c0a56",
+    "bytes": 1170
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/hashes.json",
+    "sha256": "58c81bdc9de0ba80a1af1549d7e420493b306a90673d7463c8107195bd1ae358",
+    "bytes": 7629
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-build.log",
+    "sha256": "443ee3862bb60049dc2c33232478798dbcd1755dd58fb7376e7a12cf9b4cfc6c",
+    "bytes": 80331
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run1.log",
+    "sha256": "da2c254159b032cf36a1d3dfa20b2fe9b3625d94d099bb4a7ca13ce53e0680a3",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run2.log",
+    "sha256": "ff816b2deb6997dce225cf9fdcf9237896fabf854c0ee767e0d24e083b78a4a3",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run3.log",
+    "sha256": "ee638c62e1edf8176a3103cce08cbfdf33f76e9a04aae17223db02108aa38fb8",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run4.log",
+    "sha256": "214cad470804b38435007c00332edbc17d77046eca8e5af28c17ac524eb0e8bf",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run5.log",
+    "sha256": "c43e95d246876e212ed3fb0053cdec54e39cf9bd5f09411267fb612f54eb765f",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run1.log",
+    "sha256": "95260bff36114f8ba476d4e1b446627223baec22113ab7247035069360e62d4a",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run2.log",
+    "sha256": "451c29a69ac7b7e097e9e9fd09318d2e3bcc76d8efccb907fe5a3835bd85c9be",
+    "bytes": 601
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run3.log",
+    "sha256": "028469b9ef4b4b39c4789b69533b702a24f00d6d07ce99f5a84a887257c21e2d",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run4.log",
+    "sha256": "b2ffe87f46152ad8a6dc522ed4b41be1c5b81564e0f8f721f480993d97d06344",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run5.log",
+    "sha256": "5409087b8cd3d162c1c49321c2b36e71e608d193203d3afbfba79ca389c1eb75",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run1.log",
+    "sha256": "4428ad7fa5abe5c052ad4dad121afbb1e8ff5386e14cfc76a065f680e3ea90a6",
+    "bytes": 609
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run2.log",
+    "sha256": "2dbbba2e605abea422f42e8705e066f49a61527529f5421305feaf0427323cc5",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run3.log",
+    "sha256": "91803d805d7e67d8180e44e8ac0c653eca8c13f72a2bb7a85329609707abf3f0",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run4.log",
+    "sha256": "f8fb22d427c7946c583edcb11b8f44d2ad3df492260af4dba9474a659e698391",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run5.log",
+    "sha256": "391d257701c6fdaabe095d129c7299a827bc3c81414cce52371dc062b9735bc0",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/results.json",
+    "sha256": "84b9d5bb940d2cea4bf8f1d01df5e922c5acbe8e2faafbb2ec3c5ca748a3bf0b",
+    "bytes": 25163
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/summary.txt",
+    "sha256": "70d89f514fbb84bcc6ab55d155a527c4ee2d400018d333c6d5f44a349f52cfa2",
+    "bytes": 2092
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/results.json",
+    "sha256": "0d998a30bdf586eea7ab97364f84b9a6b5eb28dfbb08f32f24ba277cb33b18d0",
+    "bytes": 25001
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/summary.txt",
+    "sha256": "8c068e929d68f512e548fab509c2506bb2126df72cbd9455031ecbefb0a843a9",
+    "bytes": 2092
   },
   {
     "file": "reproduction/second-author-rerun/README.md",
@@ -1380,14 +2865,24 @@
     "bytes": 9142
   },
   {
+    "file": "tools/illustrative_checks.py",
+    "sha256": "c56d560a475603484ed03a9fc7b6d1e36f7872d49e2baa2a0d7c6eca0cacf9b2",
+    "bytes": 670
+  },
+  {
     "file": "tools/release_checks.py",
-    "sha256": "044bee2b330384e728ca5f676ac491e16e8de014e44da42c54d531a7cbbc9661",
-    "bytes": 3425
+    "sha256": "b140eb4560cf1c08ea4dd239dd601fc5f1c3e8899e413cfeb5c303b728fdde98",
+    "bytes": 4178
+  },
+  {
+    "file": "tools/test_illustrative_checks.py",
+    "sha256": "5dc099973d346cb5260654cac45057e9ec4a687a08cc3ccc5de344fd4ebe6f54",
+    "bytes": 1134
   },
   {
     "file": "tools/test_release_checks.py",
-    "sha256": "5ef231dd397e98eb81bab8614a9b618e2865ccda5d755efd0fb58e8dc61468e1",
-    "bytes": 3452
+    "sha256": "da6fb88129e08774b5dc224765a291d060caeaa3da3de6c29f704480dd3a2004",
+    "bytes": 4488
   },
   {
     "file": "tools/update_manifest.py",
@@ -1396,7 +2891,7 @@
   },
   {
     "file": "tools/validate_artifacts.py",
-    "sha256": "17aa4f607e485cd383794191c69ee1f1411cb3fe85cd1625f461780fe21b9d1d",
-    "bytes": 3144
+    "sha256": "52afc1d33d2649f7191a8f41eed9b672e8d5098535cc865bcb1f7ae564c20765",
+    "bytes": 3855
   }
 ]
