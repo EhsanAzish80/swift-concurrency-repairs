@@ -71,3 +71,5 @@ if __name__ == "__main__":
     root = Path(__file__).resolve().parent / "pilots"
     verify(root / "P03-AsyncHTTPClient-934", True)
     verify(root / "P08-Nuke-898", False)
+    from verify_p28 import verify as verify_p28
+    verify_p28()

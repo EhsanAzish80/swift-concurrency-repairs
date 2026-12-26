@@ -1376,8 +1376,8 @@
   },
   {
     "file": "research/README.md",
-    "sha256": "90522da2577f7d6182213ae5fe828bbeedf4f8b34f8a13c45fd0a4288c6c2b5b",
-    "bytes": 1981
+    "sha256": "5f338ab27e2a23278348f413bfec021e68231e0fe746456bdb1467ccd165eeee",
+    "bytes": 2352
   },
   {
     "file": "research/pilots/P03-AsyncHTTPClient-934/LICENSE.txt",
@@ -1455,9 +1455,79 @@
     "bytes": 5030
   },
   {
+    "file": "research/pilots/P28-Vapor-3536/LICENSE-vapor.txt",
+    "sha256": "eca7cc8beb0840e78a7007e9df1530132c1940d890006bbf0b51bdff089d927d",
+    "bytes": 1080
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/P28ServerProbes.swift",
+    "sha256": "46976c01790d6aa3cc2bd169dc8268343a5492ee42c33daee8a53d96a8c4db26",
+    "bytes": 4041
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/PLAN.md",
+    "sha256": "700c8a54d934b7bf5fa95bbf4a033923fdbff4354c2242473765e8b04d5a4cbf",
+    "bytes": 6860
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/Package.resolved",
+    "sha256": "ceb0dfdbe6f3d03f6c3c38d1e4a0ee4b548af4ab36e8aa4794305b5b2abdc902",
+    "bytes": 8021
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/README.md",
+    "sha256": "04ae063f77e7c369e02660940ff52961a040d9f68bed96504ecde95a4123195c",
+    "bytes": 4019
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/dependencies.json",
+    "sha256": "a816c0cf47405fb5ccbfca9b9a3556a855a0b6b52a7019cbaaabfaccadf4d6a4",
+    "bytes": 2124
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/dependency-resolution.json",
+    "sha256": "cf7af4e3f26d2f1eb600c32b7e76dd38e47478289e2a42a3334dca28aa92de7b",
+    "bytes": 3894
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/hashes.json",
+    "sha256": "e7392842110fce4037d6d7bb3fe19b86d9b39c0f9dedcdaa1f5a4351ac501f25",
+    "bytes": 18660
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/logs.json",
+    "sha256": "0e91b01a14c3eb19dbc67d602d90f76c3bea00c298cfde67e3ca8671fca6b27f",
+    "bytes": 245655
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/original-invocations.json",
+    "sha256": "d602008ee5d30bc86124104797ac8a9387dea448d399305ee575c130f1bfc50a",
+    "bytes": 82249
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/provenance.json",
+    "sha256": "d40bee017634e2919f04c36de13ad91db8cc8a6b6643b769da2d6ec5e0cff6d6",
+    "bytes": 3079
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/results.json",
+    "sha256": "f5e1491d8ec29ed3e6295f960858428e70ede2d4988539c5cd97e91d181f15a1",
+    "bytes": 53697
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/schedule.json",
+    "sha256": "1625ad62aa6b7691b4b19b716d6b439951b984de759f9ef2846ed4b5b68df0ff",
+    "bytes": 22676
+  },
+  {
     "file": "research/verify.py",
-    "sha256": "e7485d77a87693c2c16816c6dbac70ab2da7afde86df2983ad0f9c110b09116a",
-    "bytes": 3601
+    "sha256": "ac93e1d926afee04ddca3d414b1dbbbf50aaebcf482af4ac2c121b86aad801cd",
+    "bytes": 3666
+  },
+  {
+    "file": "research/verify_p28.py",
+    "sha256": "8f9d66bf0b1d94bb2359e612117886795611fbd5449e8fc3d6ea14425ba529f3",
+    "bytes": 3658
   },
   {
     "file": "tools/audit_contributor_artifacts.py",
