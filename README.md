@@ -1,14 +1,14 @@
 # What Swift Concurrency Repairs Actually Guarantee
 
-Practitioner technical report by Ehsan Azish and Pavel Akhrameev. Version 1.1, 15 December 2026. Two completed local regression comparisons and a targeted source review of 29 production defect families. Not peer reviewed; classifications are provisional AI-assisted first-pass coding without independent human agreement scores.
+Practitioner technical report by [Ehsan Azish](https://orcid.org/0009-0006-6254-139X) and [Pavel Akhrameev](https://orcid.org/0009-0008-2327-3323). Version 1.1, 15 December 2026. Two completed local regression comparisons and a targeted source review of 29 production defect families. Not peer reviewed; classifications are provisional AI-assisted first-pass coding without independent human agreement scores.
 
-[Read the report (PDF)](report/swift-concurrency-repairs-v1.1.pdf) | [Download the PDF](https://raw.githubusercontent.com/EhsanAzish80/swift-concurrency-repairs/v1.1/report/swift-concurrency-repairs-v1.1.pdf)
+[Read the report (PDF)](report/swift-concurrency-repairs-v1.1.pdf) | [Download the PDF](https://zenodo.org/records/25650677/files/swift-concurrency-repairs-v1.1.pdf?download=1)
 
 [Read the v1.0 HTML edition on 3nsofts](https://3nsofts.com/insights/swift-concurrency-repair-guarantees). The page, PDF and artifact ZIP were verified to return HTTP 200 on 6 November 2026.
 
-[Archived v1.0 report and artifacts on Zenodo](https://doi.org/10.5281/zenodo.24005436) | [Swift Forums discussion](https://forums.swift.org/t/pitch-split-continuation/90096/15)
+[Archived v1.1 report and artifacts on Zenodo](https://doi.org/10.5281/zenodo.25650677) | [Archived v1.0](https://doi.org/10.5281/zenodo.24005436) | [Swift Forums discussion](https://forums.swift.org/t/pitch-split-continuation/90096/15)
 
-v1.1 release files are finalized on the v1.1 branch; PR #1 remains unmerged and no v1.1 tag or archival publication is claimed. The [v1.0 PDF](report/swift-concurrency-repairs-v1.0.pdf) and `v1.0.0` tag are preserved. See [CHANGELOG.md](CHANGELOG.md), [MAINTAINERS.md](MAINTAINERS.md) and [CONTRIBUTING.md](CONTRIBUTING.md). The Zenodo v1.0 archive preserves the initial files, whose README and publication metadata predate the live-link correction; use the links above for current access. The report, original data and logs are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); original scripts and research fixtures are [MIT licensed](LICENSES/MIT.txt). See [LICENSE](LICENSE) for exact scopes and third-party exceptions.
+The v1.1 report and companion artifacts are published on Zenodo. The companion archive preserves repository snapshot `ded3f709fca39ba060c74b07e7146888fcf1e19f`. The [v1.0 PDF](report/swift-concurrency-repairs-v1.0.pdf) and `v1.0.0` tag are preserved. See [CHANGELOG.md](CHANGELOG.md), [MAINTAINERS.md](MAINTAINERS.md) and [CONTRIBUTING.md](CONTRIBUTING.md). The Zenodo v1.0 archive preserves the initial files, whose README and publication metadata predate the live-link correction; use the links above for current access. The report, original data and logs are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); original scripts and research fixtures are [MIT licensed](LICENSES/MIT.txt). See [LICENSE](LICENSE) for exact scopes and third-party exceptions.
 
 ## Results and scope
 
@@ -51,4 +51,8 @@ No current Swift test is launched by the report renderer. Original v1.0 logs rem
 
 ## Citation and related copies
 
-The report and artifact publication locations are tracked in `publication.json`. The existing Zenodo DOI identifies v1.0 only. A v1.1 archive, co-author creator metadata, tag and Swift Forums update remain manual post-review steps; this PR does not publish them.
+Cite the published v1.1 report using its version-specific DOI [10.5281/zenodo.25650677](https://doi.org/10.5281/zenodo.25650677).
+
+> Azish, E., & Akhrameev, P. (2026). *What Swift Concurrency Repairs Actually Guarantee* (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.25650677
+
+Both authors’ ORCIDs are recorded in CITATION.cff and publication.json. The [v1.0 archive](https://doi.org/10.5281/zenodo.24005436) remains available. The [concept DOI](https://doi.org/10.5281/zenodo.24005435) represents all versions. Publication locations are tracked in publication.json.
