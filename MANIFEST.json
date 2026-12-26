@@ -21,8 +21,8 @@
   },
   {
     "file": "CITATION.cff",
-    "sha256": "091cce23b17c18ba29d4924decebc8834b08ad149cb87082bfa68f741b0fcde6",
-    "bytes": 692
+    "sha256": "7a72323655b54e94ddf9fed23b987d84b83b31f897feb0510a34fc11e4fb2690",
+    "bytes": 1295
   },
   {
     "file": "CONTRIBUTING.md",
@@ -56,8 +56,8 @@
   },
   {
     "file": "README.md",
-    "sha256": "917d1ac499158816dff34240a858351fa88dc568c523600bff568ccbdb05e071",
-    "bytes": 7646
+    "sha256": "898554896bddd979fd73a7183accd534fa6916231a3475d88a8c4857a0b6b7c3",
+    "bytes": 8101
   },
   {
     "file": "THIRD_PARTY_LICENSES/embrace-LICENSE.txt",
@@ -141,8 +141,8 @@
   },
   {
     "file": "publication.json",
-    "sha256": "b264420565aa95ca87f925c0656e733c7e65cecbf8dd6229a914e2b171d12793",
-    "bytes": 1758
+    "sha256": "7f9cb930a50583a2b1b1c4916960db005741f457696e35c65ea7d33ae71239f3",
+    "bytes": 1944
   },
   {
     "file": "report/export_markdown.py",

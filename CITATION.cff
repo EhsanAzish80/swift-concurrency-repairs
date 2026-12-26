@@ -4,15 +4,36 @@ title: "What Swift Concurrency Repairs Actually Guarantee"
 authors:
   - family-names: "Azish"
     given-names: "Ehsan"
+    affiliation: "Independent developer"
+    orcid: "https://orcid.org/0009-0006-6254-139X"
   - family-names: "Akhrameev"
     given-names: "Pavel"
     alias: "Akhrameev"
     affiliation: "Independent developer"
     orcid: "https://orcid.org/0009-0008-2327-3323"
 version: "1.1"
-type: report
+doi: "10.5281/zenodo.25650677"
+type: software
 license: CC-BY-4.0
 repository-code: https://github.com/EhsanAzish80/swift-concurrency-repairs
-url: https://github.com/EhsanAzish80/swift-concurrency-repairs/tree/v1.1
+url: https://zenodo.org/records/25650677
 date-released: 2026-12-15
-# A v1.1 DOI will be added after archival publication.
+preferred-citation:
+  type: report
+  title: "What Swift Concurrency Repairs Actually Guarantee"
+  authors:
+    - family-names: "Azish"
+      given-names: "Ehsan"
+      affiliation: "Independent developer"
+      orcid: "https://orcid.org/0009-0006-6254-139X"
+    - family-names: "Akhrameev"
+      given-names: "Pavel"
+      affiliation: "Independent developer"
+      orcid: "https://orcid.org/0009-0008-2327-3323"
+  year: 2026
+  month: 12
+  version: "1.1"
+  doi: "10.5281/zenodo.25650677"
+  url: "https://zenodo.org/records/25650677"
+  publisher:
+    name: "Zenodo"

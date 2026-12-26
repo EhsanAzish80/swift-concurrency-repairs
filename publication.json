@@ -7,7 +7,7 @@
     "Pavel Akhrameev"
   ],
   "arxiv": null,
-  "zenodo": null,
+  "zenodo": "https://doi.org/10.5281/zenodo.25650677",
   "github": "https://github.com/EhsanAzish80/swift-concurrency-repairs",
   "html": "https://3nsofts.com/insights/swift-concurrency-repair-guarantees",
   "pdf": "report/swift-concurrency-repairs-v1.1.pdf",
@@ -24,7 +24,7 @@
     "zenodo": "https://doi.org/10.5281/zenodo.24005436",
     "pdf": "report/swift-concurrency-repairs-v1.0.pdf"
   },
-  "release_tasks": "After merge: tag v1.1.0; Zenodo new version under existing concept DOI, adding both creators; Swift Forums update. No publication authorized in this PR.",
+  "release_tasks": "v1.1 archival publication is complete. Tags and Swift Forums updates are separate maintainer actions.",
   "author_contributions": {
     "Ehsan Azish": [
       "Conceptualization",
@@ -44,5 +44,13 @@
     "integration_required_before_release": true,
     "audit": "data/contributor-artifact-audit.json",
     "integration_commit": "bff84036a39a51dda868bbe110d9d79716920911"
+  },
+  "author_identifiers": {
+    "Ehsan Azish": {
+      "orcid": "https://orcid.org/0009-0006-6254-139X"
+    },
+    "Pavel Akhrameev": {
+      "orcid": "https://orcid.org/0009-0008-2327-3323"
+    }
   }
 }
