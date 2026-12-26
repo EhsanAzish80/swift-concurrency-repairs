@@ -1375,6 +1375,161 @@
     "bytes": 8317
   },
   {
+    "file": "research/README.md",
+    "sha256": "5f338ab27e2a23278348f413bfec021e68231e0fe746456bdb1467ccd165eeee",
+    "bytes": 2352
+  },
+  {
+    "file": "research/pilots/P03-AsyncHTTPClient-934/LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358
+  },
+  {
+    "file": "research/pilots/P03-AsyncHTTPClient-934/NOTICE.txt",
+    "sha256": "e5eab628baf9849380ce867d80f65ece8ff98daa48035f994714e6fe7dbdb3ce",
+    "bytes": 2170
+  },
+  {
+    "file": "research/pilots/P03-AsyncHTTPClient-934/P03PilotTests.swift",
+    "sha256": "3dcf721c154528045f128bfae3ccc17a9ac01e07b35ce95cbdfd2f85c5088dbe",
+    "bytes": 3058
+  },
+  {
+    "file": "research/pilots/P03-AsyncHTTPClient-934/Package.resolved",
+    "sha256": "fe88e7521fe489364cd13d89006e42fca20d20a95f686fbf8b24677d852aee7c",
+    "bytes": 5985
+  },
+  {
+    "file": "research/pilots/P03-AsyncHTTPClient-934/README.md",
+    "sha256": "74755bffbb604ac5488df4dddd471345ba2414d9cd34037ec276f73ed1d728f3",
+    "bytes": 2161
+  },
+  {
+    "file": "research/pilots/P03-AsyncHTTPClient-934/logs.json",
+    "sha256": "017fedaf3830405fff8c414988679a7bcd539c31472a937f908fb2141796f05c",
+    "bytes": 38143
+  },
+  {
+    "file": "research/pilots/P03-AsyncHTTPClient-934/results.json",
+    "sha256": "ed563a8829cf5939c66b9cd3c9b2453d45e8c09a0b9937d3aeed92c7234fb5ad",
+    "bytes": 23994
+  },
+  {
+    "file": "research/pilots/P03-AsyncHTTPClient-934/upstream-test.patch",
+    "sha256": "6a863e4b2f14cfdfd4a6b416cd08366e8a2f1834ef12a62de50f3eb5cd559c43",
+    "bytes": 2629
+  },
+  {
+    "file": "research/pilots/P08-Nuke-898/LICENSE",
+    "sha256": "9832f8b0b64803f7bb5a4f2649b3908edd3ead711b1ddd8c563a7fdb7d81b288",
+    "bytes": 1091
+  },
+  {
+    "file": "research/pilots/P08-Nuke-898/P08QueueControl.swift",
+    "sha256": "439079dd60c18fac97e88a6f333fbb00e9b98f18b495210fcba65d10bb8f3e10",
+    "bytes": 2574
+  },
+  {
+    "file": "research/pilots/P08-Nuke-898/README.md",
+    "sha256": "e7b10dbba86432aea7b76f6b962f66770a9d7400686e31d89bca4384a13378bb",
+    "bytes": 2753
+  },
+  {
+    "file": "research/pilots/P08-Nuke-898/logs.json",
+    "sha256": "c106310f7f8d031f5d8cb95d9ab62e2a2d5b072a081c638e8563bd60de891240",
+    "bytes": 35453
+  },
+  {
+    "file": "research/pilots/P08-Nuke-898/results.json",
+    "sha256": "9f1f378e0dda6b365dcbca13ea6311d180a1b5d5165cc33ff11b31fe3e908cf4",
+    "bytes": 28153
+  },
+  {
+    "file": "research/pilots/P08-Nuke-898/test-adapter.patch",
+    "sha256": "da79cee5b64de13113db6ef64fdb299d382e370b7a904ba66856b929a0c23871",
+    "bytes": 1773
+  },
+  {
+    "file": "research/pilots/P08-Nuke-898/upstream-tests.patch",
+    "sha256": "5d72d0009f6be91173558bec200bc718bdb6d23858bf952a855010931cdf82e7",
+    "bytes": 5030
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/LICENSE-vapor.txt",
+    "sha256": "eca7cc8beb0840e78a7007e9df1530132c1940d890006bbf0b51bdff089d927d",
+    "bytes": 1080
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/P28ServerProbes.swift",
+    "sha256": "46976c01790d6aa3cc2bd169dc8268343a5492ee42c33daee8a53d96a8c4db26",
+    "bytes": 4041
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/PLAN.md",
+    "sha256": "700c8a54d934b7bf5fa95bbf4a033923fdbff4354c2242473765e8b04d5a4cbf",
+    "bytes": 6860
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/Package.resolved",
+    "sha256": "ceb0dfdbe6f3d03f6c3c38d1e4a0ee4b548af4ab36e8aa4794305b5b2abdc902",
+    "bytes": 8021
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/README.md",
+    "sha256": "04ae063f77e7c369e02660940ff52961a040d9f68bed96504ecde95a4123195c",
+    "bytes": 4019
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/dependencies.json",
+    "sha256": "a816c0cf47405fb5ccbfca9b9a3556a855a0b6b52a7019cbaaabfaccadf4d6a4",
+    "bytes": 2124
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/dependency-resolution.json",
+    "sha256": "cf7af4e3f26d2f1eb600c32b7e76dd38e47478289e2a42a3334dca28aa92de7b",
+    "bytes": 3894
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/hashes.json",
+    "sha256": "e7392842110fce4037d6d7bb3fe19b86d9b39c0f9dedcdaa1f5a4351ac501f25",
+    "bytes": 18660
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/logs.json",
+    "sha256": "0e91b01a14c3eb19dbc67d602d90f76c3bea00c298cfde67e3ca8671fca6b27f",
+    "bytes": 245655
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/original-invocations.json",
+    "sha256": "d602008ee5d30bc86124104797ac8a9387dea448d399305ee575c130f1bfc50a",
+    "bytes": 82249
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/provenance.json",
+    "sha256": "d40bee017634e2919f04c36de13ad91db8cc8a6b6643b769da2d6ec5e0cff6d6",
+    "bytes": 3079
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/results.json",
+    "sha256": "f5e1491d8ec29ed3e6295f960858428e70ede2d4988539c5cd97e91d181f15a1",
+    "bytes": 53697
+  },
+  {
+    "file": "research/pilots/P28-Vapor-3536/schedule.json",
+    "sha256": "1625ad62aa6b7691b4b19b716d6b439951b984de759f9ef2846ed4b5b68df0ff",
+    "bytes": 22676
+  },
+  {
+    "file": "research/verify.py",
+    "sha256": "ac93e1d926afee04ddca3d414b1dbbbf50aaebcf482af4ac2c121b86aad801cd",
+    "bytes": 3666
+  },
+  {
+    "file": "research/verify_p28.py",
+    "sha256": "8f9d66bf0b1d94bb2359e612117886795611fbd5449e8fc3d6ea14425ba529f3",
+    "bytes": 3658
+  },
+  {
     "file": "tools/audit_contributor_artifacts.py",
     "sha256": "99e52a645a5b3ae3537b04c23bd040ee478f5d04083cc40ca4264ca3563d72f1",
     "bytes": 9142
