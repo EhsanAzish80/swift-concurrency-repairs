@@ -140,6 +140,271 @@
       "upstream_role_verification": "data/i04-verification.json"
     },
     {
+      "id": "I05",
+      "repository": "supabase/supabase-swift",
+      "source_url": "https://github.com/supabase/supabase-swift/pull/1578",
+      "status": "merged upstream; approved illustrative wording prepared for v1.2",
+      "in_29_family_denominator": false,
+      "faulty_parent": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+      "repair_revision": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+      "mechanism": "A failed subscribe resumes after reconnect and clears state belonging to its replacement; compare attempt task identity and recheck cancellation after awaited client calls.",
+      "upstream_tests": [
+        "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+        "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+        "cancelledStaleSubscribeNeverJoinsAfterReconnect"
+      ],
+      "upstream_author": "AndroidPoet",
+      "upstream_merged_by": "grdsdev",
+      "fix_author_is_report_coauthor": false,
+      "upstream_role_check": {
+        "pr_author": "AndroidPoet",
+        "repair_author": "AndroidPoet",
+        "merged_by": "grdsdev",
+        "checked_on": "2026-12-28",
+        "scope": "PR author, tested repair author and PR merger; original candidate authorship check retained. No universal identity or complete review-role claim."
+      },
+      "validation": {
+        "upstream_test_reused": true,
+        "production_source_changes": false,
+        "runs_per_test_per_revision_per_author": 5,
+        "executions": [
+          {
+            "executor": "Ehsan Azish, by hand",
+            "results": "reproduction/scouting-batch1/supabase-1578/results.json",
+            "environment": "reproduction/scouting-batch1/supabase-1578/logs/environment.txt",
+            "sanitized_hashes_verified": 33,
+            "revisions": [
+              {
+                "revision": "faulty",
+                "sha": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+                "outcomes": {
+                  "stale-failure-leaves-replacement": {
+                    "failed": 5
+                  },
+                  "server-close-typed-error": {
+                    "failed": 5
+                  },
+                  "cancelled-stale-never-joins": {
+                    "failed": 5
+                  }
+                }
+              },
+              {
+                "revision": "repair",
+                "sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+                "outcomes": {
+                  "stale-failure-leaves-replacement": {
+                    "passed": 5
+                  },
+                  "server-close-typed-error": {
+                    "passed": 5
+                  },
+                  "cancelled-stale-never-joins": {
+                    "passed": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "executor": "Pavel Akhrameev, by hand",
+            "results": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/results.json",
+            "environment": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/environment.txt",
+            "sanitized_hashes_verified": 33,
+            "revisions": [
+              {
+                "revision": "faulty",
+                "sha": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+                "outcomes": {
+                  "stale-failure-leaves-replacement": {
+                    "failed": 5
+                  },
+                  "server-close-typed-error": {
+                    "failed": 5
+                  },
+                  "cancelled-stale-never-joins": {
+                    "failed": 5
+                  }
+                }
+              },
+              {
+                "revision": "repair",
+                "sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+                "outcomes": {
+                  "stale-failure-leaves-replacement": {
+                    "passed": 5
+                  },
+                  "server-close-typed-error": {
+                    "passed": 5
+                  },
+                  "cancelled-stale-never-joins": {
+                    "passed": 5
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "test_overlay": [
+          {
+            "path": "Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift",
+            "from_sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+            "sha256": "7b3e4b875b0818bd3e61b43b83e00865390ce755a0cfa024f8155661b4028f1b"
+          }
+        ],
+        "execution_provenance": "Both authors launched the Claude-written runner by hand. Pavel disclosed an earlier AI-executed pre-run; only his hand rerun is retained. This audit executes no Swift.",
+        "tsan_enabled": false
+      },
+      "limits": [
+        "Backport Gate and harness hooks without changing their suspension points.",
+        "The PR body uses an older ChannelStateManager name; the merged diff uses RealtimeChannel and RealtimeChannelSubscriptionTests.",
+        "Different suspension points on the parent are part of the repair: two tests gate token lookup, one gates connection. Automatically resolved dependencies; same recorded versions across the pair. Later main was not replayed because the names were absent."
+      ],
+      "wording_approval": {
+        "basis": "Ehsan Azish reports Pavel Akhrameev approved the revised I05/I06 wording by direct message. No submitted GitHub review is claimed.",
+        "approved_text_commit": "af786fd3e7f706099096561ddcf4a90f193c667b"
+      },
+      "artifact_audit": "data/i05-i06-promotion-audit.json"
+    },
+    {
+      "id": "I06",
+      "repository": "swift-server/swift-service-lifecycle",
+      "source_url": "https://github.com/swift-server/swift-service-lifecycle/pull/177",
+      "status": "merged upstream; approved illustrative wording prepared for v1.2",
+      "in_29_family_denominator": false,
+      "faulty_parent": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+      "repair_revision": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+      "mechanism": "The parent source suggests the watcher can throw CancellationError before the operation finishes. The repair returns a shutdown reason and waits for the operation’s outcome.",
+      "upstream_tests": [
+        "testCancelOnGracefulShutdownSurvivesCancellation",
+        "testCancelOnGracefulShutdownSurvivesErrorThrown"
+      ],
+      "upstream_author": "fabianfett",
+      "upstream_merged_by": "FranzBusch",
+      "fix_author_is_report_coauthor": false,
+      "upstream_role_check": {
+        "pr_author": "fabianfett",
+        "repair_author": "fabianfett",
+        "merged_by": "FranzBusch",
+        "checked_on": "2026-12-28",
+        "scope": "PR author, tested repair author and PR merger; original candidate authorship check retained. No universal identity or complete review-role claim."
+      },
+      "validation": {
+        "upstream_test_reused": true,
+        "production_source_changes": false,
+        "runs_per_test_per_revision_per_author": 5,
+        "executions": [
+          {
+            "executor": "Ehsan Azish, by hand",
+            "results": "reproduction/scouting-batch1/service-lifecycle-177/results.json",
+            "environment": "reproduction/scouting-batch1/service-lifecycle-177/logs/environment.txt",
+            "sanitized_hashes_verified": 34,
+            "revisions": [
+              {
+                "revision": "faulty",
+                "sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "timeout": 5
+                  },
+                  "survives-error": {
+                    "failed": 5
+                  }
+                }
+              },
+              {
+                "revision": "repair",
+                "sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "passed": 5
+                  },
+                  "survives-error": {
+                    "passed": 5
+                  }
+                }
+              },
+              {
+                "revision": "main",
+                "sha": "41bfb86163f6f159a1865ec14b34c66016713fdb",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "passed": 5
+                  },
+                  "survives-error": {
+                    "passed": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "executor": "Pavel Akhrameev, by hand",
+            "results": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/results.json",
+            "environment": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/environment.txt",
+            "sanitized_hashes_verified": 34,
+            "revisions": [
+              {
+                "revision": "faulty",
+                "sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "timeout": 5
+                  },
+                  "survives-error": {
+                    "failed": 5
+                  }
+                }
+              },
+              {
+                "revision": "repair",
+                "sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "passed": 5
+                  },
+                  "survives-error": {
+                    "passed": 5
+                  }
+                }
+              },
+              {
+                "revision": "main",
+                "sha": "41bfb86163f6f159a1865ec14b34c66016713fdb",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "passed": 5
+                  },
+                  "survives-error": {
+                    "passed": 5
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "test_overlay": [
+          {
+            "path": "Tests/ServiceLifecycleTests/GracefulShutdownTests.swift",
+            "from_sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+            "sha256": "a4e303ef044be4b5aff53d3518703813dcc6511fcba3aec8367e4435de2779b7"
+          }
+        ],
+        "execution_provenance": "Both authors launched the Claude-written runner by hand. Pavel disclosed an earlier AI-executed pre-run; only his hand rerun is retained. This audit executes no Swift.",
+        "tsan_enabled": false
+      },
+      "limits": [
+        "The operation includes a 500 ms uncancellable delay. The 120 s external timeouts produced no test output, so entry into the test body and the location of any wait are unknown.",
+        "The error assertion establishes a failed cast to MyError. The logs do not identify the caught error.",
+        "Timeouts do not establish test-body entry or wait location. The line-398 cast does not identify the caught error. The first filter attempt ran no tests and is excluded."
+      ],
+      "wording_approval": {
+        "basis": "Ehsan Azish reports Pavel Akhrameev approved the revised I05/I06 wording by direct message. No submitted GitHub review is claimed.",
+        "approved_text_commit": "af786fd3e7f706099096561ddcf4a90f193c667b"
+      },
+      "artifact_audit": "data/i05-i06-promotion-audit.json"
+    },
+    {
       "id": "I07",
       "repository": "unsignedapps/Vexil",
       "source_url": "https://github.com/unsignedapps/Vexil/pull/154",

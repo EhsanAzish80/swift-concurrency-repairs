@@ -21,7 +21,7 @@ The practical lesson is to review separate obligations: who owns completion, wha
 | Scope and sanitizer obligations | 1-2 |
 | Kingfisher and Nuke validation | 3-5 |
 | Design, checking and review guidance | 6-9 |
-| Limits and illustrative cases | 10-11.6 |
+| Limits and illustrative cases | 10-11.8 |
 | Ledger, provenance and source links | Appendices; references |
 
 Key result: matched repairs passed the selected fixtures. The report does not claim ecosystem prevalence, a novel concurrency mechanism, universal repair correctness, or a measured 29-case tool-detection comparison.
@@ -210,11 +210,11 @@ For each asynchronous operation, write down the required lifecycle properties be
 
 | Review question | Concrete check to add to the design/test plan |
 | --- | --- |
-| Who owns completion? | Make the claim/remove operation atomic; identify competing callback and cancellation paths. Cover every branch of the completion path (illustrative I04). |
+| Who owns completion? | Make the claim/remove operation atomic; identify competing callback and cancellation paths. Cover every branch of the completion path (illustrative I04). Preserve the operation's result or error when a shutdown watcher finishes first (illustrative I06). |
 | What survives before registration? | Choose explicit memory for cancellation, terminal result or notification generation. |
 | Which identity receives the result? | Capture stable operation/server identity and define reuse or replacement semantics. |
 | How many receivers are allowed? | Specify single waiter, collection or broadcast; reject or retain additional registrations deliberately. |
-| When is work obsolete? | Revalidate after queue hops and suspension points, before use/publication (GRDB P10; illustrative Nuke I01). |
+| When is work obsolete? | Revalidate after queue hops and suspension points, before use/publication (GRDB P10; illustrative Nuke I01 and supabase-swift I05). |
 | How does teardown make progress? | Coordinate callbacks with release; avoid circular waits and account for platform activation/wakeup rules. |
 | Can cancellation invert the lock order? | Never resume a continuation or cancel a task while holding a lock that a cancellation handler can take. Take the continuation out under the lock, release, then resume. [I07, S4, NI1, U1, U2, K1, V2] |
 
@@ -347,7 +347,39 @@ This is an outcome test, not a mechanism trace or all-path proof. Later main inc
 
 Upstream author: anilcancakir. No report co-author involvement was found in upstream authorship, review or merging (checked 24 December 2026; data/i04-verification.json).
 
-# 11.5. Illustrative case: Vexil
+# 11.5. Illustrative case: supabase-swift
+
+## I05. supabase-swift #1578: a stale subscribe attempt interferes with its replacement
+
+While a subscribe attempt is suspended at an await, the RealtimeChannel actor can handle a reset or server close, cancel that attempt and start a replacement. On the parent (ce2f5c89), the old attempt can still send a join or clear state that belongs to its replacement. The replacement can also clear the shared flag that identifies a server close as the cause of cancellation. The repair (79e5cd07) tracks which task the server close cancelled, restricts cleanup to the task that owns the state, and checks cancellation after the awaited lookups before assigning joinRef. [SB1]
+
+Two upstream tests pause the first access-token lookup. The parent writes joinRef before that lookup. The repair moves the lookup ahead of the cancellation check and the write. On the parent, both tests find that the replacement has lost its .subscribing state. In the server-close test the first caller also receives CancellationError instead of channelClosedByServer. The third test pauses the first connection attempt. After the reset and replacement attempt, the parent sends two phx_join messages and fails the reference and channel-state checks.
+
+Each author ran each test five times per revision by hand. All three tests failed 5/5 at the same assertions on the parent and passed 5/5 on the repair. The first author used macOS 27.3 with Swift 6.4.4 and the second independently reran the tests on macOS 26.6.2 with Swift 6.4.2. Only the repair's test file was overlaid on the parent. The in-memory socket, test clock and explicit gates exercise selected orderings. They do not measure failure frequency in production.
+
+As in I01, the actor can process other work during an await. Before publishing a result or clearing shared state, a resumed attempt must check whether it still owns that state.
+
+I05 is outside the targeted sample and the 29-family denominator. Counts above are per author, per test and per revision. The two authors used the same Claude-written runner and test overlays; independent execution does not supply independent classification or a toolchain experiment.
+
+The shipped lockfile was rejected as stale; SwiftPM resolved dependencies automatically, with matching recorded versions on the two tested revisions. The three test names were absent on the checked later main, so it was not replayed. Results and sanitized logs: reproduction/scouting-batch1/supabase-1578/, including reruns/human-pavel/.
+
+# 11.6. Illustrative case: swift-service-lifecycle
+
+## I06. swift-service-lifecycle #177: preserving the operation's outcome during cancellation
+
+cancelOnGracefulShutdown runs the caller's operation and a shutdown watcher in a throwing task group. The parent source (3a186eae) shows how the watcher can throw CancellationError before the operation finishes. If the watcher finishes first, group.next() can surface its error. The repair (d7fe0e73) makes the watcher return a reason and waits for the operation's own result or error. [SL1]
+
+The two upstream tests provide different evidence. For each author, all five parent invocations of the cancellation test reached the external 120-second limit without test output. The logs cannot establish whether the test body started or where execution stopped. In the separate error test, each author saw five failures in five parent runs at line 398. The caught error did not cast to the operation's MyError. The watcher's CancellationError is a possible explanation from the source. The assertion does not identify the actual error.
+
+Both tests passed 5/5 per author on the repair and again on the later upstream revision 41bfb861. The first author ran the tests by hand on macOS 27.3 with Swift 6.4.4. The second independently reran them by hand on macOS 26.6.2 with Swift 6.4.2. Only the repair's test file was overlaid on the parent. The tests deliberately delay the operation for 500 ms in an uncancellable task.
+
+The watcher signals when to stop waiting for shutdown. The operation still owns the result or error that the caller should receive.
+
+I06 is outside the targeted sample and the 29-family denominator. Counts above are per author, per test and per revision. The two authors used the same Claude-written runner and test overlays; independent execution does not supply independent classification or a toolchain experiment.
+
+The first filter attempt selected no tests in 30 invocations and is retained in first-run-no-tests/. Only the corrected rerun supports the results above. No shipped lockfile was available. Results and sanitized logs: reproduction/scouting-batch1/service-lifecycle-177/, including reruns/human-pavel/.
+
+# 11.7. Illustrative case: Vexil
 
 ## I07. Vexil #154: resuming a continuation inside a lock that a cancellation handler also takes
 
@@ -370,7 +402,7 @@ Parent 0e608b5394e0bcfe2a469c82fdc255cd964c7a6e is the upstream commit “Added 
 
 The main packet records 30 invocations and the progress-rerun packet records 10. Ehsan Azish launched both runs by hand using runners and probes written by Claude. The runner automated builds and invocations. These are operator-executed runs, with no independent human classification or second-operator replication. The audit inspected sanitized packets without executing Swift. Both used Mac13,1 (M1 Max), macOS 27.3, Xcode 27.3 and Swift 6.4.4. [X2]
 
-# 11.6. Vexil evidence limits and review implications
+# 11.8. Vexil evidence limits and review implications
 
 ## Disk markers and what the timeouts establish
 
@@ -405,6 +437,8 @@ Pavel Akhrameev — Investigation (TSan mutation experiments; illustrative cases
 ## Human contributions and AI-assisted work
 
 Ehsan is responsible for the method, ledger, source review and original reproductions. Pavel directed Claude Code to write and execute the new scripts/probes, reviewed the scripts, then reran them in his own terminal. For I04, the second author also used Claude Code to execute replay scripts and verified the results with hand reruns. The supplied VM runs were AI-executed at his direction, not additional manual runs. AI assistance also supported source retrieval, extraction, provisional classification, original research-fixture construction, drafting and v1.1 editorial/artifact preparation. Human responsibility does not imply unaided fixture coding.
+
+For illustrative I05 and I06, Ehsan Azish and Pavel Akhrameev each launched the Claude-written replay runner by hand on separate machines. Pavel disclosed an AI-executed pre-run; only his subsequent hand-rerun artifacts are retained. This preparation checks those existing artifacts without executing Swift. Independent reruns use shared tests and scripts and do not establish independent human classification.
 
 For illustrative I07, Ehsan Azish launched both recorded runs by hand with Claude-written runners and probes. The supplementary progress probe changed marker recording. The report-preparation audit inspected only sanitized packets and verified runner/probe hashes, without new Swift execution.
 
@@ -594,6 +628,10 @@ PR #2 evidence is integrated and preserved. I04 was contributed through PR #3 an
 **[F1]** flutter/packages #13037: Complete StoreKit 2 finish when the transaction is not found. [PR](https://github.com/flutter/packages/pull/13037); repair [d0bf9548f414f10cbbad4a931840bcff9f749e88](https://github.com/flutter/packages/commit/d0bf9548f414f10cbbad4a931840bcff9f749e88).
 
 All case PR links in Appendix A are additional primary source references. Reference metadata and inspected sections were checked in the preceding literature review. No claim of exhaustive literature coverage is made.
+
+**[SB1]** supabase-swift #1578: stale subscribe and replacement state. [PR](https://github.com/supabase/supabase-swift/pull/1578); repair [79e5cd07af6af15296b2dd4400cd9eef00b442d5](https://github.com/supabase/supabase-swift/commit/79e5cd07af6af15296b2dd4400cd9eef00b442d5). Artifacts: reproduction/scouting-batch1/supabase-1578/.
+
+**[SL1]** swift-service-lifecycle #177: preserve the operation outcome during cancellation. [PR](https://github.com/swift-server/swift-service-lifecycle/pull/177); repair [d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7](https://github.com/swift-server/swift-service-lifecycle/commit/d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7). Artifacts: reproduction/scouting-batch1/service-lifecycle-177/.
 
 **[X1]** Vexil #154, merged. Parent 0e608b5394e0bcfe2a469c82fdc255cd964c7a6e and repair 8a7dd58dfca8652bfd140edef03174985b42a03b. [Source](https://github.com/unsignedapps/Vexil/pull/154).
 
