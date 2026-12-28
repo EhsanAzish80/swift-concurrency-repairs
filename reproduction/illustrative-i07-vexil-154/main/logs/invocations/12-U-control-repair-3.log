@@ -1,0 +1,13 @@
+􀟈  Test run started.
+􀄵  Testing Library Version: 2503
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite I07Probes started.
+􀟈  Test sequentialUpdateThenCancel() started.
+I07 completed=25000
+I07 completed=50000
+I07 completed=75000
+I07 completed=100000
+I07 finished=100000
+􁁛  Test sequentialUpdateThenCancel() passed after 1.959 seconds.
+􁁛  Suite I07Probes passed after 1.959 seconds.
+􁁛  Test run with 1 test in 1 suite passed after 1.959 seconds.

@@ -2,6 +2,9 @@
 
 ## v1.2 (unreleased)
 
+- Propose illustrative case I07 (Vexil #154), with operator-executed stress comparisons, a sequential control and a separate disk-progress rerun, outside the 29-family denominator.
+- Add a cancellation-lock review question with Swift standard library, SwiftNIO, Supabase, Kingfisher and Vapor source support, distinguishing lock ordering from delivery ordering.
+
 - Add illustrative I05 (supabase-swift #1578) and I06 (swift-service-lifecycle #177), with matching hand-run outcomes from both authors on separate machines and toolchains, outside the 29-family denominator.
 - Extend the review guidance with post-await ownership checks and preservation of an operation’s result or error; retain the I06 timeout and unknown-error limits.
 

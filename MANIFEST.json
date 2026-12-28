@@ -16,8 +16,8 @@
   },
   {
     "file": "CHANGELOG.md",
-    "sha256": "cb7e5ef278efe12eeb101aa9ec33af8ac9007f6a73de1311256823e928959018",
-    "bytes": 3818
+    "sha256": "3c78667a2d0aac24e3627df47ff4ba75f36b85a58c8833d6a50b2db4a9ba8ec9",
+    "bytes": 4181
   },
   {
     "file": "CITATION.cff",
@@ -135,9 +135,14 @@
     "bytes": 6857
   },
   {
+    "file": "data/i07-verification.json",
+    "sha256": "58ac34a0299cb352f3d192d9b54dc07e9cacb8ec81a5dc253e8e956595d2beb4",
+    "bytes": 3924
+  },
+  {
     "file": "data/illustrative-cases.json",
-    "sha256": "86df5b38b91091d075487656c97b52dc713ff9fb47106e1e67d74ad00b1a0476",
-    "bytes": 18811
+    "sha256": "c590f05af6bbb71d6e74b51a7321380ffa2dc508e2a506574e364d5a9072376f",
+    "bytes": 23019
   },
   {
     "file": "data/reproduction-summary.json",
@@ -176,13 +181,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "91996b7b04735bdd3aada97e3225cd6ca9833e5d403055e8099248ebe2e25f0b",
-    "bytes": 92497
+    "sha256": "31c2223bbb3d3188611e3decbae89af23d0620907845b59980acc1d1aa6c17b2",
+    "bytes": 102698
   },
   {
     "file": "report/report.md",
-    "sha256": "96b1a4fb28163f66c48173065af3b28915fd3f615b3e42cac7327f9a67f7a362",
-    "bytes": 60649
+    "sha256": "861afcedb388406ab71ea324904bb3330da89f58b1d68b33cb71caeb9282ff4e",
+    "bytes": 67518
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -196,8 +201,8 @@
   },
   {
     "file": "report/swift-concurrency-repairs-v1.2.pdf",
-    "sha256": "844ba010c49acd7b53c7613e9c0e0d9fb469d5244379ada21f27c79e7b3aed06",
-    "bytes": 152212
+    "sha256": "252e208852bb3ff13dcfc8915b05fddd61836faddcd52d5414adfa0c2ddb6be9",
+    "bytes": 160769
   },
   {
     "file": "reproduction/embrace-lifecycle/README.md",
@@ -948,6 +953,466 @@
     "file": "reproduction/flutter-packages-13037/sanitize_logs.py",
     "sha256": "b14a2d8de0d8d0942844d35acd2791269303fe468354b8f57f1849b8f14418a0",
     "bytes": 1645
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/Package.resolved",
+    "sha256": "eb879e9d270cfcf87a0741155ba146913f8291cbf06bf012f47b0874a9a0db99",
+    "bytes": 1240
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/README.md",
+    "sha256": "546cb16f620168fa505683363ce48eb1dfaac7eb5db276c45d0c09f43e5dead4",
+    "bytes": 4074
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/README.md",
+    "sha256": "8a1b454091418b5911a23b11dbf7c1da1f95e66fec0a0269f6266b85aec4c953",
+    "bytes": 1957
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/SHA256-raw-and-sanitized.json",
+    "sha256": "0f0d9977dadb4a73ff79dbac49ea101db7d281f4a6feb6c6de23c5fde0607e38",
+    "bytes": 9060
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/frozen-inputs/I07Probes.swift",
+    "sha256": "84940dd7d0ee162a6a10c6d7a1a34077c3249688f91b260c90056eed0a308cd2",
+    "bytes": 2571
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/frozen-inputs/LICENSE-vexil.txt",
+    "sha256": "40e4888f7a9463dd881d090745c25f26a96ce2cd3b9c1d716b1286b46558b6a7",
+    "bytes": 1081
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/frozen-inputs/PLAN.md",
+    "sha256": "69a71b0e5c51302dee3c2426f009d131506856a6001882d63c9b3e6703591b9b",
+    "bytes": 3314
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/build-parent.log",
+    "sha256": "47c1608069976ad7bfc32fa3c07e1d4f2992a9005b61affffa0476d20dd258cf",
+    "bytes": 7449
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/build-repair.log",
+    "sha256": "db2f87d4cbdfef6c5a6801643b916e5d16933e3be1de4029f6a01b4898562fb6",
+    "bytes": 8302
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/builds.json",
+    "sha256": "b565083d523c68fe5b6cc86791a47d7c2ee54d1ce6053fa55a8e90e11b72ded5",
+    "bytes": 1136
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/dependencies.json",
+    "sha256": "4910e10441fd43b6618563801c54b77f6c17fa4de42b60da7b5cb4ca588b7158",
+    "bytes": 447
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations.json",
+    "sha256": "f2caa6b505cbef57d73f268d9b55cc7707b2218ded9b8ae3bd91ded3432a9481",
+    "bytes": 40904
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/01-U-target-parent-1.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/02-U-target-repair-1.log",
+    "sha256": "5c13bb1b05226be5c3fcb8e7bc1f2e7e4e4d8aaa80a9e88549504e3602ce7219",
+    "bytes": 502
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/03-U-control-parent-1.log",
+    "sha256": "249d67c43b92550dc597c3b70f7d019c202dfc2d76a36b2115270e200d2067a2",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/04-U-control-repair-1.log",
+    "sha256": "5d46b0b6a464038725953e9dc30b7a5721da303d123f67d3ceec27c91888d076",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/05-U-control-repair-2.log",
+    "sha256": "a136c0f474643d5965193d04bf122a7de869f6a857af7538941301888b9ad37a",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/06-U-control-parent-2.log",
+    "sha256": "44e6834a635b59fbbb9d11afba1de9dc158ceca91dcfc8b916f1010fedfce14e",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/07-U-target-repair-2.log",
+    "sha256": "6d93de1b42949a86c52edf9a331eb73f20f523b690d29167969cb8187e30778b",
+    "bytes": 502
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/08-U-target-parent-2.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/09-U-target-parent-3.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/10-U-target-repair-3.log",
+    "sha256": "90353e2af66ebc0534b551edaa9860d063628c7f67579cb15d2f8505843a5aeb",
+    "bytes": 502
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/11-U-control-parent-3.log",
+    "sha256": "991c60ffa96284e7133d15f4710207da2a774b47932aa83ee306a7110748c175",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/12-U-control-repair-3.log",
+    "sha256": "2290687e1bb257802c30051c62a75b66e441ace81a52e609a9d136bd22ecb796",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/13-U-control-repair-4.log",
+    "sha256": "79b69647176952ab0a8b15429920cc836928b32d00e4e5fd9760bd09900cb9fb",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/14-U-control-parent-4.log",
+    "sha256": "8278628fe4edfb919359eff1dba10965816f192516e4ecd4f3a305336e5ef8e9",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/15-U-target-repair-4.log",
+    "sha256": "fc52593972844fd5115896f7762fa0ab3487a0f6c17332fc53476ad1bf0ca70e",
+    "bytes": 502
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/16-U-target-parent-4.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/17-U-target-parent-5.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/18-U-target-repair-5.log",
+    "sha256": "a1363d64d8e1fccc02a1deabdd7f684b0eb839797a05d35a81d09eeee4628456",
+    "bytes": 502
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/19-U-control-parent-5.log",
+    "sha256": "5b4438e208e4e01d03b86b60fb51aa6b13cb575b311b1c5ff47bde6744ddf772",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/20-U-control-repair-5.log",
+    "sha256": "a817926b1427d0a8e60e63687c032d313c0bbb304c0c3830d1baa981d2deac64",
+    "bytes": 471
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/21-P-progress-parent-1.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/22-P-progress-repair-1.log",
+    "sha256": "4507bce88e6dc8d6e8519a15fdf50d8b37fb12565dbaa39c34426b877409b596",
+    "bytes": 774
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/23-P-progress-repair-2.log",
+    "sha256": "0ee36635fb804861bba68f91beac5400af4975c93c9a76f5a0184b9deba795e5",
+    "bytes": 774
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/24-P-progress-parent-2.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/25-P-progress-parent-3.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/26-P-progress-repair-3.log",
+    "sha256": "f829223ee4d5762eac08ee6dfc0ba381c2e868be3e3ef276bfe0217d50bfadba",
+    "bytes": 774
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/27-P-progress-repair-4.log",
+    "sha256": "c1e11ee11902074b0f57104956e7bf5e2cf776f157fbc44ca540648b211611df",
+    "bytes": 774
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/28-P-progress-parent-4.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/29-P-progress-parent-5.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/invocations/30-P-progress-repair-5.log",
+    "sha256": "eab07ebc5fae24f78b8a90b65862efb9393c47e775434e061e9617af55bdd58e",
+    "bytes": 774
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/list-parent.log",
+    "sha256": "a5a3056489566e4a6756ce943d8c178fb2a58d4617d0b19c1ec271be5ebb38a2",
+    "bytes": 11001
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/list-repair.log",
+    "sha256": "a5a3056489566e4a6756ce943d8c178fb2a58d4617d0b19c1ec271be5ebb38a2",
+    "bytes": 11001
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/logs/setup.json",
+    "sha256": "453b9107245f4c83c488ef5f9bb459290ebfa57cb25d869817c15da4a8913189",
+    "bytes": 1015
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/run-config.json",
+    "sha256": "0060c8896cef6c3922b9e2108edc6a3650bf930cb38af0cedcb0d18fdb5aa7b2",
+    "bytes": 224
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/run-meta.json",
+    "sha256": "b79bec1549a8dbde1bc1bc9f40482b248e8607b0289ab581bd4c24e42cd811ac",
+    "bytes": 1635
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/main/schedule.json",
+    "sha256": "aa045eb74c2c4f5b10c4724f4e3ecdbe4af347b7e94f83e4a8b06324d6df867f",
+    "bytes": 10092
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/README.md",
+    "sha256": "b56ee368a38d94a29bbe64bd72a9acb16c16f6905134daa4099cdf667e05b025",
+    "bytes": 1935
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/SHA256-raw-and-sanitized.json",
+    "sha256": "6ae73873df2add9bbabc7025c17831a482f3f92ac6ee3b768540d21abbf75e92",
+    "bytes": 6770
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/frozen-inputs/I07Probes.swift",
+    "sha256": "0b31eb9a3c7873cd2ce8160264cbf71f5879d10e241c09f0659b71efafaaa774",
+    "bytes": 3436
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/frozen-inputs/LICENSE-vexil.txt",
+    "sha256": "40e4888f7a9463dd881d090745c25f26a96ce2cd3b9c1d716b1286b46558b6a7",
+    "bytes": 1081
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/frozen-inputs/PLAN.md",
+    "sha256": "84f4c248a59d35f28d9d31dfa24b62b8d71007c3e2a80a73d574da0ddbd7bfbe",
+    "bytes": 1469
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/build-parent.log",
+    "sha256": "ee3d05504e6acf21399bb8a9e3d47e7c95cfacc7d6d48cc561c47241d91d8a47",
+    "bytes": 6038
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/build-repair.log",
+    "sha256": "e4ed878fa3bf7a080671fa156d9b7d8be415b9e9718e1e73710240df1767ff07",
+    "bytes": 6058
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/builds.json",
+    "sha256": "0e8e3e38d6c469f94650b7e2a01705bb4e0c93cca3ce6c82714249f2909d04e0",
+    "bytes": 1136
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/dependencies.json",
+    "sha256": "4910e10441fd43b6618563801c54b77f6c17fa4de42b60da7b5cb4ca588b7158",
+    "bytes": 447
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations.json",
+    "sha256": "39dfcd77fd043d8a259a7f78a8455f250ff8862c81badd07f857a7ae545259d3",
+    "bytes": 39519
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/01-P-progress-parent-1.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/02-P-progress-repair-1.log",
+    "sha256": "255df60ff9b89ce9e2c475e638d665a17adc76229722c9ccd4e49a7c070737d7",
+    "bytes": 2429
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/03-P-progress-repair-2.log",
+    "sha256": "a56700e3f8da72dc8cbb2b402ae28b8e1e445be77742162d6626938af24cdbbb",
+    "bytes": 2429
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/04-P-progress-parent-2.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/05-P-progress-parent-3.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/06-P-progress-repair-3.log",
+    "sha256": "f651a5dac82e3eb30273ed49a88c56d8e50a5e2ed76dcd1694accb35d9d5ff56",
+    "bytes": 2429
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/07-P-progress-repair-4.log",
+    "sha256": "7eb75043e4b341c8bbfdb1325f2f8fcede5a890188f70d41733d4d1cc653f464",
+    "bytes": 2429
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/08-P-progress-parent-4.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/09-P-progress-parent-5.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/invocations/10-P-progress-repair-5.log",
+    "sha256": "014c2eb4d13fad87470a4e22ba4c1c2927e91c242888dd092968e308c8172d42",
+    "bytes": 2429
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/list-parent.log",
+    "sha256": "a5a3056489566e4a6756ce943d8c178fb2a58d4617d0b19c1ec271be5ebb38a2",
+    "bytes": 11001
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/list-repair.log",
+    "sha256": "a5a3056489566e4a6756ce943d8c178fb2a58d4617d0b19c1ec271be5ebb38a2",
+    "bytes": 11001
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/01-P-progress-parent-1.txt",
+    "sha256": "737547f7d8397601acf6f58ab52997d6df614591a6cb7d149ef62c3c2f8d469f",
+    "bytes": 33
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/02-P-progress-repair-1.txt",
+    "sha256": "7345fe7a406d2a5ce9c2f427cda60c279906b851eefbb9e39beabbca93e67ba0",
+    "bytes": 1655
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/03-P-progress-repair-2.txt",
+    "sha256": "7345fe7a406d2a5ce9c2f427cda60c279906b851eefbb9e39beabbca93e67ba0",
+    "bytes": 1655
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/04-P-progress-parent-2.txt",
+    "sha256": "737547f7d8397601acf6f58ab52997d6df614591a6cb7d149ef62c3c2f8d469f",
+    "bytes": 33
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/05-P-progress-parent-3.txt",
+    "sha256": "737547f7d8397601acf6f58ab52997d6df614591a6cb7d149ef62c3c2f8d469f",
+    "bytes": 33
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/06-P-progress-repair-3.txt",
+    "sha256": "7345fe7a406d2a5ce9c2f427cda60c279906b851eefbb9e39beabbca93e67ba0",
+    "bytes": 1655
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/07-P-progress-repair-4.txt",
+    "sha256": "7345fe7a406d2a5ce9c2f427cda60c279906b851eefbb9e39beabbca93e67ba0",
+    "bytes": 1655
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/08-P-progress-parent-4.txt",
+    "sha256": "eff64b343dcb2b1dc113648e7089b9ce9f8a7f6c7808a03a2cffb4ad7302f606",
+    "bytes": 8
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/09-P-progress-parent-5.txt",
+    "sha256": "737547f7d8397601acf6f58ab52997d6df614591a6cb7d149ef62c3c2f8d469f",
+    "bytes": 33
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/markers/10-P-progress-repair-5.txt",
+    "sha256": "7345fe7a406d2a5ce9c2f427cda60c279906b851eefbb9e39beabbca93e67ba0",
+    "bytes": 1655
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/logs/setup.json",
+    "sha256": "b39e6a7f84a45a37c4a743c6abed4d8aed004d9b7f5cfd21e29492d7537fa2d3",
+    "bytes": 1015
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/run-config.json",
+    "sha256": "0060c8896cef6c3922b9e2108edc6a3650bf930cb38af0cedcb0d18fdb5aa7b2",
+    "bytes": 224
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/run-meta.json",
+    "sha256": "86b398ab3f2ff5cdd81a59f7fe446332ed55f81f6b99a8a078c5e49c1b924a69",
+    "bytes": 1673
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/progress/schedule.json",
+    "sha256": "046fbfdca4b923e2a8bd2ed76b5079c54d79a74528597fc73a0703f73dfcf58f",
+    "bytes": 3492
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/results.json",
+    "sha256": "522321a999fa10db5ca5b594fa32931b2655b2f4fa6053ea2ee591ff2c5069e9",
+    "bytes": 1176
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/runner-progress/inputs/I07Probes.swift",
+    "sha256": "0b31eb9a3c7873cd2ce8160264cbf71f5879d10e241c09f0659b71efafaaa774",
+    "bytes": 3436
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/runner-progress/inputs/PLAN.md",
+    "sha256": "84f4c248a59d35f28d9d31dfa24b62b8d71007c3e2a80a73d574da0ddbd7bfbe",
+    "bytes": 1469
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/runner-progress/run_i07b.py",
+    "sha256": "16999b3d1af8898f96bbd648b1e2d8c2d4642a972be17732f797f89e5d455d50",
+    "bytes": 20910
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/runner/inputs/I07Probes.swift",
+    "sha256": "84940dd7d0ee162a6a10c6d7a1a34077c3249688f91b260c90056eed0a308cd2",
+    "bytes": 2571
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/runner/inputs/PLAN.md",
+    "sha256": "69a71b0e5c51302dee3c2426f009d131506856a6001882d63c9b3e6703591b9b",
+    "bytes": 3314
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/runner/run_i07.py",
+    "sha256": "14dfd4a5651798f85e8e175b2e9182822dc4c41b702b60237f64e17d80664563",
+    "bytes": 20233
+  },
+  {
+    "file": "reproduction/illustrative-i07-vexil-154/verify.py",
+    "sha256": "a6896e6da2bc1cacfc1180a1d0bd2be74d903ea94fa01a42f39c30357ea592e7",
+    "bytes": 6138
   },
   {
     "file": "reproduction/install_fixtures.py",

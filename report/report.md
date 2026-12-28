@@ -21,7 +21,7 @@ The practical lesson is to review separate obligations: who owns completion, wha
 | Scope and sanitizer obligations | 1-2 |
 | Kingfisher and Nuke validation | 3-5 |
 | Design, checking and review guidance | 6-9 |
-| Limits and illustrative cases | 10-11.6 |
+| Limits and illustrative cases | 10-11.8 |
 | Ledger, provenance and source links | Appendices; references |
 
 Key result: matched repairs passed the selected fixtures. The report does not claim ecosystem prevalence, a novel concurrency mechanism, universal repair correctness, or a measured 29-case tool-detection comparison.
@@ -216,6 +216,7 @@ For each asynchronous operation, write down the required lifecycle properties be
 | How many receivers are allowed? | Specify single waiter, collection or broadcast; reject or retain additional registrations deliberately. |
 | When is work obsolete? | Revalidate after queue hops and suspension points, before use/publication (GRDB P10; illustrative Nuke I01 and supabase-swift I05). |
 | How does teardown make progress? | Coordinate callbacks with release; avoid circular waits and account for platform activation/wakeup rules. |
+| Can cancellation invert the lock order? | Never resume a continuation or cancel a task while holding a lock that a cancellation handler can take. Take the continuation out under the lock, release, then resume. [I07, S4, NI1, U1, U2, K1, V2] |
 
 ## Cover both sides of the handoff
 
@@ -378,6 +379,51 @@ I06 is outside the targeted sample and the 29-family denominator. Counts above a
 
 The first filter attempt selected no tests in 30 invocations and is retained in first-run-no-tests/. Only the corrected rerun supports the results above. No shipped lockfile was available. Results and sanitized logs: reproduction/scouting-batch1/service-lifecycle-177/, including reruns/human-pavel/.
 
+# 11.7. Illustrative case: Vexil
+
+## I07. Vexil #154: resuming a continuation inside a lock that a cancellation handler also takes
+
+I07 is proposed for review and remains outside the targeted sample and the 29-family denominator. Vexil has 125 stars when checked on 28 December 2026, below the 500-star scouting threshold. [X1]
+
+## Mechanism from source
+
+On the parent, AsyncCurrentValue.update assigns wrappedValue inside allocation.mutex.withLock. Its didSet resumes pending continuations while that mutex is held. Resumption can acquire the runtime task-status lock. Cancellation can hold that runtime lock while calling onCancel, which acquires the same allocation mutex in FlagChangeStream. The opposite acquisition orders can deadlock. The repair captures the value, generation and pending continuations under the mutex, then resumes them after unlocking. This mechanism is supported by source and the upstream regression explanation. These runs contain no thread dump. [X1, S4]
+
+## Pinned pair and hand-run evidence
+
+Parent 0e608b5394e0bcfe2a469c82fdc255cd964c7a6e is the upstream commit “Added failing test to reproduce deadlock”. Repair 8a7dd58dfca8652bfd140edef03174985b42a03b is its direct child. The only upstream file that differs is AsyncCurrentValue.swift. The shipped Package.resolved is identical on both trees. The unchanged upstream stress test loops 100,000 times. Test-only I07Probes.swift adds progress observations and a sequential control.
+
+| Scenario | Parent | Repair |
+| --- | --- | --- |
+| Main upstream stress test | 5/5 external timeouts at 150 s | 5/5 pass |
+| Sequential update, then cancel | 5/5 pass | 5/5 pass |
+| Initial progress probe (v1) | 5/5 external timeouts at 150 s | 5/5 pass |
+| Separate disk-progress probe (v2) | 5/5 external timeouts at 150 s | 5/5 reach 100,000 and pass |
+
+The main packet records 30 invocations and the progress-rerun packet records 10. Ehsan Azish launched both runs by hand using runners and probes written by Claude. The runner automated builds and invocations. These are operator-executed runs, with no independent human classification or second-operator replication. The audit inspected sanitized packets without executing Swift. Both used Mac13,1 (M1 Max), macOS 27.3, Xcode 27.3 and Swift 6.4.4. [X2]
+
+# 11.8. Vexil evidence limits and review implications
+
+## Disk markers and what the timeouts establish
+
+Parent stdout/stderr logs are empty for the main stress and progress timeouts. A selected command timing out does not by itself confirm native test entry or locate a deadlock. The separate v2 progress probe writes markers to a file, closing it after each write. All five parent v2 runs recorded started. Four recorded completed=10 without reaching completed=100. One recorded only started, with no completed=1 marker. All five repair runs recorded finished=100000.
+
+Thus the parent stopped producing milestones within the first 100 iterations on this machine. This bounds recorded progress, rather than locating the exact blocked iteration or estimating a rate. The probe uses Task.yield, and added markers can affect timing. There is no thread dump or direct observation of the runtime task-status lock. Swift Testing’s one-minute limit did not terminate the parent invocations before the external 150-second kill. The records do not establish why. Stderr markers were unavailable after those kills, motivating the file-based rerun.
+
+## Two obligations within one repair
+
+The checklist’s lock-order question has source support in SwiftNIO #2558, Supabase #1155 and #1156, Kingfisher #2526 and Vapor #3536. Their shared shape is to move resumption or cancellation outside the protected region. Supabase #1156 is explicitly preventative for the cancellation path described upstream. Vapor’s takeContinuations-and-resume diff is source reading only in this proposal. These supporting citations are not new replay results. [NI1, U1, U2, K1, V2]
+
+In Supabase #1155, the first fix moved delivery outside the lock. Review by coderabbitai[bot] then raised a delivery-ordering gap. A follow-up in the same PR addressed ordering before the final refactor. This illustrates the report’s separate-obligations point: removing a lock-order hazard does not establish ordered delivery. This is source reading only. [U1]
+
+## Upstream roles and proposed acknowledgments
+
+Upstream PR author, tested repair author and merger are bok-. No report co-author involvement was found in the checked GitHub authorship, review or merge roles on 28 December 2026. Source checks are recorded in data/i07-verification.json.
+
+Ahmed Saeed, for raising this hazard in a public comment. PENDING_CREDIT_CONFIRMATION.
+
+Pavel Akhrameev identified the SwiftNIO, Supabase and Vexil cases. PENDING_CREDIT_CONFIRMATION.
+
 # Author contributions and AI assistance
 
 ## Author contributions
@@ -393,6 +439,8 @@ Pavel Akhrameev — Investigation (TSan mutation experiments; illustrative cases
 Ehsan is responsible for the method, ledger, source review and original reproductions. Pavel directed Claude Code to write and execute the new scripts/probes, reviewed the scripts, then reran them in his own terminal. For I04, the second author also used Claude Code to execute replay scripts and verified the results with hand reruns. The supplied VM runs were AI-executed at his direction, not additional manual runs. AI assistance also supported source retrieval, extraction, provisional classification, original research-fixture construction, drafting and v1.1 editorial/artifact preparation. Human responsibility does not imply unaided fixture coding.
 
 For illustrative I05 and I06, Ehsan Azish and Pavel Akhrameev each launched the Claude-written replay runner by hand on separate machines. Pavel disclosed an AI-executed pre-run; only his subsequent hand-rerun artifacts are retained. This preparation checks those existing artifacts without executing Swift. Independent reruns use shared tests and scripts and do not establish independent human classification.
+
+For illustrative I07, Ehsan Azish launched both recorded runs by hand with Claude-written runners and probes. The supplementary progress probe changed marker recording. The report-preparation audit inspected only sanitized packets and verified runner/probe hashes, without new Swift execution.
 
 The 29-family labels remain single-author AI-assisted first-pass coding by Ehsan. Independent replay execution is not an independent blind classification, and no human inter-rater agreement score is claimed. No upstream maintainer endorsement or affiliation is implied. A future academic study would require its own research question and validation.
 
@@ -584,3 +632,17 @@ All case PR links in Appendix A are additional primary source references. Refere
 **[SB1]** supabase-swift #1578: stale subscribe and replacement state. [PR](https://github.com/supabase/supabase-swift/pull/1578); repair [79e5cd07af6af15296b2dd4400cd9eef00b442d5](https://github.com/supabase/supabase-swift/commit/79e5cd07af6af15296b2dd4400cd9eef00b442d5). Artifacts: reproduction/scouting-batch1/supabase-1578/.
 
 **[SL1]** swift-service-lifecycle #177: preserve the operation outcome during cancellation. [PR](https://github.com/swift-server/swift-service-lifecycle/pull/177); repair [d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7](https://github.com/swift-server/swift-service-lifecycle/commit/d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7). Artifacts: reproduction/scouting-batch1/service-lifecycle-177/.
+
+**[X1]** Vexil #154, merged. Parent 0e608b5394e0bcfe2a469c82fdc255cd964c7a6e and repair 8a7dd58dfca8652bfd140edef03174985b42a03b. [Source](https://github.com/unsignedapps/Vexil/pull/154).
+
+**[X2]** I07 sanitized main and disk-progress packets, verified runners/probes and offline audit: reproduction/illustrative-i07-vexil-154/. The packets contain 30 and 10 invocations.
+
+**[S4]** Swift standard library documentation, withTaskCancellationHandler, “Cancellation handlers and locks”. Source pinned at 6228f6664b2322eb531f7f50b416650618600585 in stdlib/public/Concurrency/TaskCancellation.swift. [Source](https://developer.apple.com/documentation/swift/withtaskcancellationhandler(operation:oncancel:isolation:)).
+
+**[NI1]** SwiftNIO #2558, c2da95cca3a5e3024f3199a7b9c62ec2ccae733f. Remove continuation resumption inside locks. Source reading only. [Source](https://github.com/apple/swift-nio/pull/2558).
+
+**[U1]** Supabase #1155, 0e91b2f00cfe8aaa4dd5f489a7f22c4abcfc8a2d. Delivery-ordering follow-up f3b3280a64e05e6be4fc4ea4efb883615ec36e80. Source reading only. [Source](https://github.com/supabase/supabase-swift/pull/1155).
+
+The review raised the delivery-ordering gap after the initial lock-order fix. [Ordering review](https://github.com/supabase/supabase-swift/pull/1155#discussion_r3673464718).
+
+**[U2]** Supabase #1156, 625a278d49050507c5616be27fed93bb735d4f99. Move WebSocket resumption outside the lock, described upstream as preventative for cancellation. Source reading only. [Source](https://github.com/supabase/supabase-swift/pull/1156).

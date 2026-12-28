@@ -1,0 +1,11 @@
+{
+  "identical": true,
+  "matches_package_resolved": true,
+  "revisions": {
+    "swift-async-algorithms": "042e1c4d9d19748c9c228f8d4ebc97bb1e339b0b",
+    "swift-collections": "8c0c0a8b49e080e54e5e328cc552821ff07cd341",
+    "swift-syntax": "0687f71944021d616d34d922343dcef086855920",
+    "swiftformat": "c8e50ff2cfc2eab46246c072a9ae25ab656c6ec3"
+  },
+  "package_resolved_sha256": "eb879e9d270cfcf87a0741155ba146913f8291cbf06bf012f47b0874a9a0db99"
+}
