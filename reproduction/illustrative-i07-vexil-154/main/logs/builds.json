@@ -1,0 +1,52 @@
+{
+  "parent": {
+    "command": [
+      "swift",
+      "build",
+      "--build-tests",
+      "-c",
+      "debug",
+      "--force-resolved-versions",
+      "--package-path",
+      "/SCRATCH/parent",
+      "--scratch-path",
+      "/SCRATCH/build-parent",
+      "--cache-path",
+      "/SCRATCH/cache",
+      "--config-path",
+      "/SCRATCH/config",
+      "--security-path",
+      "/SCRATCH/security"
+    ],
+    "start_utc": "2026-12-27T20:38:53.113+00:00",
+    "end_utc": "2026-12-27T20:44:40.020+00:00",
+    "seconds": 346.907,
+    "exit": 0,
+    "timed_out": false
+  },
+  "repair": {
+    "command": [
+      "swift",
+      "build",
+      "--build-tests",
+      "-c",
+      "debug",
+      "--force-resolved-versions",
+      "--package-path",
+      "/SCRATCH/repair",
+      "--scratch-path",
+      "/SCRATCH/build-repair",
+      "--cache-path",
+      "/SCRATCH/cache",
+      "--config-path",
+      "/SCRATCH/config",
+      "--security-path",
+      "/SCRATCH/security"
+    ],
+    "start_utc": "2026-12-27T20:44:40.039+00:00",
+    "end_utc": "2026-12-27T20:48:55.083+00:00",
+    "seconds": 255.045,
+    "exit": 0,
+    "timed_out": false
+  }
+}

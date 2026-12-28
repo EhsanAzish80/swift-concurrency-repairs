@@ -1,0 +1,14 @@
+{
+  "invocation": [
+    "swift",
+    "test",
+    "--skip-build",
+    "--disable-xctest",
+    "<common args>",
+    "--filter",
+    "<row.filter>"
+  ],
+  "timeout_seconds": 150,
+  "retries": 0,
+  "one_process_per_row": true
+}

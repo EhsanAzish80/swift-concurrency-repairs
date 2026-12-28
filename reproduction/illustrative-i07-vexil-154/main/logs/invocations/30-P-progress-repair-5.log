@@ -1,0 +1,29 @@
+􀟈  Test run started.
+􀄵  Testing Library Version: 2503
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite I07Probes started.
+􀟈  Test racingWithProgress() started.
+I07 completed=5000
+I07 completed=10000
+I07 completed=15000
+I07 completed=20000
+I07 completed=25000
+I07 completed=30000
+I07 completed=35000
+I07 completed=40000
+I07 completed=45000
+I07 completed=50000
+I07 completed=55000
+I07 completed=60000
+I07 completed=65000
+I07 completed=70000
+I07 completed=75000
+I07 completed=80000
+I07 completed=85000
+I07 completed=90000
+I07 completed=95000
+I07 completed=100000
+I07 finished=100000
+􁁛  Test racingWithProgress() passed after 1.946 seconds.
+􁁛  Suite I07Probes passed after 1.946 seconds.
+􁁛  Test run with 1 test in 1 suite passed after 1.946 seconds.

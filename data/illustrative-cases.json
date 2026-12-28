@@ -138,6 +138,84 @@
       "upstream_merged_by": "auto-submit[bot]",
       "upstream_commit_committer": "web-flow",
       "upstream_role_verification": "data/i04-verification.json"
+    },
+    {
+      "id": "I07",
+      "repository": "unsignedapps/Vexil",
+      "source_url": "https://github.com/unsignedapps/Vexil/pull/154",
+      "status": "proposal for v1.2 review; merged upstream",
+      "source_checked_on": "2026-12-28",
+      "in_29_family_denominator": false,
+      "faulty_parent": "0e608b5394e0bcfe2a469c82fdc255cd964c7a6e",
+      "repair_revision": "8a7dd58dfca8652bfd140edef03174985b42a03b",
+      "upstream_pr_merge": "3cfc3a8ed46912e61e9aca19cb177c19ca05a8c1",
+      "upstream_author": "bok-",
+      "coauthor_involvement_upstream": "none found (checked 2026-12-28)",
+      "upstream_role_verification": "data/i07-verification.json",
+      "scouting": {
+        "stars": 125,
+        "checked_on": "2026-12-28",
+        "threshold": 500,
+        "eligible": false,
+        "reason": "below the 500-star scouting threshold"
+      },
+      "mechanism": "Source-supported lock-order inversion: update resumes continuations under allocation.mutex. Cancellation can hold the runtime task-status lock while onCancel takes the same mutex. Repair extracts pending continuations under the mutex and resumes them after unlocking.",
+      "upstream_test": "AsyncCurrentValueTests / AsyncCurrentValue does not deadlock when cancellation races a concurrent update",
+      "validation": {
+        "executor": "Ehsan Azish (by hand), operator-launched Claude-written runners and probes",
+        "ai_execution": false,
+        "independent_human_classification": false,
+        "upstream_test_reused": true,
+        "production_source_changes": false,
+        "test_only_additions": "I07Probes.swift v1 and v2. No overlay to the upstream test or production files.",
+        "main": {
+          "invocations": 30,
+          "upstream_parent_timeouts": 5,
+          "upstream_repair_passes": 5,
+          "sequential_control_parent_passes": 5,
+          "sequential_control_repair_passes": 5,
+          "initial_progress_parent_timeouts": 5,
+          "initial_progress_repair_passes": 5
+        },
+        "progress_rerun": {
+          "invocations": 10,
+          "parent_timeouts": 5,
+          "parent_started_markers": 5,
+          "parent_last_completed_10": 4,
+          "parent_started_only": 1,
+          "repair_finished_100000": 5
+        },
+        "external_timeout_seconds": 150,
+        "upstream_time_limit_seconds": 60,
+        "dependency_lockfile": "Vexil shipped Package.resolved, same on both trees",
+        "environment": {
+          "macos": "ProductName:\t\tmacOS | ProductVersion:\t\t27.3 | BuildVersion:\t\t26C62",
+          "arch": "arm64",
+          "cpu": "Apple M1 Max",
+          "hw_model": "Mac13,1",
+          "mem_bytes": "34359738368",
+          "xcode": "Xcode 27.3 | Build version 27C47",
+          "macos_sdk_version": "27.3",
+          "swift": "swift-driver version: 1.168.6 Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3) | Target: arm64-apple-macosx27.3.0",
+          "swiftpm": "Swift Package Manager - Swift 6.4.4",
+          "git": "git version 2.54.0 (Apple Git-157)",
+          "recorded_utc": "2026-12-27T20:38:41.711+00:00"
+        },
+        "artifacts": "reproduction/illustrative-i07-vexil-154/",
+        "audit": "reproduction/illustrative-i07-vexil-154/verify.py",
+        "tsan_enabled": false
+      },
+      "limits": "Stress test with yields, no deterministic gate or thread dump. Empty parent logs prevent native test-entry confirmation in the main target runs. Disk markers confirm entry into the supplementary v2 probe. Four parent v2 runs recorded completed=10 without completed=100 and one recorded only started. These bound the last recorded milestone, not the exact blocked iteration or a production rate. The native one-minute limit did not end these invocations. Marker instrumentation can change timing. No independent second operator or classification.",
+      "proposed_acknowledgments": [
+        {
+          "text": "Ahmed Saeed, for raising this hazard in a public comment",
+          "status": "PENDING_CREDIT_CONFIRMATION"
+        },
+        {
+          "text": "Pavel Akhrameev identified the SwiftNIO, Supabase and Vexil cases",
+          "status": "PENDING_CREDIT_CONFIRMATION"
+        }
+      ]
     }
   ]
 }

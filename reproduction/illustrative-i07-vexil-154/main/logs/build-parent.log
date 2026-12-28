@@ -1,0 +1,220 @@
+Fetching https://github.com/swiftlang/swift-syntax.git
+Fetching https://github.com/apple/swift-collections.git
+Fetching https://github.com/nicklockwood/SwiftFormat.git
+Fetching https://github.com/apple/swift-async-algorithms.git
+[1/7212] Fetching swift-async-algorithms
+[7213/38900] Fetching swift-async-algorithms, swift-collections
+[9432/121780] Fetching swift-async-algorithms, swift-collections, swift-syntax
+[39683/192698] Fetching swift-async-algorithms, swift-collections, swift-syntax, swiftformat
+Fetched https://github.com/apple/swift-async-algorithms.git (48.76s)
+Fetched https://github.com/swiftlang/swift-syntax.git (48.76s)
+Fetched https://github.com/nicklockwood/SwiftFormat.git (48.77s)
+Fetched https://github.com/apple/swift-collections.git (48.77s)
+Creating working copy for https://github.com/nicklockwood/SwiftFormat.git
+Creating working copy for https://github.com/apple/swift-collections.git
+Creating working copy for https://github.com/swiftlang/swift-syntax.git
+Creating working copy for https://github.com/apple/swift-async-algorithms.git
+Working copy of https://github.com/apple/swift-collections.git resolved at 1.2.1
+Working copy of https://github.com/apple/swift-async-algorithms.git resolved at 1.0.4
+Working copy of https://github.com/nicklockwood/SwiftFormat.git resolved at 0.60.1
+Working copy of https://github.com/swiftlang/swift-syntax.git resolved at 600.0.1
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 947]
+[Planning 766 / 947]
+[Planning deferred tasks]
+[Starting]
+[32 / 431] VexilTests-product
+[183 / 431] AsyncAlgorithms
+[184 / 431]
+[191 / 436] _SwiftSyntaxCShims
+[194 / 440] _SwiftSyntaxGenericTestSupport
+[203 / 447] SwiftSyntax509
+[212 / 447] _SwiftSyntaxGenericTestSupport
+[222 / 447] SwiftSyntax510
+[225 / 447] SwiftSyntax510
+[236 / 461] _SwiftSyntaxGenericTestSupport
+[247 / 461] _SwiftSyntaxGenericTestSupport
+[249 / 461] InternalCollectionsUtilities
+[259 / 463] InternalCollectionsUtilities
+[259 / 463] DequeModule
+[268 / 500] DequeModule
+[273 / 500]
+[275 / 500] DequeModule
+[277 / 500] DequeModule
+[287 / 500] DequeModule
+[287 / 500]
+[289 / 500]
+[290 / 500]
+[292 / 500]
+[293 / 500]
+[303 / 500] SwiftSyntax
+[304 / 511] OrderedCollections
+[305 / 511] SwiftSyntax
+[306 / 511] OrderedCollections
+[307 / 511] OrderedCollections
+[310 / 511] SwiftSyntax
+[311 / 511] OrderedCollections
+[312 / 511] OrderedCollections
+[320 / 511] SwiftSyntax
+[320 / 511] OrderedCollections
+[321 / 511] OrderedCollections
+[323 / 511] SwiftSyntax
+[328 / 512] SwiftSyntax
+[331 / 515] SwiftSyntax
+[331 / 515] OrderedCollections
+[331 / 515] SwiftSyntax
+[331 / 515] SwiftBasicFormat
+[340 / 532] SwiftDiagnostics
+[342 / 532] OrderedCollections
+[343 / 532] SwiftDiagnostics
+[345 / 532] SwiftDiagnostics
+[346 / 532] SwiftDiagnostics
+[353 / 532] SwiftDiagnostics
+[354 / 532] SwiftBasicFormat
+[355 / 532] SwiftDiagnostics
+[366 / 534] AsyncAlgorithms
+[373 / 557] SwiftSyntax
+[375 / 557]
+[377 / 557] SwiftDiagnostics
+[377 / 557]
+[379 / 557]
+[380 / 557]
+[381 / 557]
+[382 / 557]
+[392 / 557] AsyncAlgorithms
+[393 / 568] SwiftParser
+[394 / 568] SwiftParser
+[398 / 568] AsyncAlgorithms
+[399 / 568] AsyncAlgorithms
+[401 / 568] AsyncAlgorithms
+[409 / 568] SwiftParser
+[410 / 568] AsyncAlgorithms
+[410 / 568]
+[410 / 568] SwiftParser
+[413 / 568] SwiftParser
+[419 / 571] SwiftParser
+[419 / 571] AsyncAlgorithms
+[423 / 571] SwiftParser
+[423 / 571] SwiftOperators
+[433 / 591] SwiftOperators
+[439 / 591] SwiftIDEUtils
+[443 / 591] SwiftIDEUtils
+[446 / 602] SwiftParserDiagnostics
+[449 / 602] SwiftIDEUtils
+[452 / 602] SwiftOperators
+[453 / 602] SwiftOperators
+[467 / 602] SwiftOperators
+[469 / 602] SwiftParserDiagnostics
+[472 / 602] SwiftParserDiagnostics
+[474 / 602] SwiftParserDiagnostics
+[475 / 602] SwiftParserDiagnostics
+[476 / 602] SwiftParserDiagnostics
+[477 / 602] SwiftParserDiagnostics
+[479 / 603] SwiftParserDiagnostics
+[479 / 603] SwiftSyntaxBuilder
+[486 / 635]
+[487 / 635]
+[488 / 635]
+[489 / 635]
+[490 / 635]
+[492 / 635]
+[496 / 635]
+[497 / 635]
+[498 / 635]
+[499 / 635]
+[500 / 635]
+[511 / 635] SwiftSyntaxBuilder
+[518 / 636] SwiftSyntaxMacros
+[528 / 647] SwiftSyntaxMacros
+[529 / 647] SwiftSyntaxMacros
+[530 / 647] SwiftSyntaxMacros
+[536 / 648] SwiftSyntaxMacros
+[537 / 648] SwiftSyntaxMacroExpansion
+[547 / 658] SwiftSyntaxMacroExpansion
+[555 / 660] SwiftSyntaxMacroExpansion
+[556 / 660] SwiftSyntaxBuilder
+[557 / 660] SwiftSyntaxBuilder
+[558 / 660] SwiftSyntaxBuilder
+[559 / 660] SwiftSyntaxMacros
+[559 / 661] SwiftSyntaxMacrosGenericTestSupport
+[562 / 662] SwiftSyntaxMacroExpansion
+[562 / 662] SwiftCompilerPluginMessageHandling
+[571 / 673] SwiftSyntaxMacrosGenericTestSupport
+[574 / 673] SwiftSyntaxMacrosGenericTestSupport
+[582 / 674] SwiftCompilerPluginMessageHandling
+[589 / 675] SwiftCompilerPluginMessageHandling
+[591 / 675] SwiftCompilerPluginMessageHandling
+[591 / 675] SwiftCompilerPlugin
+[593 / 677] SwiftCompilerPlugin
+[603 / 678] VexilMacros
+[609 / 678] VexilMacros
+[610 / 679] SwiftSyntaxMacrosTestSupport
+[619 / 710]
+[622 / 710]
+[631 / 730] VexilMacros
+[633 / 730]
+[637 / 730] VexilMacros
+[645 / 730] VexilMacros
+[652 / 730] VexilMacros
+[658 / 730]
+[659 / 730]
+[662 / 730]
+[664 / 730] VexilMacros
+[666 / 730]
+[667 / 730]
+[669 / 730]
+[670 / 730]
+[672 / 730] SwiftSyntaxMacrosTestSupport
+[678 / 730] VexilMacros
+[679 / 730] VexilMacros
+[683 / 731] VexilMacroTests-product
+[683 / 731] Vexil
+[693 / 742] Vexil
+[694 / 742] Vexil
+[694 / 742] SwiftSyntaxMacrosTestSupport
+[695 / 742] SwiftSyntaxMacrosTestSupport
+[696 / 742] SwiftSyntaxMacrosTestSupport
+[697 / 742] VexilMacroTests-product
+[699 / 743] VexilMacroTests-product
+[699 / 743] Vexil
+[707 / 744] VexilTests-product
+[708 / 744] Vexil
+[710 / 744] VexilTests-product
+[710 / 744] Vexil
+[714 / 745] VexilTests-product
+[714 / 745] Vexil-product
+[714 / 745] VexilMacroTests-product
+[716 / 754]
+[717 / 754]
+[723 / 754] VexilMacroTests-product
+[724 / 754] VexilMacroTests-product
+[730 / 754] Vexillographer
+[732 / 769]
+[733 / 769]
+[734 / 769]
+[743 / 769] Vexillographer
+[743 / 781] Vexillographer
+[745 / 781] Vexillographer
+[746 / 781] Vexillographer
+[749 / 781] Vexillographer
+[752 / 781] Vexillographer
+[758 / 781] VexilTests-product
+[760 / 781] VexilTests-product
+[760 / 781] Vexillographer-product
+[761 / 781] Vexillographer-product
+[764 / 781] VexilTests-product
+[764 / 781]
+[765 / 781]
+[767 / 781] VexilMacroTests-product
+[768 / 781] Vexillographer-product
+[768 / 781] VexilTests-product
+[769 / 781] VexilMacroTests-product
+[770 / 781] VexilMacroTests-product
+[770 / 781] VexilTests-product
+[775 / 781] VexilTests-product
+[777 / 781] VexilTests-product
+[778 / 781] VexilTests-product
+[779 / 781] VexilTests-product
+Build complete! (208,16 sec)
