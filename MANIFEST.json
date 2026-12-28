@@ -166,12 +166,12 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "de9bbcf7a3b481dcc50facecc695d3ead32043d104b1c5e173722cc73e7b2678",
+    "sha256": "ae5962af1bd0b72487b292af858ed8c1f92c775b7e9b05c0c13ae593e1e08bca",
     "bytes": 94769
   },
   {
     "file": "report/report.md",
-    "sha256": "0ee2017a2c63e4100c2100ec2bb059fc1391050b0533a95a93dcd657202ab446",
+    "sha256": "b231fef622743a28629ec7af1fafebc31f03544c495cfaac7cff53723bac6cf2",
     "bytes": 61542
   },
   {
@@ -186,8 +186,8 @@
   },
   {
     "file": "report/swift-concurrency-repairs-v1.2.pdf",
-    "sha256": "60f67a76b2b6f4fe90725d3281c6bb3cb15ad86d6ca48068ffd74da352366ce0",
-    "bytes": 154418
+    "sha256": "090c93d02709e660aa059c3eda44791faceb06793eef9ba773b3feb3d4f014df",
+    "bytes": 154420
   },
   {
     "file": "reproduction/embrace-lifecycle/README.md",

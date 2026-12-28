@@ -21,7 +21,7 @@ The practical lesson is to review separate obligations: who owns completion, wha
 | Scope and sanitizer obligations | 1-2 |
 | Kingfisher and Nuke validation | 3-5 |
 | Design, checking and review guidance | 6-9 |
-| Limits and illustrative cases | 10-11.5 |
+| Limits and illustrative cases | 10-11.6 |
 | Ledger, provenance and source links | Appendices; references |
 
 Key result: matched repairs passed the selected fixtures. The report does not claim ecosystem prevalence, a novel concurrency mechanism, universal repair correctness, or a measured 29-case tool-detection comparison.
@@ -370,7 +370,7 @@ Parent 0e608b5394e0bcfe2a469c82fdc255cd964c7a6e is the upstream commit “Added 
 
 The main packet records 30 invocations and the progress-rerun packet records 10. Ehsan Azish launched both runs by hand using runners and probes written by Claude. The runner automated builds and invocations. These are operator-executed runs, with no independent human classification or second-operator replication. The audit inspected sanitized packets without executing Swift. Both used Mac13,1 (M1 Max), macOS 27.3, Xcode 27.3 and Swift 6.4.4. [X2]
 
-# 11.5. Vexil evidence limits and review implications
+# 11.6. Vexil evidence limits and review implications
 
 ## Disk markers and what the timeouts establish
 
