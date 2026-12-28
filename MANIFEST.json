@@ -16,8 +16,8 @@
   },
   {
     "file": "CHANGELOG.md",
-    "sha256": "9765709a26d190f3c0eab93ac9e8bdea9bee5755a90eae04aaa06885c367ae58",
-    "bytes": 3444
+    "sha256": "cb7e5ef278efe12eeb101aa9ec33af8ac9007f6a73de1311256823e928959018",
+    "bytes": 3818
   },
   {
     "file": "CITATION.cff",
@@ -56,13 +56,13 @@
   },
   {
     "file": "README.md",
-    "sha256": "6b6167412740036d23c638a59bd072722d5789971a0ec16c21cc6f26c833f580",
-    "bytes": 7929
+    "sha256": "13bf29547bab5c1a81f175f11e03cf61cd8c4b2db69fe41ace6743b8937917a3",
+    "bytes": 7942
   },
   {
     "file": "SCOUTING.md",
-    "sha256": "ecdd8f4d9bdde09c19d4e26b138f60baa4b24e2b8df1a6e4278da16ea23e7336",
-    "bytes": 12128
+    "sha256": "56b1b508df9a1989647a0a917d338001f39f6b29103a1a434644aca0a2acd829",
+    "bytes": 12369
   },
   {
     "file": "THIRD_PARTY_LICENSES/embrace-LICENSE.txt",
@@ -130,9 +130,14 @@
     "bytes": 3056
   },
   {
+    "file": "data/i05-i06-promotion-audit.json",
+    "sha256": "2fae460785649281fa7a572d069b77d9bc1802681bd107418702695adbb15b70",
+    "bytes": 6857
+  },
+  {
     "file": "data/illustrative-cases.json",
-    "sha256": "9d561a8dc77c5e9b23f875602ff6ad68e53a5ca9b1008e75b6dafa30136dee12",
-    "bytes": 7415
+    "sha256": "86df5b38b91091d075487656c97b52dc713ff9fb47106e1e67d74ad00b1a0476",
+    "bytes": 18811
   },
   {
     "file": "data/reproduction-summary.json",
@@ -141,8 +146,8 @@
   },
   {
     "file": "data/scouting-candidates.json",
-    "sha256": "97f170bab526fc80f6e350b0287bfe44104babba89cf8ed74b04b0266a8d29bb",
-    "bytes": 47317
+    "sha256": "fa8601376e242d6c58a6ae930bdb9fc47e32c8baba1b610e996d5990d0ff213d",
+    "bytes": 47569
   },
   {
     "file": "data/supplemental-source-verification.json",
@@ -171,13 +176,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "71402549536757bc8d57f31906096fbe5491d46ce712c63a03f642bee7d1aac4",
-    "bytes": 84566
+    "sha256": "91996b7b04735bdd3aada97e3225cd6ca9833e5d403055e8099248ebe2e25f0b",
+    "bytes": 92497
   },
   {
     "file": "report/report.md",
-    "sha256": "45c1a1aead87f864b4c6d85d7af445d4ad4914c3a154de904b5ce252f3c2f20c",
-    "bytes": 54673
+    "sha256": "96b1a4fb28163f66c48173065af3b28915fd3f615b3e42cac7327f9a67f7a362",
+    "bytes": 60649
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -191,8 +196,8 @@
   },
   {
     "file": "report/swift-concurrency-repairs-v1.2.pdf",
-    "sha256": "d48defffd0833de56aa2485f3fa99347a65b7c90afa96f12b42282a10a0d3a8f",
-    "bytes": 145816
+    "sha256": "d714d509f7497f8a20909eecebcb4dcd67f3c5944c48808d3936678b36600215",
+    "bytes": 152212
   },
   {
     "file": "reproduction/embrace-lifecycle/README.md",
@@ -1026,13 +1031,13 @@
   },
   {
     "file": "reproduction/scouting-batch1/README.md",
-    "sha256": "05fb1e519ebc628ab3be7e7140c95fdf175c56026555343074202f1f489550fa",
-    "bytes": 3294
+    "sha256": "37b8483647d0c6039da728a9cd8bf6454f2632956aac6438a9dc6717b0c08da4",
+    "bytes": 3397
   },
   {
     "file": "reproduction/scouting-batch1/REPORT_DRAFT.md",
-    "sha256": "62bdc946b405b713228588bab8f4f54ccb017b0a7933bf37841a39bbf8ba9a0b",
-    "bytes": 4590
+    "sha256": "2a2b1cbdcea3c8b0e60070ac79b3b2d1699858a7522effa3bc8adb2e1ff82bee",
+    "bytes": 4797
   },
   {
     "file": "reproduction/scouting-batch1/runner-v1/README.md",

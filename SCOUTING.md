@@ -1,6 +1,6 @@
 # v1.2 illustrative-case scouting
 
-Scouted 24 December 2026 on `v1.2-scouting`, based on v1.2 (`09f7d46`). These are candidates, not report findings. No replay, build, upstream comment or publication was performed. Main, v1.2 and the released PDFs remain unchanged.
+Scouted 24 December 2026 on `v1.2-scouting`, based on v1.2 (`09f7d46`). The initial search was candidate discovery only, with no replay, build, upstream comment or publication. Subsequent batch-1 hand runs are recorded under `reproduction/scouting-batch1/`. I05 and I06 are now prepared in the canonical report on this branch using wording approved by Pavel via DM, as reported by Ehsan; #1428 remains a negative result. Main, v1.2 and the released PDFs remain unchanged.
 
 Require a merged fix from 1 January 2024 onward, a Swift repository with at least 500 current stars, and a test added/changed by that fix exercising the bug. Existing ledger/illustrative URLs and SHAs, including nested I03 entries, are excluded. Parent SHAs below are repair-commit parents, not mutable PR base refs. [Structured records](data/scouting-candidates.json) contain full SHAs, pinned test sources, authors, cost estimates and search queries.
 

@@ -1,0 +1,202 @@
+{
+  "checked_on": "2026-12-28",
+  "scope": "Offline audit of committed result records and sanitized log hashes, plus read-only upstream PR and repair-parent checks. No new Swift execution.",
+  "wording_approval": {
+    "basis": "Ehsan Azish reports Pavel Akhrameev approved the revised I05/I06 wording by direct message. No submitted GitHub review is claimed.",
+    "approved_text_commit": "af786fd3e7f706099096561ddcf4a90f193c667b"
+  },
+  "cases": [
+    {
+      "id": "I05",
+      "upstream": {
+        "pr_author": "AndroidPoet",
+        "repair_author": "AndroidPoet",
+        "merged_by": "grdsdev",
+        "checked_on": "2026-12-28",
+        "scope": "PR author, tested repair author and PR merger; original candidate authorship check retained. No universal identity or complete review-role claim."
+      },
+      "parent": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+      "repair": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+      "executions": [
+        {
+          "executor": "Ehsan Azish, by hand",
+          "results": "reproduction/scouting-batch1/supabase-1578/results.json",
+          "environment": "reproduction/scouting-batch1/supabase-1578/logs/environment.txt",
+          "sanitized_hashes_verified": 33,
+          "revisions": [
+            {
+              "revision": "faulty",
+              "sha": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+              "outcomes": {
+                "stale-failure-leaves-replacement": {
+                  "failed": 5
+                },
+                "server-close-typed-error": {
+                  "failed": 5
+                },
+                "cancelled-stale-never-joins": {
+                  "failed": 5
+                }
+              }
+            },
+            {
+              "revision": "repair",
+              "sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+              "outcomes": {
+                "stale-failure-leaves-replacement": {
+                  "passed": 5
+                },
+                "server-close-typed-error": {
+                  "passed": 5
+                },
+                "cancelled-stale-never-joins": {
+                  "passed": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "executor": "Pavel Akhrameev, by hand",
+          "results": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/results.json",
+          "environment": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/environment.txt",
+          "sanitized_hashes_verified": 33,
+          "revisions": [
+            {
+              "revision": "faulty",
+              "sha": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+              "outcomes": {
+                "stale-failure-leaves-replacement": {
+                  "failed": 5
+                },
+                "server-close-typed-error": {
+                  "failed": 5
+                },
+                "cancelled-stale-never-joins": {
+                  "failed": 5
+                }
+              }
+            },
+            {
+              "revision": "repair",
+              "sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+              "outcomes": {
+                "stale-failure-leaves-replacement": {
+                  "passed": 5
+                },
+                "server-close-typed-error": {
+                  "passed": 5
+                },
+                "cancelled-stale-never-joins": {
+                  "passed": 5
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I06",
+      "upstream": {
+        "pr_author": "fabianfett",
+        "repair_author": "fabianfett",
+        "merged_by": "FranzBusch",
+        "checked_on": "2026-12-28",
+        "scope": "PR author, tested repair author and PR merger; original candidate authorship check retained. No universal identity or complete review-role claim."
+      },
+      "parent": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+      "repair": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+      "executions": [
+        {
+          "executor": "Ehsan Azish, by hand",
+          "results": "reproduction/scouting-batch1/service-lifecycle-177/results.json",
+          "environment": "reproduction/scouting-batch1/service-lifecycle-177/logs/environment.txt",
+          "sanitized_hashes_verified": 34,
+          "revisions": [
+            {
+              "revision": "faulty",
+              "sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+              "outcomes": {
+                "survives-cancellation": {
+                  "timeout": 5
+                },
+                "survives-error": {
+                  "failed": 5
+                }
+              }
+            },
+            {
+              "revision": "repair",
+              "sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+              "outcomes": {
+                "survives-cancellation": {
+                  "passed": 5
+                },
+                "survives-error": {
+                  "passed": 5
+                }
+              }
+            },
+            {
+              "revision": "main",
+              "sha": "41bfb86163f6f159a1865ec14b34c66016713fdb",
+              "outcomes": {
+                "survives-cancellation": {
+                  "passed": 5
+                },
+                "survives-error": {
+                  "passed": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "executor": "Pavel Akhrameev, by hand",
+          "results": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/results.json",
+          "environment": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/environment.txt",
+          "sanitized_hashes_verified": 34,
+          "revisions": [
+            {
+              "revision": "faulty",
+              "sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+              "outcomes": {
+                "survives-cancellation": {
+                  "timeout": 5
+                },
+                "survives-error": {
+                  "failed": 5
+                }
+              }
+            },
+            {
+              "revision": "repair",
+              "sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+              "outcomes": {
+                "survives-cancellation": {
+                  "passed": 5
+                },
+                "survives-error": {
+                  "passed": 5
+                }
+              }
+            },
+            {
+              "revision": "main",
+              "sha": "41bfb86163f6f159a1865ec14b34c66016713fdb",
+              "outcomes": {
+                "survives-cancellation": {
+                  "passed": 5
+                },
+                "survives-error": {
+                  "passed": 5
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "branch": "v1.2-scouting",
   "base_branch": "v1.2",
   "base_commit": "09f7d46fa1f1fdac2638dcc581ef72daf39adb1c",
-  "purpose": "Candidate discovery only; no inclusion in the report or 29-family counts",
+  "purpose": "Candidate discovery and recorded replay outcomes; approved I05/I06 wording promoted on PR #5 outside all 29-family counts.",
   "criteria": {
     "minimum_stars": 500,
     "minimum_merged_date": "2024-01-01",
@@ -165,7 +165,8 @@
         "upstream_main": "not run: test names absent on main f8dc2936",
         "parent_changes": "repair test file only; production source unchanged",
         "proposed_case_id": "I05",
-        "promotion": "pending wording review on PR #5 before promotion to v1.2"
+        "promotion": "Approved wording promoted into the canonical v1.2 report on PR #5; approval by direct message reported by Ehsan Azish.",
+        "illustrative_case_id": "I05"
       }
     },
     {
@@ -447,7 +448,8 @@
         "parent_changes": "repair test file only; production source unchanged",
         "first_attempt": "filter used '.' separator; no test ran in 30 invocations; recorded as 'no test ran'; filter corrected and rerun",
         "proposed_case_id": "I06",
-        "promotion": "pending wording review on PR #5 before promotion to v1.2"
+        "promotion": "Approved wording promoted into the canonical v1.2 report on PR #5; approval by direct message reported by Ehsan Azish.",
+        "illustrative_case_id": "I06"
       }
     },
     {

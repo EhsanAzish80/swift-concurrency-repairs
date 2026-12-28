@@ -2,6 +2,9 @@
 
 ## v1.2 (unreleased)
 
+- Add illustrative I05 (supabase-swift #1578) and I06 (swift-service-lifecycle #177), with matching hand-run outcomes from both authors on separate machines and toolchains, outside the 29-family denominator.
+- Extend the review guidance with post-await ownership checks and preservation of an operation’s result or error; retain the I06 timeout and unknown-error limits.
+
 - Add illustrative case I04 (flutter/packages #13037), contributed by Pavel Akhrameev.
 - Record upstream authorship and review roles; no report co-author involvement was found in the checked upstream roles (24 December 2026). I04 remains outside the 29-family denominator.
 - Disclose Claude Code execution at Pavel’s direction and his hand reruns; retain the purchase-step failures and outcome-test limits.

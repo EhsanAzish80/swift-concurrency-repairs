@@ -1,6 +1,6 @@
-# Draft report sections for v1.2 (from scouting batch 1)
+# Approved report text for v1.2 (from scouting batch 1)
 
-I05 and I06 are proposed illustrative cases outside the targeted sample and its 29-family denominator. They await Pavel’s wording review on PR #5 before promotion into `report/report-content.json` on `v1.2`.
+I05 and I06 are proposed illustrative cases outside the targeted sample and its 29-family denominator. Ehsan reports Pavel approved this revised wording by direct message. The text is promoted into `report/report-content.json` in PR #5, targeting `v1.2`; no submitted GitHub review or merge is claimed. The paragraphs below preserve the approved wording; the canonical report adds separate provenance and setup notes.
 
 ---
 

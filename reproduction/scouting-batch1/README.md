@@ -8,7 +8,7 @@ Three scouting candidates from `SCOUTING.md`, each replayed on the faulty parent
 | swift-service-lifecycle #177 | c: TaskGroup cancellation | On the parent, 5/5 cancellation invocations timed out without test output at 120 s and 5/5 error tests failed the `MyError` check at line 398. Both passed 5/5 on the repair and on `41bfb861`. | `service-lifecycle-177/` |
 | supabase-swift #1428 | c: registration window | **Leak not reproduced**: only the by-construction precondition fails on the parent | `supabase-1428/` |
 
-These are candidates for illustrative cases I05 (#1578) and I06 (#177) in v1.2. They are outside the targeted sample and the 29-family denominator. The drafts await wording review on PR #5 before promotion into the report on `v1.2`.
+These are illustrative cases I05 (#1578) and I06 (#177), prepared for v1.2 in PR #5. They are outside the targeted sample and the 29-family denominator. Ehsan reports Pavel approved the revised wording by direct message. The approved text is now in the canonical report on this branch; no merge or submitted GitHub approval is claimed.
 
 I05 and I06 were independently rerun by Pavel Akhrameev (second author), 24 December 2026: `supabase-1578/reruns/human-pavel/` and `service-lifecycle-177/reruns/human-pavel/`. Every outcome and failure line matches Ehsan's run. The negative result (supabase-1428) was also rerun for completeness, `supabase-1428/reruns/human-pavel/`; same outcome and failing line, not going into the report.
 
