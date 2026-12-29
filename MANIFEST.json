@@ -166,8 +166,8 @@
   },
   {
     "file": "publication.json",
-    "sha256": "a11b57906c0722bb3561137036105235d33fec97c92379049eeddb5b69101b6d",
-    "bytes": 3554
+    "sha256": "82da19798e77d6d6c5ff463c0b4069a2e36a2003ad71052150e608d3eccfd930",
+    "bytes": 4320
   },
   {
     "file": "report/export_markdown.py",

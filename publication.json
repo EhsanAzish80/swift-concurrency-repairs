@@ -7,7 +7,7 @@
     "Pavel Akhrameev"
   ],
   "arxiv": null,
-  "zenodo": null,
+  "zenodo": "https://doi.org/10.5281/zenodo.25752237",
   "github": "https://github.com/EhsanAzish80/swift-concurrency-repairs",
   "html": "https://3nsofts.com/insights/swift-concurrency-repair-guarantees",
   "pdf": "report/swift-concurrency-repairs-v1.2.pdf",
@@ -25,7 +25,7 @@
     "repository_commit": "ded3f709fca39ba060c74b07e7146888fcf1e19f",
     "zenodo": "https://doi.org/10.5281/zenodo.25650677"
   },
-  "release_tasks": "Technical report v1.2 is finalized for the GitHub release. No v1.2 Zenodo DOI or journal acceptance is claimed. Zenodo archival publication, website, Swift Forums and journal submission are separate actions.",
+  "release_tasks": "Technical report v1.2 is released on GitHub and archived on Zenodo as a non-peer-reviewed preprint/technical report. A journal manuscript based on v1.2 was submitted to Software: Practice and Experience on 2026-12-29 (SPE-26-03214). No journal acceptance or completed peer review is claimed.",
   "author_contributions": {
     "Ehsan Azish": [
       "Conceptualization",
@@ -87,5 +87,17 @@
       "referee_recusal": "Agreed to recuse himself from any referee request concerning this manuscript",
       "confirmation_source": "Ehsan Azish, 2026-12-29"
     }
-  ]
+  ],
+  "publication_type": "preprint / technical report",
+  "peer_review_status": "not peer reviewed; journal submission does not imply acceptance",
+  "journal_submission": {
+    "status": "submitted to Software: Practice and Experience",
+    "journal": "Software: Practice and Experience",
+    "date": "2026-12-29",
+    "manuscript_id": "SPE-26-03214",
+    "submission_id": "c3a6fea5-1a83-4f09-afed-bd09be352141",
+    "article_type": "Experience Report",
+    "acceptance_status": "not accepted",
+    "note": "The journal manuscript is based on the v1.2 preprint/technical report. Submission does not imply acceptance or completed peer review."
+  }
 }
