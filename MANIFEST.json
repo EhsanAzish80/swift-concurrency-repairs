@@ -21,8 +21,8 @@
   },
   {
     "file": "CITATION.cff",
-    "sha256": "845e7f668b28ee2b38119456a2944b48539973d45f3478b0603a0263fffeda93",
-    "bytes": 1350
+    "sha256": "d7e17d7eae0827d16e1637e25e79068a1c43a796dc16104e0c0bb3afe99461c3",
+    "bytes": 1402
   },
   {
     "file": "CONTRIBUTING.md",
@@ -56,8 +56,8 @@
   },
   {
     "file": "README.md",
-    "sha256": "aedcc3edf644fc784980b9eb1a95d3c7f3dc03c7f76ce2865882e37f9b8d5a0f",
-    "bytes": 9229
+    "sha256": "a435e9693870669310ed7bf2234b19dcf0efaa695da6cba4d991687926df6aae",
+    "bytes": 9789
   },
   {
     "file": "SCOUTING.md",
