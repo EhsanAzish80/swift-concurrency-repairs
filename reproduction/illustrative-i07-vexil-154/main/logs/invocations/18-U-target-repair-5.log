@@ -1,0 +1,8 @@
+􀟈  Test run started.
+􀄵  Testing Library Version: 2503
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite AsyncCurrentValueTests started.
+􀟈  Test "AsyncCurrentValue does not deadlock when cancellation races a concurrent update" started.
+􁁛  Test "AsyncCurrentValue does not deadlock when cancellation races a concurrent update" passed after 2.511 seconds.
+􁁛  Suite AsyncCurrentValueTests passed after 2.511 seconds.
+􁁛  Test run with 1 test in 1 suite passed after 2.511 seconds.

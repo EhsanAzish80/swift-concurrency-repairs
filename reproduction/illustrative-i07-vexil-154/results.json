@@ -1,0 +1,23 @@
+{
+  "case": "I07",
+  "parent": "0e608b5394e0bcfe2a469c82fdc255cd964c7a6e",
+  "repair": "8a7dd58dfca8652bfd140edef03174985b42a03b",
+  "main": {
+    "invocations": 30,
+    "upstream_parent_timeouts": 5,
+    "upstream_repair_passes": 5,
+    "sequential_control_parent_passes": 5,
+    "sequential_control_repair_passes": 5,
+    "initial_progress_parent_timeouts": 5,
+    "initial_progress_repair_passes": 5
+  },
+  "progress_rerun": {
+    "invocations": 10,
+    "parent_timeouts": 5,
+    "parent_started_markers": 5,
+    "parent_last_completed_10": 4,
+    "parent_started_only": 1,
+    "repair_finished_100000": 5
+  },
+  "limits": "Stress test with yields, no deterministic gate or thread dump. Empty parent logs prevent native test-entry confirmation in the main target runs. Disk markers confirm entry into the supplementary v2 probe. Four parent v2 runs recorded completed=10 without completed=100 and one recorded only started. These bound the last recorded milestone, not the exact blocked iteration or a production rate. The native one-minute limit did not end these invocations. Marker instrumentation can change timing. No independent second operator or classification."
+}

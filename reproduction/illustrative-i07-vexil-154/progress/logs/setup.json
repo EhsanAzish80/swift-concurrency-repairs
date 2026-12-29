@@ -1,0 +1,23 @@
+{
+  "first_parent_verified": "0e608b5394e0bcfe2a469c82fdc255cd964c7a6e",
+  "changed_files": [
+    "Sources/Vexil/Utilities/AsyncCurrentValue.swift"
+  ],
+  "test_files_sha256": {
+    "Tests/VexilTests/Utilities/AsyncCurrentValueTests.swift": {
+      "parent": "4c1bab524882a552e98b4cdcbce840c294287a2bf4f359d0aab719cae3159885",
+      "repair": "4c1bab524882a552e98b4cdcbce840c294287a2bf4f359d0aab719cae3159885"
+    },
+    "Tests/VexilTests/Utilities/I07Probes.swift": {
+      "parent": "0b31eb9a3c7873cd2ce8160264cbf71f5879d10e241c09f0659b71efafaaa774",
+      "repair": "0b31eb9a3c7873cd2ce8160264cbf71f5879d10e241c09f0659b71efafaaa774"
+    }
+  },
+  "production_file_sha256": {
+    "parent": "13ae4c58932bdb90da4d22c35e22d06829b3303a68b3b59dd12aebf97bf71b07",
+    "repair": "89b2957d6427ddf82cc5a5976f6a1726489ee746d2e6b75e1dda5f42d118c6b8"
+  },
+  "package_swift_identical": true,
+  "package_resolved_identical": true,
+  "package_resolved_sha256": "eb879e9d270cfcf87a0741155ba146913f8291cbf06bf012f47b0874a9a0db99"
+}

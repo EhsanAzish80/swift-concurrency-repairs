@@ -1,0 +1,91 @@
+{
+  "checked_on": "2026-12-28",
+  "repository": "unsignedapps/Vexil",
+  "stars": 125,
+  "scouting_threshold": 500,
+  "pr": {
+    "url": "https://github.com/unsignedapps/Vexil/pull/154",
+    "number": 154,
+    "merged": true,
+    "author": "bok-",
+    "merged_by": "bok-",
+    "merge_commit": "3cfc3a8ed46912e61e9aca19cb177c19ca05a8c1"
+  },
+  "tested_parent": "0e608b5394e0bcfe2a469c82fdc255cd964c7a6e",
+  "tested_repair": "8a7dd58dfca8652bfd140edef03174985b42a03b",
+  "repair_first_parent": "0e608b5394e0bcfe2a469c82fdc255cd964c7a6e",
+  "pr_commits": [
+    {
+      "sha": "0e608b5394e0bcfe2a469c82fdc255cd964c7a6e",
+      "subject": "Added failing test to reproduce deadlock",
+      "author_login": "bok-"
+    },
+    {
+      "sha": "8a7dd58dfca8652bfd140edef03174985b42a03b",
+      "subject": "Moved resumption of pending continuations to outside the mutex.",
+      "author_login": "bok-"
+    }
+  ],
+  "commit_coauthor_trailers": [
+    "Galen Quinn (parent failing-test commit)"
+  ],
+  "reviews": [],
+  "repair_author_login": "bok-",
+  "repair_committer_login": "bok-",
+  "coauthor_involvement_upstream": "none found (checked 2026-12-28)",
+  "role_check_scope": "GitHub PR author, reviews, merger, PR commit authors/coauthor trailers and tested repair author/committer. No claim of undisclosed involvement.",
+  "source_hashes": {
+    "parent_production": "13ae4c58932bdb90da4d22c35e22d06829b3303a68b3b59dd12aebf97bf71b07",
+    "repair_production": "89b2957d6427ddf82cc5a5976f6a1726489ee746d2e6b75e1dda5f42d118c6b8",
+    "upstream_test": "4c1bab524882a552e98b4cdcbce840c294287a2bf4f359d0aab719cae3159885",
+    "package_resolved": "eb879e9d270cfcf87a0741155ba146913f8291cbf06bf012f47b0874a9a0db99"
+  },
+  "supporting_sources": [
+    {
+      "pr": "https://github.com/apple/swift-nio/pull/2558",
+      "merged": true,
+      "commit": "c2da95cca3a5e3024f3199a7b9c62ec2ccae733f",
+      "title": "Remove continuation resumption inside locks",
+      "evidence_type": "source reading only"
+    },
+    {
+      "pr": "https://github.com/supabase/supabase-swift/pull/1155",
+      "merged": true,
+      "commit": "0e91b2f00cfe8aaa4dd5f489a7f22c4abcfc8a2d",
+      "title": "refactor(realtime): fix AsyncValueSubject deadlock, then inline and delete it",
+      "evidence_type": "source reading only"
+    },
+    {
+      "pr": "https://github.com/supabase/supabase-swift/pull/1156",
+      "merged": true,
+      "commit": "625a278d49050507c5616be27fed93bb735d4f99",
+      "title": "fix(realtime): resume WebSocket continuations outside the lock",
+      "evidence_type": "source reading only"
+    },
+    {
+      "pr": "https://github.com/onevcat/Kingfisher/pull/2526",
+      "path": "Sources/Networking/ImageDownloader.swift",
+      "evidence_type": "reviewed PR diff, task cancellation follows lock.unlock()"
+    },
+    {
+      "pr": "https://github.com/vapor/vapor/pull/3536",
+      "path": "Sources/Vapor/HTTP/Server/NIOHTTPServerAdapter.swift",
+      "evidence_type": "source reading only for this proposal, takeContinuations() followed by resume outside withLockedValue; no Vapor replay included"
+    }
+  ],
+  "supabase_ordering_review": {
+    "url": "https://github.com/supabase/supabase-swift/pull/1155#discussion_r3673464718",
+    "reviewer": "coderabbitai[bot]",
+    "initial_fix": "1d732ac99e33c9cde6d3a491d9f20f00e1c30459",
+    "ordering_followup": "f3b3280a64e05e6be4fc4ea4efb883615ec36e80",
+    "evidence": "Review raised reordered delivery after unlocking before yield. Next commit addresses ordering. Source reading only."
+  },
+  "swift_documentation": {
+    "url": "https://developer.apple.com/documentation/swift/withtaskcancellationhandler(operation:oncancel:isolation:)",
+    "section": "Cancellation handlers and locks",
+    "source_commit": "6228f6664b2322eb531f7f50b416650618600585",
+    "source_path": "stdlib/public/Concurrency/TaskCancellation.swift"
+  },
+  "base_has_I05_I06": false,
+  "executed_new_tests": false
+}

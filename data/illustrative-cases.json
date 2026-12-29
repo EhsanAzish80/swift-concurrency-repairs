@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "sampling_status": "outside targeted sampling procedure",
   "in_29_family_denominator": false,
   "cases": [
@@ -103,6 +103,387 @@
       ],
       "artifacts": "https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction/embrace-lifecycle",
       "excluded_one_offs": "Next-launch in-process recovery simulations have no retained run set; no real restart/upload/span-closure claim."
+    },
+    {
+      "id": "I04",
+      "repository": "flutter/packages",
+      "source_url": "https://github.com/flutter/packages/pull/13037",
+      "status": "merged upstream",
+      "source_checked_on": "2026-12-15",
+      "in_29_family_denominator": false,
+      "faulty_parent": "5d34573522585a8024acbe49835bacfeca19eea1",
+      "repair_revision": "d0bf9548f414f10cbbad4a931840bcff9f749e88",
+      "mechanism": "unstructured Task in a callback API: finish(id:completion:) never calls completion when the transaction is not found",
+      "upstream_test": "RunnerTests/InAppPurchase2PluginTests/testFinishTransactionSucceedsWhenAlreadyFinished",
+      "validation": {
+        "executor": "Claude Code at Pavel Akhrameev's direction; rerun by hand by Pavel Akhrameev, outcomes matched",
+        "upstream_test_reused": true,
+        "production_source_changes": false,
+        "faulty_parent": "failed 5 of 5 (second finish times out after 5 s)",
+        "repair": "passed 5 of 5",
+        "later_upstream_main": "7ba5c71046cd919fa9027dbb8252a8bb92b18de9, passed 5 of 5",
+        "artifacts": "reproduction/flutter-packages-13037/results.json",
+        "tsan_enabled": false,
+        "hand_rerun": "reproduction/flutter-packages-13037/reruns/human-pavel/results.json: faulty failed 5 of 5, repair passed 5 of 5, later main passed 5 of 5",
+        "ios_26_2": "reproduction/flutter-packages-13037/ios-26.2/results.json: faulty failed 5 of 5, repair passed 5 of 5, later main passed 5 of 5",
+        "ios_26_2_hand_rerun": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/results.json: faulty failed 5 of 5, repair passed 5 of 5, later main passed 4 of 5 (one purchase-step failure)"
+      },
+      "limits": "Outcome test, not a mechanism trace; main runs on the iOS 27.2 simulator; on the iOS 26.2 runtime that upstream CI uses, the faulty parent and the repair gave the same outcomes in the AI-executed run and the hand rerun, and 3 of 30 later-main runs failed at the test's purchase step, before the second finish (1 of 10 recorded, 2 of 20 supplementary), none with the timeout, against 0 of 30 later-main runs on the iOS 27.2 simulator; test-only compile adjustment on the faulty tree.",
+      "upstream_author": "anilcancakir",
+      "coauthor_involvement_upstream": "none found (checked 2026-12-24)",
+      "upstream_approving_reviewers": [
+        "LouiseHsu",
+        "LongCatIsLooong"
+      ],
+      "upstream_merged_by": "auto-submit[bot]",
+      "upstream_commit_committer": "web-flow",
+      "upstream_role_verification": "data/i04-verification.json"
+    },
+    {
+      "id": "I05",
+      "repository": "supabase/supabase-swift",
+      "source_url": "https://github.com/supabase/supabase-swift/pull/1578",
+      "status": "merged upstream; approved illustrative wording prepared for v1.2",
+      "in_29_family_denominator": false,
+      "faulty_parent": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+      "repair_revision": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+      "mechanism": "A failed subscribe resumes after reconnect and clears state belonging to its replacement; compare attempt task identity and recheck cancellation after awaited client calls.",
+      "upstream_tests": [
+        "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+        "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+        "cancelledStaleSubscribeNeverJoinsAfterReconnect"
+      ],
+      "upstream_author": "AndroidPoet",
+      "upstream_merged_by": "grdsdev",
+      "fix_author_is_report_coauthor": false,
+      "upstream_role_check": {
+        "pr_author": "AndroidPoet",
+        "repair_author": "AndroidPoet",
+        "merged_by": "grdsdev",
+        "checked_on": "2026-12-28",
+        "scope": "PR author, tested repair author and PR merger; original candidate authorship check retained. No universal identity or complete review-role claim."
+      },
+      "validation": {
+        "upstream_test_reused": true,
+        "production_source_changes": false,
+        "runs_per_test_per_revision_per_author": 5,
+        "executions": [
+          {
+            "executor": "Ehsan Azish, by hand",
+            "results": "reproduction/scouting-batch1/supabase-1578/results.json",
+            "environment": "reproduction/scouting-batch1/supabase-1578/logs/environment.txt",
+            "sanitized_hashes_verified": 33,
+            "revisions": [
+              {
+                "revision": "faulty",
+                "sha": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+                "outcomes": {
+                  "stale-failure-leaves-replacement": {
+                    "failed": 5
+                  },
+                  "server-close-typed-error": {
+                    "failed": 5
+                  },
+                  "cancelled-stale-never-joins": {
+                    "failed": 5
+                  }
+                }
+              },
+              {
+                "revision": "repair",
+                "sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+                "outcomes": {
+                  "stale-failure-leaves-replacement": {
+                    "passed": 5
+                  },
+                  "server-close-typed-error": {
+                    "passed": 5
+                  },
+                  "cancelled-stale-never-joins": {
+                    "passed": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "executor": "Pavel Akhrameev, by hand",
+            "results": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/results.json",
+            "environment": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/environment.txt",
+            "sanitized_hashes_verified": 33,
+            "revisions": [
+              {
+                "revision": "faulty",
+                "sha": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+                "outcomes": {
+                  "stale-failure-leaves-replacement": {
+                    "failed": 5
+                  },
+                  "server-close-typed-error": {
+                    "failed": 5
+                  },
+                  "cancelled-stale-never-joins": {
+                    "failed": 5
+                  }
+                }
+              },
+              {
+                "revision": "repair",
+                "sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+                "outcomes": {
+                  "stale-failure-leaves-replacement": {
+                    "passed": 5
+                  },
+                  "server-close-typed-error": {
+                    "passed": 5
+                  },
+                  "cancelled-stale-never-joins": {
+                    "passed": 5
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "test_overlay": [
+          {
+            "path": "Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift",
+            "from_sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+            "sha256": "7b3e4b875b0818bd3e61b43b83e00865390ce755a0cfa024f8155661b4028f1b"
+          }
+        ],
+        "execution_provenance": "Both authors launched the Claude-written runner by hand. Pavel disclosed an earlier AI-executed pre-run; only his hand rerun is retained. This audit executes no Swift.",
+        "tsan_enabled": false
+      },
+      "limits": [
+        "Backport Gate and harness hooks without changing their suspension points.",
+        "The PR body uses an older ChannelStateManager name; the merged diff uses RealtimeChannel and RealtimeChannelSubscriptionTests.",
+        "Different suspension points on the parent are part of the repair: two tests gate token lookup, one gates connection. Automatically resolved dependencies; same recorded versions across the pair. Later main was not replayed because the names were absent."
+      ],
+      "wording_approval": {
+        "basis": "Ehsan Azish reports Pavel Akhrameev approved the revised I05/I06 wording by direct message. No submitted GitHub review is claimed.",
+        "approved_text_commit": "af786fd3e7f706099096561ddcf4a90f193c667b"
+      },
+      "artifact_audit": "data/i05-i06-promotion-audit.json"
+    },
+    {
+      "id": "I06",
+      "repository": "swift-server/swift-service-lifecycle",
+      "source_url": "https://github.com/swift-server/swift-service-lifecycle/pull/177",
+      "status": "merged upstream; approved illustrative wording prepared for v1.2",
+      "in_29_family_denominator": false,
+      "faulty_parent": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+      "repair_revision": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+      "mechanism": "The parent source suggests the watcher can throw CancellationError before the operation finishes. The repair returns a shutdown reason and waits for the operation’s outcome.",
+      "upstream_tests": [
+        "testCancelOnGracefulShutdownSurvivesCancellation",
+        "testCancelOnGracefulShutdownSurvivesErrorThrown"
+      ],
+      "upstream_author": "fabianfett",
+      "upstream_merged_by": "FranzBusch",
+      "fix_author_is_report_coauthor": false,
+      "upstream_role_check": {
+        "pr_author": "fabianfett",
+        "repair_author": "fabianfett",
+        "merged_by": "FranzBusch",
+        "checked_on": "2026-12-28",
+        "scope": "PR author, tested repair author and PR merger; original candidate authorship check retained. No universal identity or complete review-role claim."
+      },
+      "validation": {
+        "upstream_test_reused": true,
+        "production_source_changes": false,
+        "runs_per_test_per_revision_per_author": 5,
+        "executions": [
+          {
+            "executor": "Ehsan Azish, by hand",
+            "results": "reproduction/scouting-batch1/service-lifecycle-177/results.json",
+            "environment": "reproduction/scouting-batch1/service-lifecycle-177/logs/environment.txt",
+            "sanitized_hashes_verified": 34,
+            "revisions": [
+              {
+                "revision": "faulty",
+                "sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "timeout": 5
+                  },
+                  "survives-error": {
+                    "failed": 5
+                  }
+                }
+              },
+              {
+                "revision": "repair",
+                "sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "passed": 5
+                  },
+                  "survives-error": {
+                    "passed": 5
+                  }
+                }
+              },
+              {
+                "revision": "main",
+                "sha": "41bfb86163f6f159a1865ec14b34c66016713fdb",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "passed": 5
+                  },
+                  "survives-error": {
+                    "passed": 5
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "executor": "Pavel Akhrameev, by hand",
+            "results": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/results.json",
+            "environment": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/environment.txt",
+            "sanitized_hashes_verified": 34,
+            "revisions": [
+              {
+                "revision": "faulty",
+                "sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "timeout": 5
+                  },
+                  "survives-error": {
+                    "failed": 5
+                  }
+                }
+              },
+              {
+                "revision": "repair",
+                "sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "passed": 5
+                  },
+                  "survives-error": {
+                    "passed": 5
+                  }
+                }
+              },
+              {
+                "revision": "main",
+                "sha": "41bfb86163f6f159a1865ec14b34c66016713fdb",
+                "outcomes": {
+                  "survives-cancellation": {
+                    "passed": 5
+                  },
+                  "survives-error": {
+                    "passed": 5
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "test_overlay": [
+          {
+            "path": "Tests/ServiceLifecycleTests/GracefulShutdownTests.swift",
+            "from_sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+            "sha256": "a4e303ef044be4b5aff53d3518703813dcc6511fcba3aec8367e4435de2779b7"
+          }
+        ],
+        "execution_provenance": "Both authors launched the Claude-written runner by hand. Pavel disclosed an earlier AI-executed pre-run; only his hand rerun is retained. This audit executes no Swift.",
+        "tsan_enabled": false
+      },
+      "limits": [
+        "The operation includes a 500 ms uncancellable delay. The 120 s external timeouts produced no test output, so entry into the test body and the location of any wait are unknown.",
+        "The error assertion establishes a failed cast to MyError. The logs do not identify the caught error.",
+        "Timeouts do not establish test-body entry or wait location. The line-398 cast does not identify the caught error. The first filter attempt ran no tests and is excluded."
+      ],
+      "wording_approval": {
+        "basis": "Ehsan Azish reports Pavel Akhrameev approved the revised I05/I06 wording by direct message. No submitted GitHub review is claimed.",
+        "approved_text_commit": "af786fd3e7f706099096561ddcf4a90f193c667b"
+      },
+      "artifact_audit": "data/i05-i06-promotion-audit.json"
+    },
+    {
+      "id": "I07",
+      "repository": "unsignedapps/Vexil",
+      "source_url": "https://github.com/unsignedapps/Vexil/pull/154",
+      "status": "merged upstream; illustrative case with operator-executed evidence",
+      "source_checked_on": "2026-12-28",
+      "in_29_family_denominator": false,
+      "faulty_parent": "0e608b5394e0bcfe2a469c82fdc255cd964c7a6e",
+      "repair_revision": "8a7dd58dfca8652bfd140edef03174985b42a03b",
+      "upstream_pr_merge": "3cfc3a8ed46912e61e9aca19cb177c19ca05a8c1",
+      "upstream_author": "bok-",
+      "coauthor_involvement_upstream": "none found (checked 2026-12-28)",
+      "upstream_role_verification": "data/i07-verification.json",
+      "scouting": {
+        "stars": 125,
+        "checked_on": "2026-12-28",
+        "threshold": 500,
+        "eligible": false,
+        "reason": "below the 500-star scouting threshold"
+      },
+      "mechanism": "Source-supported lock-order inversion: update resumes continuations under allocation.mutex. Cancellation can hold the runtime task-status lock while onCancel takes the same mutex. Repair extracts pending continuations under the mutex and resumes them after unlocking.",
+      "upstream_test": "AsyncCurrentValueTests / AsyncCurrentValue does not deadlock when cancellation races a concurrent update",
+      "validation": {
+        "executor": "Ehsan Azish (by hand), operator-launched Claude-written runners and probes",
+        "ai_execution": false,
+        "independent_human_classification": false,
+        "upstream_test_reused": true,
+        "production_source_changes": false,
+        "test_only_additions": "I07Probes.swift v1 and v2. No overlay to the upstream test or production files.",
+        "main": {
+          "invocations": 30,
+          "upstream_parent_timeouts": 5,
+          "upstream_repair_passes": 5,
+          "sequential_control_parent_passes": 5,
+          "sequential_control_repair_passes": 5,
+          "initial_progress_parent_timeouts": 5,
+          "initial_progress_repair_passes": 5
+        },
+        "progress_rerun": {
+          "invocations": 10,
+          "parent_timeouts": 5,
+          "parent_started_markers": 5,
+          "parent_last_completed_10": 4,
+          "parent_started_only": 1,
+          "repair_finished_100000": 5
+        },
+        "external_timeout_seconds": 150,
+        "upstream_time_limit_seconds": 60,
+        "dependency_lockfile": "Vexil shipped Package.resolved, same on both trees",
+        "environment": {
+          "macos": "ProductName:\t\tmacOS | ProductVersion:\t\t27.3 | BuildVersion:\t\t26C62",
+          "arch": "arm64",
+          "cpu": "Apple M1 Max",
+          "hw_model": "Mac13,1",
+          "mem_bytes": "34359738368",
+          "xcode": "Xcode 27.3 | Build version 27C47",
+          "macos_sdk_version": "27.3",
+          "swift": "swift-driver version: 1.168.6 Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3) | Target: arm64-apple-macosx27.3.0",
+          "swiftpm": "Swift Package Manager - Swift 6.4.4",
+          "git": "git version 2.54.0 (Apple Git-157)",
+          "recorded_utc": "2026-12-27T20:38:41.711+00:00"
+        },
+        "artifacts": "reproduction/illustrative-i07-vexil-154/",
+        "audit": "reproduction/illustrative-i07-vexil-154/verify.py",
+        "tsan_enabled": false
+      },
+      "limits": "Stress test with yields, no deterministic gate or thread dump. Empty parent logs prevent native test-entry confirmation in the main target runs. Disk markers confirm entry into the supplementary v2 probe. Four parent v2 runs recorded completed=10 without completed=100 and one recorded only started. These bound the last recorded milestone, not the exact blocked iteration or a production rate. The native one-minute limit did not end these invocations. Marker instrumentation can change timing. No independent second operator or classification.",
+      "acknowledgments": [
+        {
+          "text": "Ahmed Saeed, for raising this hazard in a public comment",
+          "status": "confirmed",
+          "confirmation_source": "Ehsan Azish confirmed the wording in conversation on 2026-12-29"
+        },
+        {
+          "text": "Pavel Akhrameev identified the SwiftNIO, Supabase and Vexil cases",
+          "status": "confirmed",
+          "confirmation_source": "Ehsan Azish confirmed the wording in conversation on 2026-12-29"
+        }
+      ],
+      "acknowledgment_source_note": "Ahmed public-comment URL was not supplied; acknowledgment wording and fact were confirmed by Ehsan, without claiming an independent check of that comment."
     }
   ]
 }
