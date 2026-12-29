@@ -98,6 +98,8 @@
     "submission_id": "c3a6fea5-1a83-4f09-afed-bd09be352141",
     "article_type": "Experience Report",
     "acceptance_status": "not accepted",
-    "note": "The journal manuscript is based on the v1.2 preprint/technical report. Submission does not imply acceptance or completed peer review."
+    "note": "The journal manuscript is based on the v1.2 preprint/technical report. Submission does not imply acceptance or completed peer review.",
+    "title": "What Swift concurrency repairs actually guarantee: lifecycle obligations beyond data-race safety in production repairs",
+    "status_document": "Docs/publication-status.md"
   }
 }

@@ -25,6 +25,8 @@ acknowledgements). See THIRD_PARTY_LICENSES/embrace-attribution.md for provenanc
 and the scope of the contributor probes. The split licenses above apply only to author-owned material;
 they do not replace those upstream licenses or notices.
 
-Recommended v1.1 attribution: Ehsan Azish and Pavel Akhrameev, What Swift
-Concurrency Repairs Actually Guarantee (2026), repository version 1.1.
-The DOI https://doi.org/10.5281/zenodo.24005436 identifies the archived v1.0 only.
+Recommended v1.2 attribution: Ehsan Azish and Pavel Akhrameev, What Swift
+Concurrency Repairs Actually Guarantee (2026), repository version 1.2.
+The DOI https://doi.org/10.5281/zenodo.25752237 identifies the archived v1.2.
+Earlier versions retain their own DOIs: v1.1, https://doi.org/10.5281/zenodo.25650677;
+v1.0, https://doi.org/10.5281/zenodo.24005436.

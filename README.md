@@ -67,3 +67,5 @@ The released v1.2 preprint/technical report and artifacts are archived at [10.52
 > Azish, E., & Akhrameev, P. (2026). *What Swift Concurrency Repairs Actually Guarantee* (Version 1.2). Zenodo. https://doi.org/10.5281/zenodo.25752237
 
 The [v1.1 archive](https://doi.org/10.5281/zenodo.25650677), [v1.0 archive](https://doi.org/10.5281/zenodo.24005436) and [concept DOI](https://doi.org/10.5281/zenodo.24005435) remain available. Both authors’ ORCIDs are recorded in CITATION.cff and publication.json. Version 1.2 is available through the [GitHub release](https://github.com/EhsanAzish80/swift-concurrency-repairs/releases/tag/v1.2.0); the Zenodo archive remains a non-peer-reviewed preprint/technical report. The journal manuscript was submitted to *Software: Practice and Experience* on 29 December 2026 (SPE-26-03214); no acceptance is claimed. Publication locations are tracked in publication.json.
+
+See [publication and manuscript status](Docs/publication-status.md) for the Wiley manuscript title, author identifiers, submission details and the distinction between live metadata and preserved release files.

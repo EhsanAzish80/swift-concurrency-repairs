@@ -523,7 +523,7 @@ Nuke and Kingfisher add research test targets; NIO isolates the research target 
 
 ## What the retained record contains
 
-The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0; DOI 10.5281/zenodo.25650677 identifies v1.1. No v1.2 archival DOI is claimed. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).
+The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0; DOI 10.5281/zenodo.25650677 identifies v1.1. DOI 10.5281/zenodo.25752237 identifies the archived v1.2 preprint/technical report (not peer reviewed). Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).
 
 Some initial whole-command times were not captured; logs retain test durations. Later runs record timing, but cache-dependent build time is not human adjudication time. Per-case coding time was unmeasured. The 29-family diagnostic matrix remains source triage, not an executed benchmark.
 
@@ -577,7 +577,7 @@ Supplied raw-log hashes are provenance declarations; the audit verifies only pub
 
 ## Evidence integration and publication status
 
-PR #2 evidence is integrated and preserved at the reviewed hashes. I04 through I07 are included outside the targeted sample and the 29-family denominator. Embrace attribution and confirmed author metadata remain in the companion. The released v1.0/v1.1 PDFs are preserved. No v1.2 archival DOI or journal acceptance is claimed.
+PR #2 evidence is integrated and preserved at the reviewed hashes. I04 through I07 are included outside the targeted sample and the 29-family denominator. Embrace attribution and confirmed author metadata remain in the companion. The released v1.0/v1.1 PDFs are preserved. The v1.2 preprint/technical report is archived at DOI 10.5281/zenodo.25752237. A journal manuscript based on it was submitted to Software: Practice and Experience on 29 December 2026 (SPE-26-03214); no journal acceptance is claimed.
 
 # References and source links
 

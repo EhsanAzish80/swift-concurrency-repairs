@@ -30,14 +30,19 @@
     "bytes": 4113
   },
   {
+    "file": "Docs/publication-status.md",
+    "sha256": "836c1db644a024da1b0089807f9704fcb4f778133fdfc6d1facadae8a9cc12f2",
+    "bytes": 3178
+  },
+  {
     "file": "Docs/v1.1-artifact-integration.md",
     "sha256": "a07379fadb428e5d3ea03d2a577c5f35caadf0d337505451ae4ba00c5e642d87",
     "bytes": 7020
   },
   {
     "file": "LICENSE",
-    "sha256": "b2e625912e4928882bcc07111489008812ad2b60eff9ececd2767604da9390bf",
-    "bytes": 1657
+    "sha256": "3bf28c925dbe60874a48101996a428df759d87008ecfd09e0dab13e5246c00be",
+    "bytes": 1786
   },
   {
     "file": "LICENSES/CC-BY-4.0.txt",
@@ -56,8 +61,8 @@
   },
   {
     "file": "README.md",
-    "sha256": "a435e9693870669310ed7bf2234b19dcf0efaa695da6cba4d991687926df6aae",
-    "bytes": 9789
+    "sha256": "d31f43ea20ddcf65d08c6401178bff5c26eebb09eb803adc42c70022c32b9f33",
+    "bytes": 10000
   },
   {
     "file": "SCOUTING.md",
@@ -166,8 +171,8 @@
   },
   {
     "file": "publication.json",
-    "sha256": "82da19798e77d6d6c5ff463c0b4069a2e36a2003ad71052150e608d3eccfd930",
-    "bytes": 4320
+    "sha256": "b2df5ac06d0bcbd587762317571740865f8297ed2a68e8ec7bab3ca7d6869782",
+    "bytes": 4508
   },
   {
     "file": "report/export_markdown.py",
@@ -181,13 +186,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "9e41a23d3547fa5594936addbc917d884a4afb01b2e49202751474029bbc5041",
-    "bytes": 103150
+    "sha256": "6127a9e86476d32a734342c497a8c95f30e554da042023a8028a583f279918cd",
+    "bytes": 103399
   },
   {
     "file": "report/report.md",
-    "sha256": "e2c89597a97077e5169f9dc6a7d19f01a6e4f70a0bdb93dbda9005e5416a1139",
-    "bytes": 67724
+    "sha256": "ec85b8b48d155c863e23d647162a2c16d7a579d6309e1b3f9e1ba694b3f1fffe",
+    "bytes": 67973
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
