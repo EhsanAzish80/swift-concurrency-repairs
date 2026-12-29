@@ -1,0 +1,40 @@
+{
+  "pilot": "P28 Vapor #3536",
+  "operator": "Ehsan Azish (by hand)",
+  "runner": "run_p28.py and probes written by Claude (AI assistant); executed by hand by the operator",
+  "started_utc": "2026-12-25T20:27:11.916+00:00",
+  "input_sha256": {
+    "PLAN.md": "700c8a54d934b7bf5fa95bbf4a033923fdbff4354c2242473765e8b04d5a4cbf",
+    "P28ServerProbes.swift": "46976c01790d6aa3cc2bd169dc8268343a5492ee42c33daee8a53d96a8c4db26"
+  },
+  "runner_sha256": "c3a21311b2d6b2d8126e45187f96f5542198d183776436cc5b73a291099695d0",
+  "environment": {
+    "macos": "ProductName:\t\tmacOS | ProductVersion:\t\t27.3 | BuildVersion:\t\t26C62",
+    "arch": "arm64",
+    "cpu": "Apple M1 Max",
+    "hw_model": "Mac13,1",
+    "mem_bytes": "34359738368",
+    "xcode": "Xcode 27.3 | Build version 27C47",
+    "macos_sdk_version": "27.3",
+    "swift": "swift-driver version: 1.168.6 Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3) | Target: arm64-apple-macosx27.3.0",
+    "swiftpm": "Swift Package Manager - Swift 6.4.4",
+    "git": "git version 2.54.0 (Apple Git-157)",
+    "recorded_utc": "2026-12-25T20:27:12.509+00:00"
+  },
+  "deviations": [
+    ".swift-version differs (6.4.x-snapshot-2026-08-01 vs 6.4.x-snapshot-2026-08-14): upstream pins a toolchain snapshot; both trees are built with the installed toolchain recorded in environment.",
+    "Probe correction before any test invocation: P28ServerProbes.swift gains `import ServiceLifecycle` after the third attempt (p28-vapor3536-20261225T195401Z) failed to compile it. No logic changed.",
+    "Amendment 2, made before any test invocation: dependencies are resolved as of the repair commit's committer date through local mirrors with later tags removed. The second attempt (p28-vapor3536-20261225T192935Z) stopped at the parent build because today's swift-collections 1.7.8 no longer has Optional.borrow(), which swift-async-algorithms 1.1.5 uses; 1.6.0, current on the repair date, has it. One resolution, shared by both trees, as before.",
+    "Amendment 1, made before any test invocation: both trees are built with `--triple arm64-apple-macosx27.0` (deployment target macOS 27). Without it neither tree builds on a release toolchain: swift-async-algorithms 1.1.5 (the newest release on the repair date) uses standard-library container types that the macOS 27.3 SDK marks macOS 27+, while upstream pinned a Swift 6.4 snapshot. Same flag on both trees, no source change. Previous attempt: p28-vapor3536-20261225T181954Z (stopped at parent build; no tests ran)."
+  ],
+  "ai_execution": false,
+  "dependency_cutoff_utc": "2026-08-26T01:31:44+00:00",
+  "frozen_before_first_invocation": {
+    "schedule_sha256": "1625ad62aa6b7691b4b19b716d6b439951b984de759f9ef2846ed4b5b68df0ff",
+    "config_sha256": "0060c8896cef6c3922b9e2108edc6a3650bf930cb38af0cedcb0d18fdb5aa7b2",
+    "frozen_utc": "2026-12-25T21:20:33.331+00:00"
+  },
+  "raw_records_hashed_utc": "2026-12-25T21:50:18.718+00:00",
+  "raw_manifest_sha256": "2d31897949f828da0d02f70e00fb381af08320f6bbae371517286e55f50b8e90",
+  "finished_utc": "2026-12-25T21:50:18.718+00:00"
+}

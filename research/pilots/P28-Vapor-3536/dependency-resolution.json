@@ -1,0 +1,153 @@
+{
+  "cutoff_unix": 1787707904,
+  "cutoff_utc": "2026-08-26T01:31:44+00:00",
+  "tags_removed_after_cutoff": {
+    "async-http-client": 3,
+    "console-kit": 3,
+    "multipart-kit": 2,
+    "routing-kit": 0,
+    "swift-algorithms": 0,
+    "swift-asn1": 6,
+    "swift-async-algorithms": 2,
+    "swift-atomics": 0,
+    "swift-certificates": 7,
+    "swift-collections": 9,
+    "swift-configuration": 8,
+    "swift-crypto": 12,
+    "swift-distributed-tracing": 8,
+    "swift-http-api-proposal": 3,
+    "swift-http-server": 5,
+    "swift-http-structured-headers": 1,
+    "swift-http-types": 3,
+    "swift-log": 8,
+    "swift-metrics": 3,
+    "swift-nio": 10,
+    "swift-nio-extras": 6,
+    "swift-nio-http2": 3,
+    "swift-nio-ssl": 10,
+    "swift-nio-transport-services": 1,
+    "swift-numerics": 0,
+    "swift-service-context": 4,
+    "swift-service-lifecycle": 2,
+    "swift-syntax": 60,
+    "swift-system": 2
+  },
+  "versions": {
+    "async-http-client": {
+      "unrestricted": "1.35.0",
+      "as_of_repair_date": "1.35.0"
+    },
+    "console-kit": {
+      "unrestricted": "5.0.0-beta.4",
+      "as_of_repair_date": "5.0.0-beta.2"
+    },
+    "multipart-kit": {
+      "unrestricted": "5.0.0-beta.3",
+      "as_of_repair_date": "5.0.0-beta.2"
+    },
+    "routing-kit": {
+      "unrestricted": "5.0.0-beta.3",
+      "as_of_repair_date": "5.0.0-beta.3"
+    },
+    "swift-algorithms": {
+      "unrestricted": "1.2.1",
+      "as_of_repair_date": "1.2.1"
+    },
+    "swift-asn1": {
+      "unrestricted": "1.8.1",
+      "as_of_repair_date": "1.7.2"
+    },
+    "swift-async-algorithms": {
+      "unrestricted": "1.1.5",
+      "as_of_repair_date": "1.1.5"
+    },
+    "swift-atomics": {
+      "unrestricted": "1.3.1",
+      "as_of_repair_date": "1.3.1"
+    },
+    "swift-certificates": {
+      "unrestricted": "1.23.1",
+      "as_of_repair_date": "1.19.4"
+    },
+    "swift-collections": {
+      "unrestricted": "1.7.8",
+      "as_of_repair_date": "1.6.0"
+    },
+    "swift-configuration": {
+      "unrestricted": "1.6.0",
+      "as_of_repair_date": "1.2.0"
+    },
+    "swift-crypto": {
+      "unrestricted": "4.5.2",
+      "as_of_repair_date": "4.5.1"
+    },
+    "swift-distributed-tracing": {
+      "unrestricted": "1.8.0",
+      "as_of_repair_date": "1.4.1"
+    },
+    "swift-http-api-proposal": {
+      "unrestricted": "0.2.1",
+      "as_of_repair_date": "0.2.0"
+    },
+    "swift-http-server": {
+      "unrestricted": "13b8e725554b",
+      "as_of_repair_date": "13b8e725554b"
+    },
+    "swift-http-structured-headers": {
+      "unrestricted": "1.7.1",
+      "as_of_repair_date": "1.7.0"
+    },
+    "swift-http-types": {
+      "unrestricted": "1.9.0",
+      "as_of_repair_date": "1.6.0"
+    },
+    "swift-log": {
+      "unrestricted": "1.18.0",
+      "as_of_repair_date": "1.15.0"
+    },
+    "swift-metrics": {
+      "unrestricted": "2.13.1",
+      "as_of_repair_date": "2.11.0"
+    },
+    "swift-nio": {
+      "unrestricted": "2.106.1",
+      "as_of_repair_date": "2.101.3"
+    },
+    "swift-nio-extras": {
+      "unrestricted": "1.35.6",
+      "as_of_repair_date": "1.35.0"
+    },
+    "swift-nio-http2": {
+      "unrestricted": "1.47.0",
+      "as_of_repair_date": "1.45.0"
+    },
+    "swift-nio-ssl": {
+      "unrestricted": "2.39.1",
+      "as_of_repair_date": "2.37.2"
+    },
+    "swift-nio-transport-services": {
+      "unrestricted": "1.28.1",
+      "as_of_repair_date": "1.28.0"
+    },
+    "swift-numerics": {
+      "unrestricted": "1.1.1",
+      "as_of_repair_date": "1.1.1"
+    },
+    "swift-service-context": {
+      "unrestricted": "1.5.1",
+      "as_of_repair_date": "1.3.0"
+    },
+    "swift-service-lifecycle": {
+      "unrestricted": "2.13.0",
+      "as_of_repair_date": "2.12.0"
+    },
+    "swift-syntax": {
+      "unrestricted": "602.0.0",
+      "as_of_repair_date": "602.0.0"
+    },
+    "swift-system": {
+      "unrestricted": "1.9.1",
+      "as_of_repair_date": "1.8.1"
+    }
+  }
+}
