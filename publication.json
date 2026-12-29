@@ -1,7 +1,7 @@
 {
   "title": "What Swift Concurrency Repairs Actually Guarantee",
   "version": "1.2",
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "authors": [
     "Ehsan Azish",
     "Pavel Akhrameev"
@@ -18,14 +18,14 @@
     "scripts_and_original_fixtures": "MIT",
     "third_party": "original licenses preserved"
   },
-  "status": "preparation",
+  "status": "released",
   "previous_version": {
     "version": "1.1",
     "pdf": "report/swift-concurrency-repairs-v1.1.pdf",
     "repository_commit": "ded3f709fca39ba060c74b07e7146888fcf1e19f",
     "zenodo": "https://doi.org/10.5281/zenodo.25650677"
   },
-  "release_tasks": "The v1.1 archive is published at https://doi.org/10.5281/zenodo.25650677. v1.2 remains in preparation until its credit confirmations and release checks are complete; no v1.2 archival DOI or journal acceptance is claimed.",
+  "release_tasks": "Technical report v1.2 is finalized for the GitHub release. No v1.2 Zenodo DOI or journal acceptance is claimed. Zenodo archival publication, website, Swift Forums and journal submission are separate actions.",
   "author_contributions": {
     "Ehsan Azish": [
       "Conceptualization",
@@ -48,7 +48,7 @@
     "audit": "data/contributor-artifact-audit.json",
     "integration_commit": "bff84036a39a51dda868bbe110d9d79716920911"
   },
-  "release_stage": "preparation",
+  "release_stage": "released",
   "author_contribution_details": {
     "Pavel Akhrameev": {
       "Investigation": "TSan mutation experiments; illustrative cases I02, I03, I04",
@@ -65,5 +65,27 @@
     "Pavel Akhrameev": {
       "orcid": "https://orcid.org/0009-0008-2327-3323"
     }
-  }
+  },
+  "release_tag": "v1.2.0",
+  "github_release": "https://github.com/EhsanAzish80/swift-concurrency-repairs/releases/tag/v1.2.0",
+  "acknowledgments": [
+    {
+      "name": "Ahmed Saeed",
+      "contribution": "raising the cancellation-lock hazard in a public comment",
+      "confirmation_source": "Ehsan Azish, 2026-12-29",
+      "public_comment_url": null
+    },
+    {
+      "name": "Pavel Akhrameev",
+      "contribution": "identifying the SwiftNIO, Supabase and Vexil cases",
+      "confirmation_source": "Ehsan Azish, 2026-12-29"
+    },
+    {
+      "name": "Adam Zachary Wasserman",
+      "github": "https://github.com/adamzwasserman",
+      "contribution": "pre-submission review and feedback",
+      "referee_recusal": "Agreed to recuse himself from any referee request concerning this manuscript",
+      "confirmation_source": "Ehsan Azish, 2026-12-29"
+    }
+  ]
 }

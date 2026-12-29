@@ -1,6 +1,6 @@
 # What Swift Concurrency Repairs Actually Guarantee
 
-Practitioner technical report by [Ehsan Azish](https://orcid.org/0009-0006-6254-139X) and [Pavel Akhrameev](https://orcid.org/0009-0008-2327-3323). Version 1.2 (in preparation), 24 December 2026. Two completed local regression comparisons and a targeted source review of 29 production defect families. Not peer reviewed; classifications are provisional AI-assisted first-pass coding without independent human agreement scores.
+Practitioner technical report by [Ehsan Azish](https://orcid.org/0009-0006-6254-139X) and [Pavel Akhrameev](https://orcid.org/0009-0008-2327-3323). Version 1.2, 29 December 2026. Two completed local regression comparisons and a targeted source review of 29 production defect families. Not peer reviewed; classifications are provisional AI-assisted first-pass coding without independent human agreement scores.
 
 [Read the report (PDF)](report/swift-concurrency-repairs-v1.2.pdf) | [Download the PDF](https://raw.githubusercontent.com/EhsanAzish80/swift-concurrency-repairs/v1.2/report/swift-concurrency-repairs-v1.2.pdf)
 
@@ -8,7 +8,7 @@ Practitioner technical report by [Ehsan Azish](https://orcid.org/0009-0006-6254-
 
 [Archived v1.1 report and artifacts on Zenodo](https://doi.org/10.5281/zenodo.25650677) | [v1.0 archive](https://doi.org/10.5281/zenodo.24005436) | [Swift Forums discussion](https://forums.swift.org/t/pitch-split-continuation/90096/15)
 
-The v1.1 report and companion artifacts are published on Zenodo, preserving repository snapshot `ded3f709fca39ba060c74b07e7146888fcf1e19f`. The v1.2 report remains in preparation and adds illustrative I04, I05, I06 and I07 outside the 29-family sample. No v1.2 tag or archival publication is claimed. The [v1.0 PDF](report/swift-concurrency-repairs-v1.0.pdf) and `v1.0.0` tag are preserved. See [CHANGELOG.md](CHANGELOG.md), [MAINTAINERS.md](MAINTAINERS.md) and [CONTRIBUTING.md](CONTRIBUTING.md). The Zenodo v1.0 archive preserves the initial files, whose README and publication metadata predate the live-link correction; use the links above for current access. The report, original data and logs are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); original scripts and research fixtures are [MIT licensed](LICENSES/MIT.txt). See [LICENSE](LICENSE) for exact scopes and third-party exceptions.
+The v1.1 report and companion artifacts are published on Zenodo, preserving repository snapshot `ded3f709fca39ba060c74b07e7146888fcf1e19f`. The v1.2 report adds illustrative I04, I05, I06 and I07 outside the 29-family sample. The GitHub release is identified by `v1.2.0`; no v1.2 Zenodo DOI or journal acceptance is claimed. The [v1.0 PDF](report/swift-concurrency-repairs-v1.0.pdf) and `v1.0.0` tag are preserved. See [CHANGELOG.md](CHANGELOG.md), [MAINTAINERS.md](MAINTAINERS.md) and [CONTRIBUTING.md](CONTRIBUTING.md). The Zenodo v1.0 archive preserves the initial files, whose README and publication metadata predate the live-link correction; use the links above for current access. The report, original data and logs are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); original scripts and research fixtures are [MIT licensed](LICENSES/MIT.txt). See [LICENSE](LICENSE) for exact scopes and third-party exceptions.
 
 ## Results and scope
 
@@ -46,6 +46,8 @@ Pavel Akhrameev — Investigation (TSan mutation experiments; illustrative cases
 
 Report-wide CRediT wording approved by Pavel Akhrameev on v1.2 PR #4.
 
+We thank Ahmed Saeed for raising the cancellation-lock hazard in a public comment, and Pavel Akhrameev for identifying the SwiftNIO, Supabase and Vexil cases. We thank [Adam Zachary Wasserman](https://github.com/adamzwasserman) for pre-submission review and feedback; he has agreed to recuse himself from any referee request concerning this manuscript.
+
 AI assisted retrieval, first-pass coding, fixture construction and drafting. The 29-family labels remain single-author AI-assisted first-pass coding; replay validation is not independent classification. No upstream maintainer endorsement is implied.
 
 ## Reproduction instructions (not run during publication)
@@ -64,4 +66,4 @@ The released v1.1 report and artifacts are archived at [10.5281/zenodo.25650677]
 
 > Azish, E., & Akhrameev, P. (2026). *What Swift Concurrency Repairs Actually Guarantee* (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.25650677
 
-The [v1.0 archive](https://doi.org/10.5281/zenodo.24005436) and [concept DOI](https://doi.org/10.5281/zenodo.24005435) remain available. Both authors’ ORCIDs are recorded in CITATION.cff and publication.json. Version 1.2 has no archival DOI or journal acceptance; publication locations are tracked in publication.json.
+The [v1.0 archive](https://doi.org/10.5281/zenodo.24005436) and [concept DOI](https://doi.org/10.5281/zenodo.24005435) remain available. Both authors’ ORCIDs are recorded in CITATION.cff and publication.json. Version 1.2 is available through the [GitHub release](https://github.com/EhsanAzish80/swift-concurrency-repairs/releases/tag/v1.2.0); it has no archival DOI or journal acceptance. Publication locations are tracked in publication.json.

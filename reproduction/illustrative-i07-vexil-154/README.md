@@ -1,4 +1,4 @@
-# I07 · Vexil #154 evidence proposed for v1.2
+# I07 · Vexil #154 evidence for v1.2
 
 Both runs were executed by hand by Ehsan Azish using runners and probes written by Claude. The operator launched automated builds and test invocations. These are operator-executed runs. They supply no independent human classification, co-author approval or second-operator replication. This preparation audit reads the sanitized review packets and performs no Swift execution.
 
@@ -28,4 +28,4 @@ The source-supported mechanism, checklist citations, upstream roles and current 
 
 Run python3 -B reproduction/illustrative-i07-vexil-154/verify.py from the repository root for an offline integrity and observation check. It reads files only. Full packet sizes are approximately 122 KB and 117 KB, including build logs, each below the CONTRIBUTING.md limit of about 500 KB per run. No release asset is needed or published. Original sanitized packets remain unchanged. Source license notices are preserved.
 
-Proposed acknowledgments for Ahmed Saeed and Pavel Akhrameev remain PENDING_CREDIT_CONFIRMATION in the report and data entry.
+Ehsan Azish confirmed the acknowledgment wording for Ahmed Saeed and Pavel Akhrameev on 29 December 2026. The report and data entry record those credits. Ahmed’s public-comment URL was not supplied; no independent check of that comment is claimed.

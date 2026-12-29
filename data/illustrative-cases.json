@@ -408,7 +408,7 @@
       "id": "I07",
       "repository": "unsignedapps/Vexil",
       "source_url": "https://github.com/unsignedapps/Vexil/pull/154",
-      "status": "proposal for v1.2 review; merged upstream",
+      "status": "merged upstream; illustrative case with operator-executed evidence",
       "source_checked_on": "2026-12-28",
       "in_29_family_denominator": false,
       "faulty_parent": "0e608b5394e0bcfe2a469c82fdc255cd964c7a6e",
@@ -471,16 +471,19 @@
         "tsan_enabled": false
       },
       "limits": "Stress test with yields, no deterministic gate or thread dump. Empty parent logs prevent native test-entry confirmation in the main target runs. Disk markers confirm entry into the supplementary v2 probe. Four parent v2 runs recorded completed=10 without completed=100 and one recorded only started. These bound the last recorded milestone, not the exact blocked iteration or a production rate. The native one-minute limit did not end these invocations. Marker instrumentation can change timing. No independent second operator or classification.",
-      "proposed_acknowledgments": [
+      "acknowledgments": [
         {
           "text": "Ahmed Saeed, for raising this hazard in a public comment",
-          "status": "PENDING_CREDIT_CONFIRMATION"
+          "status": "confirmed",
+          "confirmation_source": "Ehsan Azish confirmed the wording in conversation on 2026-12-29"
         },
         {
           "text": "Pavel Akhrameev identified the SwiftNIO, Supabase and Vexil cases",
-          "status": "PENDING_CREDIT_CONFIRMATION"
+          "status": "confirmed",
+          "confirmation_source": "Ehsan Azish confirmed the wording in conversation on 2026-12-29"
         }
-      ]
+      ],
+      "acknowledgment_source_note": "Ahmed public-comment URL was not supplied; acknowledgment wording and fact were confirmed by Ehsan, without claiming an independent check of that comment."
     }
   ]
 }

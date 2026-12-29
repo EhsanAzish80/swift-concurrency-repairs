@@ -3,7 +3,7 @@
   "author": "Ehsan Azish and Pavel Akhrameev",
   "version": "1.2",
   "status": "technical report; not peer reviewed",
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "pages": [
     {
       "title": "What Swift Concurrency Repairs Actually Guarantee",
@@ -1144,7 +1144,7 @@
         },
         {
           "type": "paragraph",
-          "text": "I07 is proposed for review and remains outside the targeted sample and the 29-family denominator. Vexil has 125 stars when checked on 28 December 2026, below the 500-star scouting threshold. [X1]",
+          "text": "I07 remains outside the targeted sample and the 29-family denominator. Vexil has 125 stars when checked on 28 December 2026, below the 500-star scouting threshold. [X1]",
           "style": "body"
         },
         {
@@ -1234,7 +1234,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The checklist’s lock-order question has source support in SwiftNIO #2558, Supabase #1155 and #1156, Kingfisher #2526 and Vapor #3536. Their shared shape is to move resumption or cancellation outside the protected region. Supabase #1156 is explicitly preventative for the cancellation path described upstream. Vapor’s takeContinuations-and-resume diff is source reading only in this proposal. These supporting citations are not new replay results. [NI1, U1, U2, K1, V2]",
+          "text": "The checklist’s lock-order question has source support in SwiftNIO #2558, Supabase #1155 and #1156, Kingfisher #2526 and Vapor #3536. Their shared shape is to move resumption or cancellation outside the protected region. Supabase #1156 is explicitly preventative for the cancellation path described upstream. Vapor’s takeContinuations-and-resume diff is source reading only in this report. These supporting citations are not new replay results. [NI1, U1, U2, K1, V2]",
           "style": "body"
         },
         {
@@ -1244,7 +1244,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Upstream roles and proposed acknowledgments",
+          "text": "Upstream roles and acknowledgments",
           "style": "h2"
         },
         {
@@ -1254,12 +1254,12 @@
         },
         {
           "type": "paragraph",
-          "text": "Ahmed Saeed, for raising this hazard in a public comment. PENDING_CREDIT_CONFIRMATION.",
+          "text": "Ahmed Saeed, for raising this hazard in a public comment.",
           "style": "small"
         },
         {
           "type": "paragraph",
-          "text": "Pavel Akhrameev identified the SwiftNIO, Supabase and Vexil cases. PENDING_CREDIT_CONFIRMATION.",
+          "text": "Pavel Akhrameev identified the SwiftNIO, Supabase and Vexil cases.",
           "style": "small"
         }
       ]
@@ -1311,6 +1311,16 @@
           "type": "paragraph",
           "text": "The 29-family labels remain single-author AI-assisted first-pass coding by Ehsan. Independent replay execution is not an independent blind classification, and no human inter-rater agreement score is claimed. No upstream maintainer endorsement or affiliation is implied. A future academic study would require its own research question and validation.",
           "style": "body"
+        },
+        {
+          "type": "paragraph",
+          "style": "h2",
+          "text": "Acknowledgments"
+        },
+        {
+          "type": "paragraph",
+          "style": "body",
+          "text": "We thank <link href=\"https://github.com/adamzwasserman\" color=\"#126678\">Adam Zachary Wasserman</link> for pre-submission review and feedback. He has agreed to recuse himself from any referee request concerning this manuscript."
         }
       ]
     },
@@ -1574,7 +1584,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; No v1.2 archival DOI is claimed. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).",
+          "text": "The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0; DOI 10.5281/zenodo.25650677 identifies v1.1. No v1.2 archival DOI is claimed. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).",
           "style": "body"
         },
         {
@@ -1749,12 +1759,12 @@
         },
         {
           "type": "paragraph",
-          "text": "Remaining release work",
+          "text": "Evidence integration and publication status",
           "style": "h2"
         },
         {
           "type": "paragraph",
-          "text": "PR #2 evidence is integrated and preserved. I04 was contributed through PR #3 and staged for v1.2, which remains in preparation. Embrace attribution and confirmed author metadata remain in the companion. Default validation blocks release while preparation status or labels remain.",
+          "text": "PR #2 evidence is integrated and preserved at the reviewed hashes. I04 through I07 are included outside the targeted sample and the 29-family denominator. Embrace attribution and confirmed author metadata remain in the companion. The released v1.0/v1.1 PDFs are preserved. No v1.2 archival DOI or journal acceptance is claimed.",
           "style": "body"
         }
       ]
@@ -1940,5 +1950,5 @@
       ]
     }
   ],
-  "release_stage": "preparation"
+  "release_stage": "released"
 }

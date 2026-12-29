@@ -6,7 +6,7 @@ Ehsan Azish | Independent developer
 
 Pavel Akhrameev | Independent developer
 
-Technical report, version 1.2 (review preparation) | 24 December 2026
+Technical report, version 1.2 | 29 December 2026
 
 TECHNICAL REPORT - NOT PEER REVIEWED
 
@@ -383,7 +383,7 @@ The first filter attempt selected no tests in 30 invocations and is retained in 
 
 ## I07. Vexil #154: resuming a continuation inside a lock that a cancellation handler also takes
 
-I07 is proposed for review and remains outside the targeted sample and the 29-family denominator. Vexil has 125 stars when checked on 28 December 2026, below the 500-star scouting threshold. [X1]
+I07 remains outside the targeted sample and the 29-family denominator. Vexil has 125 stars when checked on 28 December 2026, below the 500-star scouting threshold. [X1]
 
 ## Mechanism from source
 
@@ -412,17 +412,17 @@ Thus the parent stopped producing milestones within the first 100 iterations on 
 
 ## Two obligations within one repair
 
-The checklist’s lock-order question has source support in SwiftNIO #2558, Supabase #1155 and #1156, Kingfisher #2526 and Vapor #3536. Their shared shape is to move resumption or cancellation outside the protected region. Supabase #1156 is explicitly preventative for the cancellation path described upstream. Vapor’s takeContinuations-and-resume diff is source reading only in this proposal. These supporting citations are not new replay results. [NI1, U1, U2, K1, V2]
+The checklist’s lock-order question has source support in SwiftNIO #2558, Supabase #1155 and #1156, Kingfisher #2526 and Vapor #3536. Their shared shape is to move resumption or cancellation outside the protected region. Supabase #1156 is explicitly preventative for the cancellation path described upstream. Vapor’s takeContinuations-and-resume diff is source reading only in this report. These supporting citations are not new replay results. [NI1, U1, U2, K1, V2]
 
 In Supabase #1155, the first fix moved delivery outside the lock. Review by coderabbitai[bot] then raised a delivery-ordering gap. A follow-up in the same PR addressed ordering before the final refactor. This illustrates the report’s separate-obligations point: removing a lock-order hazard does not establish ordered delivery. This is source reading only. [U1]
 
-## Upstream roles and proposed acknowledgments
+## Upstream roles and acknowledgments
 
 Upstream PR author, tested repair author and merger are bok-. No report co-author involvement was found in the checked GitHub authorship, review or merge roles on 28 December 2026. Source checks are recorded in data/i07-verification.json.
 
-Ahmed Saeed, for raising this hazard in a public comment. PENDING_CREDIT_CONFIRMATION.
+Ahmed Saeed, for raising this hazard in a public comment.
 
-Pavel Akhrameev identified the SwiftNIO, Supabase and Vexil cases. PENDING_CREDIT_CONFIRMATION.
+Pavel Akhrameev identified the SwiftNIO, Supabase and Vexil cases.
 
 # Author contributions and AI assistance
 
@@ -443,6 +443,10 @@ For illustrative I05 and I06, Ehsan Azish and Pavel Akhrameev each launched the 
 For illustrative I07, Ehsan Azish launched both recorded runs by hand with Claude-written runners and probes. The supplementary progress probe changed marker recording. The report-preparation audit inspected only sanitized packets and verified runner/probe hashes, without new Swift execution.
 
 The 29-family labels remain single-author AI-assisted first-pass coding by Ehsan. Independent replay execution is not an independent blind classification, and no human inter-rater agreement score is claimed. No upstream maintainer endorsement or affiliation is implied. A future academic study would require its own research question and validation.
+
+## Acknowledgments
+
+We thank [Adam Zachary Wasserman](https://github.com/adamzwasserman) for pre-submission review and feedback. He has agreed to recuse himself from any referee request concerning this manuscript.
 
 # Appendix A. Case ledger (1/2)
 
@@ -519,7 +523,7 @@ Nuke and Kingfisher add research test targets; NIO isolates the research target 
 
 ## What the retained record contains
 
-The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; No v1.2 archival DOI is claimed. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).
+The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0; DOI 10.5281/zenodo.25650677 identifies v1.1. No v1.2 archival DOI is claimed. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).
 
 Some initial whole-command times were not captured; logs retain test durations. Later runs record timing, but cache-dependent build time is not human adjudication time. Per-case coding time was unmeasured. The 29-family diagnostic matrix remains source triage, not an executed benchmark.
 
@@ -571,9 +575,9 @@ Host and VM record macOS 26.6.2 (25G83), arm64, Swift 6.4.2 and Xcode 27.2 (27B5
 
 Supplied raw-log hashes are provenance declarations; the audit verifies only published sanitized bytes. Measurements in the snapshot probes must be read from their printed counters. A later source-order adjustment lacks executed-file hashes. One-off recovery simulations are outside the recorded evidence. None of these replications is blind second coding of the 29-family ledger.
 
-## Remaining release work
+## Evidence integration and publication status
 
-PR #2 evidence is integrated and preserved. I04 was contributed through PR #3 and staged for v1.2, which remains in preparation. Embrace attribution and confirmed author metadata remain in the companion. Default validation blocks release while preparation status or labels remain.
+PR #2 evidence is integrated and preserved at the reviewed hashes. I04 through I07 are included outside the targeted sample and the 29-family denominator. Embrace attribution and confirmed author metadata remain in the companion. The released v1.0/v1.1 PDFs are preserved. No v1.2 archival DOI or journal acceptance is claimed.
 
 # References and source links
 

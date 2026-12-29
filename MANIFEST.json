@@ -16,13 +16,13 @@
   },
   {
     "file": "CHANGELOG.md",
-    "sha256": "3c78667a2d0aac24e3627df47ff4ba75f36b85a58c8833d6a50b2db4a9ba8ec9",
-    "bytes": 4181
+    "sha256": "079d472916cd5cf1ea8be353f4cad71195e2befa7e4f21a32f268099a397e426",
+    "bytes": 4418
   },
   {
     "file": "CITATION.cff",
-    "sha256": "6ae8ab22e88a0b81c20b572cd17cae78744ff3c88b8d9d331ab39a57350d6fc7",
-    "bytes": 1320
+    "sha256": "845e7f668b28ee2b38119456a2944b48539973d45f3478b0603a0263fffeda93",
+    "bytes": 1350
   },
   {
     "file": "CONTRIBUTING.md",
@@ -56,8 +56,8 @@
   },
   {
     "file": "README.md",
-    "sha256": "2a93d6664ff39f36576b1fc8911c355bbcb213ba1d170034f6e40e1b80468fc1",
-    "bytes": 8743
+    "sha256": "aedcc3edf644fc784980b9eb1a95d3c7f3dc03c7f76ce2865882e37f9b8d5a0f",
+    "bytes": 9229
   },
   {
     "file": "SCOUTING.md",
@@ -141,8 +141,8 @@
   },
   {
     "file": "data/illustrative-cases.json",
-    "sha256": "c590f05af6bbb71d6e74b51a7321380ffa2dc508e2a506574e364d5a9072376f",
-    "bytes": 23019
+    "sha256": "2d3a2857c4df4ba9bcff97b701a31b8086e5df55bc6bfd73f90c5b4fa1bd71d7",
+    "bytes": 23393
   },
   {
     "file": "data/reproduction-summary.json",
@@ -166,8 +166,8 @@
   },
   {
     "file": "publication.json",
-    "sha256": "6cb7f4bf99ad77f61fa8f02835aa39981e691aa475b5afd2d440bde13ed8ba01",
-    "bytes": 2702
+    "sha256": "a11b57906c0722bb3561137036105235d33fec97c92379049eeddb5b69101b6d",
+    "bytes": 3554
   },
   {
     "file": "report/export_markdown.py",
@@ -181,13 +181,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "31c2223bbb3d3188611e3decbae89af23d0620907845b59980acc1d1aa6c17b2",
-    "bytes": 102698
+    "sha256": "9e41a23d3547fa5594936addbc917d884a4afb01b2e49202751474029bbc5041",
+    "bytes": 103150
   },
   {
     "file": "report/report.md",
-    "sha256": "861afcedb388406ab71ea324904bb3330da89f58b1d68b33cb71caeb9282ff4e",
-    "bytes": 67518
+    "sha256": "e2c89597a97077e5169f9dc6a7d19f01a6e4f70a0bdb93dbda9005e5416a1139",
+    "bytes": 67724
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -201,8 +201,8 @@
   },
   {
     "file": "report/swift-concurrency-repairs-v1.2.pdf",
-    "sha256": "252e208852bb3ff13dcfc8915b05fddd61836faddcd52d5414adfa0c2ddb6be9",
-    "bytes": 160769
+    "sha256": "be0eaa67c55402c301281ef902e9b02f5b1efb2c0d717d6f3272519b8104b09d",
+    "bytes": 161193
   },
   {
     "file": "reproduction/embrace-lifecycle/README.md",
@@ -961,8 +961,8 @@
   },
   {
     "file": "reproduction/illustrative-i07-vexil-154/README.md",
-    "sha256": "546cb16f620168fa505683363ce48eb1dfaac7eb5db276c45d0c09f43e5dead4",
-    "bytes": 4074
+    "sha256": "dc1d4953a66319e67dd9df4808f9dc66bf16df1f32f4318d2783fe2bc4ff577b",
+    "bytes": 4189
   },
   {
     "file": "reproduction/illustrative-i07-vexil-154/main/README.md",

@@ -1,8 +1,10 @@
 # Changelog
 
-## v1.2 (unreleased)
+## v1.2 - 29 December 2026
 
-- Propose illustrative case I07 (Vexil #154), with operator-executed stress comparisons, a sequential control and a separate disk-progress rerun, outside the 29-family denominator.
+- Confirm the Ahmed Saeed and Pavel Akhrameev acknowledgments, and thank Adam Zachary Wasserman for pre-submission review and feedback, recording his agreement to recuse himself from any referee request.
+
+- Add illustrative case I07 (Vexil #154), with operator-executed stress comparisons, a sequential control and a separate disk-progress rerun, outside the 29-family denominator.
 - Add a cancellation-lock review question with Swift standard library, SwiftNIO, Supabase, Kingfisher and Vapor source support, distinguishing lock ordering from delivery ordering.
 
 - Add illustrative I05 (supabase-swift #1578) and I06 (swift-service-lifecycle #177), with matching hand-run outcomes from both authors on separate machines and toolchains, outside the 29-family denominator.
@@ -26,7 +28,7 @@ Corrections to public v1.0 claims and presentation, credited to Pavel Akhrameev'
 - Correct authorship/disclosure: add Pavel Akhrameev as co-author and maintainer, his confirmed CRediT roles Investigation and Validation, and distinguish human responsibility from AI-assisted coding. The ledger labels remain single-author AI-assisted first-pass coding, without blind second coding or an agreement score.
 - Update v1.1 citation/publication/report metadata, add maintainer ownership and contribution rules, export consistent Markdown from canonical JSON, regenerate and visually inspect the v1.1 PDF, and record URL/commit checks and unresolved items.
 
-The `v1.0.0` tag, original logs/fixtures and v1.0 PDF are preserved. v1.1 has not been merged, tagged or published to Zenodo, arXiv or Swift Forums. Repository maintainership documentation does not grant GitHub access.
+The `v1.0.0` tag, original logs/fixtures and v1.0 PDF are preserved. v1.1 is archived at https://doi.org/10.5281/zenodo.25650677; no arXiv or Swift Forums update is claimed here. Repository maintainership documentation does not grant GitHub access.
 
 ## 1.0.0 - 6 November 2026
 
